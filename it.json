@@ -2,8 +2,26 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T08:45:00Z",
+  "aggiornato": "2026-12-07T08:51:38Z",
   "notizie": [
+    {
+      "id": "blog-171866",
+      "titolo": "Installare la wallbox a casa: chi la fa, requisiti e tempi",
+      "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
+      "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
+      "testo_link": "Leggi",
+      "categoria": "Guida",
+      "pubblico": "privati",
+      "paesi": [
+        "IT"
+      ],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-29",
+      "al": "2027-01-19",
+      "fissata": false
+    },
     {
       "id": "blog-458584",
       "titolo": "Nuovo Trydan ISO 15118-20: Plug & Charge e V2G",

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T14:07:48Z",
+  "aggiornato": "2026-12-07T14:51:42Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -21,12 +21,13 @@
       ],
       "dal": "2026-12-29",
       "al": "",
-      "fissata": false
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-444848",
       "titolo": "V2C lanza Nexo, un único terminal de pago para todo",
-      "testo": "V2C presenta **Nexo**, un único terminal de pago que se instala una vez y se conecta a todos los cargadores V2C de una instalación, sean del modelo que sean. El usuario toca la pantalla, elige el cargador donde tiene conectado su vehículo y paga con tarjeta, contactless o móvil, sin necesidad de apps ni de un lector en cada punto de carga. Nexo es compatible con Trydan, Trydan Pro, Alva, Denka y Pole Pro, y puede instalarse sobre poste o en pared.\n\nFunciona sobre **V2C Payments**, el software que gestiona cada cobro: transfiere automáticamente el **95%** del importe a la cuenta del propietario de la instalación, ofrece un panel en tiempo real con las transacciones de todos los puntos, facturación automática y tarifas configurables por cargador. Está pensado para instalaciones con varios puntos de carga, como empresas, centros comerciales, hoteles o gestores de flota que buscan un único terminal y panel de control.",
+      "testo": "V2C presenta **Nexo**, un único terminal de pago que se instala una vez y se conecta a todos los cargadores V2C de una instalación, sea cual sea su modelo. El cliente toca la pantalla, elige el cargador donde tiene su vehículo y paga con tarjeta, contactless o móvil, sin apps ni lectores en cada punto.\n\nA diferencia de un TPV integrado en un cargador concreto, Nexo funciona con todos los modelos V2C a la vez (Trydan, Trydan Pro, Alva, Denka, Pole Pro), reduciendo el número de terminales a mantener. Funciona sobre **V2C Payments**, que transfiere el pago automáticamente y deja el **95 %** para el titular. Está pensado para instalaciones con varios cargadores y se monta sobre poste o en pared.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/es/nexo-terminal-pago-instalacion/",
       "testo_link": "Leer",
@@ -38,12 +39,13 @@
       ],
       "dal": "2026-12-15",
       "al": "",
-      "fissata": false
+      "fissata": false,
+      "social": null
     },
     {
       "id": "blog-121552",
       "titolo": "Excedente fotovoltaico: cargar con el inversor SolaX",
-      "testo": "Un cargador **SolaX** es un cargador que usa la energía producida por una instalación fotovoltaica con inversor SolaX: **Trydan** de V2C lee los datos a través del **Pocket WiFi V2** y ajusta la corriente de carga según el excedente solar. La conexión requiere el firmware V2.033.20 en la llave WiFi y al menos el firmware **1.6.11** en Trydan, con comunicación vía WLAN y HTTP en la red doméstica; sin estas versiones la conexión no funciona y la pantalla muestra un código de error.\n\nLa configuración se hace desde la app V2C Cloud, indicando SolaX, la dirección IP de la llave y el tipo SolaX. Trydan no lee el estado de carga de la batería SolaX, solo la producción y el intercambio con la red. Entre los inversores compatibles están el SolaX X1-Hybrid y X3-Hybrid, y la lista está actualizada a 25 de septiembre de 2026. La instalación del cargador corresponde siempre a un instalador cualificado de la red V2C.",
+      "testo": "El cargador Trydan de V2C puede cargar el coche eléctrico con el excedente solar de una instalación fotovoltaica con inversor SolaX, leyendo los datos de producción a través del dispositivo Pocket WiFi V2. La conexión funciona desde el firmware **1.6.11** de Trydan, junto con el firmware **V2.033.20** del dispositivo, con comunicación por WiFi en la red del hogar; si se interrumpe, la pantalla muestra un código de error.\n\nLa solución se aplica a instalaciones con inversores como el **SolaX X1-Hybrid**, monofásico, o el trifásico X3-Hybrid; en el listado de compatibilidad de V2C actualizado a 25 de septiembre de 2026 figura también el modelo X1 Boost. Trydan no lee el estado de carga de la batería SolaX, solo el excedente hacia la red, por lo que en una instalación con acumulador la carga del coche aumenta después de que la batería de la vivienda se haya llenado. El montaje del cargador corresponde siempre a un instalador cualificado de la red V2C.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/",
       "testo_link": "Leer",
@@ -53,7 +55,8 @@
       "marche": [],
       "dal": "2026-12-08",
       "al": "2026-12-29",
-      "fissata": false
+      "fissata": false,
+      "social": null
     }
   ]
 }

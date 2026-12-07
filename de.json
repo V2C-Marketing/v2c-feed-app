@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T14:07:48Z",
+  "aggiornato": "2026-12-07T14:51:42Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -21,12 +21,13 @@
       ],
       "dal": "2026-12-29",
       "al": "",
-      "fissata": false
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-444848",
       "titolo": "V2C stellt Nexo vor: ein Zahlungsterminal für alles",
-      "testo": "V2C stellt **Nexo** vor, ein einziges Zahlungsterminal, das einmal installiert wird und mit allen V2C-Ladestationen einer Anlage verbunden werden kann, unabhängig vom Modell. Der Nutzer berührt den Bildschirm, wählt die Ladestation, an der sein Fahrzeug angeschlossen ist, und zahlt per Karte, kontaktlos oder mit dem Smartphone – ganz ohne App und ohne Kartenleser an jedem einzelnen Ladepunkt. Nexo ist kompatibel mit Trydan, Trydan Pro, Alva, Denka und Pole Pro und kann auf einem Mast oder an der Wand montiert werden.\n\nEs läuft auf **V2C Payments**, der Software, die jede Zahlung verwaltet: Sie überweist automatisch **95 %** des Betrags auf das Konto des Anlagenbetreibers und bietet ein Echtzeit-Dashboard mit Transaktionen aller Ladepunkte, automatische Rechnungsstellung sowie frei einstellbare Tarife pro Ladestation. Nexo richtet sich an Standorte mit mehreren Ladepunkten, etwa Unternehmen, Einkaufszentren, Hotels oder Flottenbetreiber, die ein einziges Terminal und eine zentrale Steuerung wünschen.",
+      "testo": "V2C stellt **Nexo** vor, ein einziges Zahlungsterminal, das nur einmal installiert wird und mit allen V2C-Ladestationen einer Anlage verbunden wird, unabhängig vom Modell. Der Kunde berührt den Bildschirm, wählt die Ladestation aus, an der sein Fahrzeug hängt, und zahlt mit Karte, kontaktlos oder Smartphone, ohne App und ohne Lesegerät an jeder Ladestation.\n\nAnders als ein in eine einzelne Ladestation integriertes Zahlungsterminal funktioniert Nexo gleichzeitig mit allen V2C-Modellen (Trydan, Trydan Pro, Alva, Denka, Pole Pro) und verringert so die Zahl der zu wartenden Terminals. Es basiert auf **V2C Payments**, das Zahlungen automatisch überweist und **95 %** beim Betreiber belässt, mit Echtzeit-Übersicht und automatischer Rechnungsstellung. Geeignet für Anlagen mit mehreren Ladestationen, montierbar auf Mast oder Wand.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/de/nexo-bezahlterminal-installation/",
       "testo_link": "Lesen",
@@ -38,12 +39,13 @@
       ],
       "dal": "2026-12-15",
       "al": "",
-      "fissata": false
+      "fissata": false,
+      "social": null
     },
     {
       "id": "blog-121552",
       "titolo": "Photovoltaik-Überschuss: Laden mit dem SolaX-Wechselrichter",
-      "testo": "Eine **SolaX**-Ladestation ist ein Ladegerät, das die von einer Photovoltaikanlage mit SolaX-Wechselrichter erzeugte Energie nutzt: **Trydan** von V2C liest die Daten über den **Pocket WiFi V2** aus und passt den Ladestrom an den Solarüberschuss an. Die Verbindung erfordert die Firmware V2.033.20 auf dem WiFi-Stick und mindestens Firmware **1.6.11** auf Trydan, mit Kommunikation über WLAN und HTTP im Heimnetzwerk; ohne diese Versionen funktioniert die Verbindung nicht und das Display zeigt einen Fehlercode an.\n\nDie Konfiguration erfolgt über die App V2C Cloud, wo SolaX, die IP-Adresse des Sticks und der SolaX-Typ eingegeben werden. Trydan liest nicht den Ladezustand der SolaX-Batterie, sondern nur die Produktion und den Netzaustausch. Zu den kompatiblen Wechselrichtern gehören SolaX X1-Hybrid und X3-Hybrid, die Liste ist mit Stand 25. September 2026 aktualisiert. Die Installation des Ladegeräts übernimmt stets ein qualifizierter Installateur aus dem V2C-Netzwerk.",
+      "testo": "Die Ladestation Trydan von V2C kann das Elektroauto mit dem Solarüberschuss einer Photovoltaikanlage mit SolaX-Wechselrichter laden, indem sie die Produktionsdaten über das Pocket WiFi V2 ausliest. Die Verbindung funktioniert ab der Firmware **1.6.11** von Trydan zusammen mit der Firmware **V2.033.20** des Geräts, mit WiFi-Kommunikation im Heimnetzwerk; bei einer Unterbrechung zeigt das Display einen Fehlercode an.\n\nDie Lösung betrifft Anlagen mit Wechselrichtern wie dem einphasigen **SolaX X1-Hybrid** oder dem dreiphasigen X3-Hybrid; in der von V2C zum **25. September 2026** aktualisierten Kompatibilitätsliste erscheint zudem das Modell X1 Boost. Trydan liest den Ladestand der SolaX-Batterie nicht aus, sondern nur den Überschuss ins Netz, sodass bei einer Anlage mit Speicher die Ladeleistung des Autos erst steigt, nachdem sich der Hausspeicher gefüllt hat. Die Montage der Ladestation übernimmt stets ein qualifizierter Installateur aus dem V2C-Netzwerk.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",
@@ -53,7 +55,8 @@
       "marche": [],
       "dal": "2026-12-08",
       "al": "2026-12-29",
-      "fissata": false
+      "fissata": false,
+      "social": null
     }
   ]
 }

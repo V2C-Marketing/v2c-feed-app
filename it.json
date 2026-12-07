@@ -2,22 +2,8 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T09:00:34Z",
+  "aggiornato": "2026-12-07T09:00:46Z",
   "notizie": [
-    {
-      "id": "blog-459094",
-      "titolo": "MATELEC 2026: le novità V2C in un riepilogo",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/resumen-matelec-2026-768x448.jpg",
-      "link": "https://v2charge.com/it/riepilogo-matelec-2026/",
-      "testo_link": "Leggi",
-      "categoria": "Eventi",
-      "pubblico": "tutti",
-      "paesi": [],
-      "marche": [],
-      "dal": "2027-01-12",
-      "al": "2027-02-02",
-      "fissata": false
-    },
     {
       "id": "blog-462289",
       "titolo": "App V2C Cloud: Bluetooth più rapido e WiFi più veloce",

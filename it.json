@@ -2,22 +2,8 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T08:39:22Z",
+  "aggiornato": "2026-12-07T08:45:00Z",
   "notizie": [
-    {
-      "id": "blog-121552",
-      "titolo": "Eccedenza fotovoltaica: ricaricare con l'inverter SolaX",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
-      "link": "https://v2charge.com/it/cargare-auto-elettrica-inverter-solax/",
-      "testo_link": "Leggi",
-      "categoria": "Energia",
-      "pubblico": "privati",
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-08",
-      "al": "2026-12-29",
-      "fissata": true
-    },
     {
       "id": "blog-458584",
       "titolo": "Nuovo Trydan ISO 15118-20: Plug & Charge e V2G",
@@ -44,6 +30,20 @@
       "marche": [],
       "dal": "2026-12-15",
       "al": "2027-01-05",
+      "fissata": false
+    },
+    {
+      "id": "blog-121552",
+      "titolo": "Eccedenza fotovoltaica: ricaricare con l'inverter SolaX",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
+      "link": "https://v2charge.com/it/cargare-auto-elettrica-inverter-solax/",
+      "testo_link": "Leggi",
+      "categoria": "Energia",
+      "pubblico": "privati",
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-08",
+      "al": "2026-12-29",
       "fissata": false
     }
   ]

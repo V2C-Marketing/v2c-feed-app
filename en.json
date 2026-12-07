@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T10:48:59Z",
+  "aggiornato": "2026-12-07T11:36:56Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -20,6 +20,23 @@
         "altre"
       ],
       "dal": "2026-12-29",
+      "al": "",
+      "fissata": false
+    },
+    {
+      "id": "wp-es-444848",
+      "titolo": "V2C launches Nexo, one payment terminal for it all",
+      "testo": "",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
+      "link": "https://v2charge.com/nexo-payment-terminal-installation/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": "imprese",
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-15",
       "al": "",
       "fissata": false
     },

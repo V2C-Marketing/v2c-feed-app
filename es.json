@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T11:36:56Z",
+  "aggiornato": "2026-12-07T13:01:12Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Instalar el cargador en casa: quién, requisitos y plazos",
-      "testo": "",
+      "testo": "La instalación de una wallbox en casa consiste en montar en la pared un cargador fijo para el coche eléctrico, conectado al cuadro con una línea dedicada y protegido por un diferencial. El trabajo lo realiza un instalador autorizado según el DM 37/2008 italiano, que entrega la declaración de conformidad. Se necesita potencia suficiente en el contador, espacio en el cuadro y una línea propia; con Trydan basta un diferencial de tipo A, porque detecta de serie las fugas en corriente continua de 6 mA. Con la gestión dinámica de potencia, mediante el V2C ControlBox, el cargador usa solo la potencia libre, con un mínimo de 1,4 kW, por lo que a menudo no hace falta aumentar la potencia contratada.\n\nEn un garaje de propiedad basta con una comunicación escrita al administrador si la obra no afecta a las zonas comunes; si no, decide la junta de propietarios. El montaje de Trydan dura unos 30 minutos; el tiempo total depende de la distancia entre el cuadro y la plaza. Desde el 1 de enero de 2027 será obligatorio también el CIR previsto en el Anexo X de la norma CEI 0-21.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Leer",
@@ -26,7 +26,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lanza Nexo, un único terminal de pago para todo",
-      "testo": "",
+      "testo": "V2C ha presentado Nexo, un terminal de pago que se instala una sola vez y se conecta a todos los cargadores V2C de una misma instalación, sean del modelo que sean: Trydan, Trydan Pro, Alva, Denka, Pole Pro y los modelos que lleguen en el futuro. El usuario toca la pantalla, elige el cargador donde tiene conectado su vehículo y paga con tarjeta, contactless o móvil, sin necesidad de instalar un lector en cada punto de carga ni descargar ninguna aplicación.\n\nNexo funciona sobre V2C Payments, el software que gestiona cada cobro: transfiere automáticamente el 95% del importe a la cuenta del propietario de la instalación y ofrece un panel en tiempo real con las transacciones de todos los puntos, facturación automática y una tarifa propia para cada cargador. Activar el cobro en un cargador nuevo requiere solo darlo de alta y fijar su tarifa. El terminal existe en dos formatos de montaje, sobre poste para exteriores o en pared para garajes, y está pensado para instalaciones con varios cargadores, como empresas, centros comerciales, hoteles o gestores de flotas.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/es/nexo-terminal-pago-instalacion/",
       "testo_link": "Leer",
@@ -43,7 +43,7 @@
     {
       "id": "blog-121552",
       "titolo": "Excedente fotovoltaico: cargar con el inversor SolaX",
-      "testo": "",
+      "testo": "Un wallbox SolaX es un cargador para coches eléctricos que utiliza la energía producida por una instalación fotovoltaica con inversor SolaX. El cargador Trydan de V2C lee los datos del inversor a través del Pocket WiFi V2, el adaptador WiFi instalado en el inversor, y ajusta la corriente de carga según el excedente solar, consultando los datos cada 12 segundos de fábrica. La conexión requiere Trydan con firmware 1.6.11 y el Pocket WiFi V2 con firmware V2.033.20, ambos conectados a la misma red doméstica mediante peticiones HTTP; si la comunicación se interrumpe, la pantalla muestra un código de error, como ERR 04006 o ERR 04009.\n\nLa configuración se realiza en la app V2C Cloud, donde se introducen el tipo de inversor SolaX, la dirección IP del adaptador y el tipo SolaX (0, 1 o 2), mientras que el montaje del cargador corresponde siempre a un instalador cualificado de la red V2C. Trydan no lee el estado de carga de la batería SolaX: solo recibe los datos de producción fotovoltaica y de intercambio con la red, por lo que en una instalación híbrida con acumulador la energía llena primero la batería de casa y solo después aumenta la corriente destinada al coche. Entre los modelos compatibles están el SolaX X1-Hybrid monofásico y el X3-Hybrid trifásico.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/",
       "testo_link": "Leer",

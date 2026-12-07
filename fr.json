@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T11:36:56Z",
+  "aggiornato": "2026-12-07T13:01:12Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installer une borne chez soi : qui, conditions et délais",
-      "testo": "",
+      "testo": "L'installation d'une wallbox à domicile consiste à fixer au mur un chargeur fixe pour la voiture électrique, relié au tableau par une ligne dédiée et protégé par un différentiel. Les travaux sont réalisés par un installateur agréé selon le décret italien DM 37/2008, qui délivre la déclaration de conformité. Il faut une puissance disponible suffisante au compteur, de la place dans le tableau et une ligne propre ; avec Trydan, un différentiel de type A suffit, car l'appareil détecte en série les fuites en courant continu de 6 mA. Grâce à la gestion dynamique de la puissance, via le V2C ControlBox, le chargeur n'utilise que la puissance disponible, avec un minimum de 1,4 kW, ce qui évite souvent d'augmenter la puissance du compteur.\n\nDans un garage privé, une simple communication écrite au syndic suffit si les travaux ne touchent pas les parties communes ; sinon, l'assemblée des copropriétaires décide. Le montage de Trydan prend environ 30 minutes ; la durée totale dépend de la distance entre le tableau et la place de stationnement. À partir du 1er janvier 2027, le CIR prévu par l'annexe X de la norme CEI 0-21 deviendra également obligatoire.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lire",
@@ -26,7 +26,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lance Nexo, un terminal de paiement unique",
-      "testo": "",
+      "testo": "V2C a présenté Nexo, un terminal de paiement qui s'installe une seule fois et se connecte à toutes les bornes de recharge V2C d'une même installation, quel que soit leur modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro et les futurs modèles. L'utilisateur touche l'écran, choisit la borne à laquelle son véhicule est branché et paie par carte, sans contact ou avec son mobile, sans avoir besoin d'un lecteur sur chaque point de recharge ni de télécharger une application.\n\nNexo fonctionne grâce à V2C Payments, le logiciel qui gère chaque paiement : il transfère automatiquement 95 % du montant sur le compte du propriétaire de l'installation et propose un tableau de bord en temps réel regroupant les transactions de tous les points, une facturation automatique et un tarif propre à chaque borne. Activer le paiement sur une nouvelle borne se résume à l'enregistrer et à fixer son tarif. Le terminal existe en deux versions de montage, sur poteau pour l'extérieur ou murale pour les garages, et s'adresse aux installations comportant plusieurs bornes, comme les entreprises disposant de leur propre parking, les centres commerciaux, les hôtels ou les gestionnaires de flottes.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/fr/nexo-terminal-paiement-installation/",
       "testo_link": "Lire",
@@ -43,7 +43,7 @@
     {
       "id": "blog-121552",
       "titolo": "Surplus photovoltaïque : charger avec l'onduleur SolaX",
-      "testo": "",
+      "testo": "Une wallbox SolaX est un chargeur pour voitures électriques qui utilise l'énergie produite par une installation photovoltaïque équipée d'un onduleur SolaX. Le chargeur Trydan de V2C lit les données de l'onduleur via le Pocket WiFi V2, la clé WiFi installée sur l'onduleur, et ajuste le courant de charge en fonction du surplus solaire, en interrogeant les données toutes les 12 secondes par défaut. La connexion nécessite Trydan à partir du firmware 1.6.11 et le Pocket WiFi V2 avec le firmware V2.033.20, tous deux connectés au même réseau domestique via des requêtes HTTP ; si la communication s'interrompt, l'écran affiche un code d'erreur, comme ERR 04006 ou ERR 04009.\n\nLa configuration se fait dans l'application V2C Cloud, où l'on saisit le type d'onduleur SolaX, l'adresse IP de la clé et le type SolaX (0, 1 ou 2), tandis que le montage du chargeur revient toujours à un installateur qualifié du réseau V2C. Trydan ne lit pas l'état de charge de la batterie SolaX : il ne reçoit que les données de production photovoltaïque et d'échange avec le réseau, de sorte que dans une installation hybride avec stockage, l'énergie remplit d'abord la batterie de la maison avant que le courant destiné à la voiture n'augmente. Parmi les modèles compatibles figurent le SolaX X1-Hybrid monophasé et le X3-Hybrid triphasé.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/fr/solax-wallbox-surplus-solaire/",
       "testo_link": "Lire",

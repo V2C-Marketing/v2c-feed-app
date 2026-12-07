@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T11:36:56Z",
+  "aggiornato": "2026-12-07T13:01:12Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installare la wallbox a casa: chi la fa, requisiti e tempi",
-      "testo": "",
+      "testo": "L'installazione di una wallbox a casa consiste nel montare a parete un caricatore fisso per l'auto elettrica, collegato al quadro con una linea dedicata e protetto da un differenziale. Il lavoro spetta a un installatore abilitato secondo il DM 37/2008, che rilascia la dichiarazione di conformità. Servono potenza sufficiente al contatore, spazio nel quadro e una linea propria; con Trydan basta un differenziale di tipo A, perché rileva di serie le dispersioni in corrente continua da 6 mA. Con la gestione dinamica della potenza, tramite il V2C ControlBox, il caricatore usa solo la potenza libera, con un minimo di 1,4 kW, e spesso non serve aumentare la potenza del contatore.\n\nIn un box di proprietà basta una comunicazione scritta all'amministratore se i lavori non toccano le parti comuni, altrimenti decide l'assemblea. Il montaggio di Trydan richiede circa 30 minuti; il tempo totale dipende dalla distanza tra quadro e posto auto. Dal 1° gennaio 2027 sarà obbligatorio anche il CIR previsto dall'Allegato X della norma CEI 0-21.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Leggi",
@@ -26,7 +26,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lancia Nexo, un unico terminale di pagamento",
-      "testo": "",
+      "testo": "V2C ha presentato Nexo, un terminale di pagamento che si installa una sola volta e si collega a tutte le wallbox V2C presenti nello stesso impianto, indipendentemente dal modello: Trydan, Trydan Pro, Alva, Denka, Pole Pro e i modelli futuri. L'utente tocca lo schermo, sceglie la wallbox a cui ha collegato il veicolo e paga con carta, contactless o smartphone, senza bisogno di installare un lettore su ogni punto di ricarica né di scaricare alcuna app.\n\nNexo funziona grazie a V2C Payments, il software che gestisce ogni pagamento: trasferisce automaticamente il 95% dell'importo sul conto del proprietario dell'impianto e offre un pannello in tempo reale con le transazioni di tutti i punti, fatturazione automatica e una tariffa propria per ogni wallbox. Attivare il pagamento su una nuova wallbox richiede solo di registrarla e impostare la tariffa. Il terminale esiste in due formati di montaggio, su palo per gli esterni o a parete per garage, ed è pensato per impianti con più wallbox, come aziende, centri commerciali, hotel o gestori di flotte.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/it/nexo-terminale-pagamento-installazione/",
       "testo_link": "Leggi",
@@ -43,7 +43,7 @@
     {
       "id": "blog-121552",
       "titolo": "Eccedenza fotovoltaica: ricaricare con l'inverter SolaX",
-      "testo": "",
+      "testo": "Una wallbox SolaX è un caricatore per auto elettriche che utilizza l'energia prodotta da un impianto fotovoltaico con inverter SolaX. Il caricatore Trydan di V2C legge i dati dell'inverter tramite il Pocket WiFi V2, la chiavetta WiFi montata sull'inverter, e regola la corrente di ricarica in base all'eccedenza solare, interrogando i dati ogni 12 secondi di fabbrica. Il collegamento richiede Trydan dal firmware 1.6.11 e il Pocket WiFi V2 con firmware V2.033.20, entrambi connessi alla stessa rete domestica tramite richieste HTTP; se la comunicazione si interrompe, il display mostra un codice di errore, come ERR 04006 o ERR 04009.\n\nLa configurazione avviene nell'app V2C Cloud, dove si inseriscono il tipo di inverter SolaX, l'indirizzo IP della chiavetta e il tipo SolaX (0, 1 o 2), mentre il montaggio del caricatore spetta sempre a un installatore qualificato della rete V2C. Trydan non legge lo stato di carica della batteria SolaX: riceve solo i dati di produzione fotovoltaica e di scambio con la rete, per cui in un impianto ibrido con accumulo l'energia riempie prima la batteria di casa e solo in seguito aumenta la corrente destinata all'auto. Tra i modelli compatibili figurano il SolaX X1-Hybrid monofase e il X3-Hybrid trifase.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/it/cargare-auto-elettrica-inverter-solax/",
       "testo_link": "Leggi",

@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T11:36:56Z",
+  "aggiornato": "2026-12-07T13:01:12Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Wallbox zu Hause installieren: Wer, Anforderungen, Dauer",
-      "testo": "",
+      "testo": "Die Installation einer Wallbox zu Hause besteht darin, eine feste Ladestation für das Elektroauto an der Wand zu montieren, die über eine eigene Leitung mit dem Schaltkasten verbunden und durch einen Fehlerstromschutzschalter abgesichert ist. Die Arbeit übernimmt ein zugelassener Installateur gemäß dem italienischen Dekret DM 37/2008, der am Ende die Konformitätserklärung ausstellt. Nötig sind ausreichende Leistung am Zähler, Platz im Schaltkasten und eine eigene Leitung; bei Trydan genügt ein Fehlerstromschutzschalter Typ A, da das Gerät serienmäßig Gleichstromfehler ab 6 mA erkennt. Mit dem dynamischen Lastmanagement über die V2C ControlBox nutzt die Ladestation nur die freie Leistung, mindestens 1,4 kW, sodass oft keine Erhöhung der Vertragsleistung nötig ist.\n\nIn einer privaten Garage genügt eine schriftliche Mitteilung an die Hausverwaltung, wenn die Arbeiten keine Gemeinschaftsbereiche betreffen; andernfalls entscheidet die Eigentümerversammlung. Die Montage von Trydan dauert etwa 30 Minuten; die Gesamtdauer hängt von der Entfernung zwischen Schaltkasten und Stellplatz ab. Ab dem 1. Januar 2027 wird außerdem der CIR nach Anhang X der Norm CEI 0-21 verpflichtend.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lesen",
@@ -26,7 +26,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C stellt Nexo vor: ein Zahlungsterminal für alles",
-      "testo": "",
+      "testo": "V2C hat Nexo vorgestellt, ein Zahlungsterminal, das nur einmal installiert wird und mit allen V2C-Ladestationen derselben Anlage verbunden werden kann, unabhängig vom Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro und künftige Modelle. Der Nutzer tippt auf den Bildschirm, wählt die Ladestation aus, an der sein Fahrzeug angeschlossen ist, und bezahlt per Karte, kontaktlos oder mit dem Smartphone – ohne an jedem Ladepunkt ein eigenes Lesegerät zu benötigen oder eine App herunterladen zu müssen.\n\nNexo läuft auf der Software V2C Payments, die jede Zahlung verwaltet: 95 % des Betrags werden automatisch auf das Konto des Anlagenbetreibers überwiesen, dazu gibt es ein Echtzeit-Dashboard mit den Transaktionen aller Ladepunkte, automatische Rechnungsstellung und einen eigenen Tarif für jede Ladestation. Um eine neue Ladestation freizuschalten, muss sie nur angemeldet und mit einem Tarif versehen werden. Das Terminal gibt es in zwei Montagevarianten, auf einem Pfosten für den Außenbereich oder an der Wand für Garagen, und richtet sich an Anlagen mit mehreren Ladestationen, etwa Unternehmen mit eigenen Parkplätzen, Einkaufszentren, Hotels oder Flottenbetreiber.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/de/nexo-bezahlterminal-installation/",
       "testo_link": "Lesen",
@@ -43,7 +43,7 @@
     {
       "id": "blog-121552",
       "titolo": "Photovoltaik-Überschuss: Laden mit dem SolaX-Wechselrichter",
-      "testo": "",
+      "testo": "Eine SolaX-Wallbox ist ein Ladegerät für Elektroautos, das die von einer Photovoltaikanlage mit SolaX-Wechselrichter erzeugte Energie nutzt. Das Ladegerät Trydan von V2C liest die Wechselrichterdaten über den Pocket WiFi V2, den am Wechselrichter angebrachten WLAN-Stick, aus und passt den Ladestrom entsprechend dem Solarüberschuss an, wobei die Daten werkseitig alle 12 Sekunden abgefragt werden. Die Verbindung erfordert Trydan ab Firmware 1.6.11 und den Pocket WiFi V2 mit Firmware V2.033.20, beide verbunden mit demselben Heimnetzwerk über HTTP-Anfragen; wird die Kommunikation unterbrochen, zeigt das Display einen Fehlercode an, etwa ERR 04006 oder ERR 04009.\n\nDie Einrichtung erfolgt in der App V2C Cloud, in der der Wechselrichtertyp SolaX, die IP-Adresse des Sticks und der SolaX-Typ (0, 1 oder 2) eingegeben werden, während die Montage des Ladegeräts stets einem qualifizierten Installateur aus dem V2C-Netzwerk obliegt. Trydan liest den Ladezustand der SolaX-Batterie nicht aus: Es erhält nur die Daten zur Photovoltaikproduktion und zum Netzaustausch, weshalb sich bei einer Hybridanlage mit Speicher zunächst der Hausspeicher füllt und erst danach der für das Auto bestimmte Ladestrom steigt. Zu den kompatiblen Modellen zählen der einphasige SolaX X1-Hybrid und der dreiphasige X3-Hybrid.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",

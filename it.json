@@ -2,22 +2,8 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T09:00:46Z",
+  "aggiornato": "2026-12-07T09:30:28Z",
   "notizie": [
-    {
-      "id": "blog-462289",
-      "titolo": "App V2C Cloud: Bluetooth più rapido e WiFi più veloce",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/app-v2c-cloud-bluetooth-wifi-768x448.jpg",
-      "link": "https://v2charge.com/it/nuovo-aggiornamento-app-v2c-cloud-bluetooth-wifi/",
-      "testo_link": "Scopri",
-      "categoria": "App",
-      "pubblico": "tutti",
-      "paesi": [],
-      "marche": [],
-      "dal": "2027-01-05",
-      "al": "2027-01-26",
-      "fissata": false
-    },
     {
       "id": "blog-171866",
       "titolo": "Installare la wallbox a casa: chi la fa, requisiti e tempi",
@@ -33,35 +19,7 @@
         "altre"
       ],
       "dal": "2026-12-29",
-      "al": "2027-01-19",
-      "fissata": false
-    },
-    {
-      "id": "blog-458584",
-      "titolo": "Nuovo Trydan ISO 15118-20: Plug & Charge e V2G",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/trydan-iso-matelec-768x448.jpg",
-      "link": "https://v2charge.com/it/nuovo-trydan-iso-matelec-2026/",
-      "testo_link": "Scopri",
-      "categoria": "Novità V2C",
-      "pubblico": "tutti",
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-22",
-      "al": "2027-01-12",
-      "fissata": false
-    },
-    {
-      "id": "blog-176820",
-      "titolo": "Ricaricare col sole: Trydan si collega ai microinverter Enphase",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/wallbox-enphase-trydan-768x448.webp",
-      "link": "https://v2charge.com/it/microinverter-enphase-connessione-diretta-trydan/",
-      "testo_link": "Leggi",
-      "categoria": "Energia",
-      "pubblico": "privati",
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-15",
-      "al": "2027-01-05",
+      "al": "",
       "fissata": false
     },
     {

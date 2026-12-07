@@ -2,6 +2,39 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T08:45:00Z",
-  "notizie": []
+  "aggiornato": "2026-12-07T09:30:28Z",
+  "notizie": [
+    {
+      "id": "blog-171866",
+      "titolo": "Installing a home wallbox: who, requirements and timing",
+      "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
+      "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
+      "testo_link": "Read",
+      "categoria": "Guida",
+      "pubblico": "privati",
+      "paesi": [
+        "IT"
+      ],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-29",
+      "al": "",
+      "fissata": false
+    },
+    {
+      "id": "blog-121552",
+      "titolo": "Solar surplus: charging with the SolaX inverter",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
+      "link": "https://v2charge.com/charge-electric-car-solax-solar-inverter/",
+      "testo_link": "Read",
+      "categoria": "Energia",
+      "pubblico": "privati",
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-08",
+      "al": "2026-12-29",
+      "fissata": false
+    }
+  ]
 }

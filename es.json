@@ -2,11 +2,12 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T10:00:24Z",
+  "aggiornato": "2026-12-07T10:48:59Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Instalar el cargador en casa: quién, requisitos y plazos",
+      "testo": "",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Leer",
@@ -25,6 +26,7 @@
     {
       "id": "blog-121552",
       "titolo": "Excedente fotovoltaico: cargar con el inversor SolaX",
+      "testo": "",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/",
       "testo_link": "Leer",

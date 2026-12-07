@@ -2,11 +2,12 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T10:00:24Z",
+  "aggiornato": "2026-12-07T10:48:59Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Wallbox zu Hause installieren: Wer, Anforderungen, Dauer",
+      "testo": "",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lesen",
@@ -25,6 +26,7 @@
     {
       "id": "blog-121552",
       "titolo": "Photovoltaik-Überschuss: Laden mit dem SolaX-Wechselrichter",
+      "testo": "",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",

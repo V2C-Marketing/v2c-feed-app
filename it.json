@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T14:51:42Z",
+  "aggiornato": "2026-12-08T08:14:57Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installare la ricarica a casa: chi la fa, requisiti e tempi",
-      "testo": "L'installazione di una stazione di ricarica a casa richiede un **installatore abilitato**, che rilascia la dichiarazione di conformità prevista dal DM 37/2008. Il lavoro riguarda chi vuole ricaricare l'auto elettrica in garage o box privato, con un caricatore come **Trydan**, collegato con una linea dedicata e protetto da un differenziale di tipo A. Grazie alla gestione dinamica della potenza tramite il **V2C ControlBox**, il caricatore usa solo l'energia libera, con un minimo di 1,4 kW, evitando spesso l'aumento della potenza al contatore.\n\nIl montaggio di Trydan richiede circa **30 minuti**, mentre i tempi complessivi dipendono dalla distanza tra quadro e posto auto. In condominio, se il box è di proprietà e i lavori non toccano le parti comuni, basta una comunicazione scritta all'amministratore. Dal 1° gennaio 2027 sarà obbligatorio il CIR previsto dall'Allegato X della norma CEI 0-21 per i nuovi punti di ricarica privati.",
+      "testo": "Se il tuo posto auto è un box di proprietà all'interno di un condominio, installare il caricatore non richiede il via libera dell'assemblea: basta una comunicazione scritta all'amministratore, se la linea non attraversa le parti comuni.\n\nA installarlo è sempre un installatore abilitato, che controlla contatore, quadro elettrico e distanza dal posto auto, e alla fine ti consegna la dichiarazione di conformità. Con la gestione dinamica della potenza, il caricatore Trydan usa solo la potenza libera del contatore, quindi quasi mai serve chiedere più potenza al fornitore, e il montaggio richiede circa **30 minuti**. Nel blog trovi la guida completa, passo dopo passo, e la novità sul **CIR**, obbligatorio dal **2027**.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Leggi",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lancia Nexo, un unico terminale di pagamento",
-      "testo": "V2C presenta **Nexo**, un unico terminale di pagamento che si installa una sola volta e si collega a tutti i caricatori V2C di un impianto, indipendentemente dal modello. Il cliente tocca lo schermo, sceglie il caricatore a cui è collegato il veicolo e paga con carta, contactless o smartphone, senza app da scaricare né lettori su ogni punto di ricarica.\n\nA differenza di un terminale integrato in un singolo caricatore, Nexo funziona con tutti i modelli V2C contemporaneamente (Trydan, Trydan Pro, Alva, Denka, Pole Pro), riducendo i terminali da gestire. Si basa su **V2C Payments**, che trasferisce automaticamente i pagamenti lasciando il **95 %** al titolare. È pensato per impianti con più punti di ricarica ed è disponibile in versione da palo o da parete.",
+      "testo": "Basta un solo terminale per incassare su tutti i caricatori del tuo impianto, qualunque sia il modello. Funziona così **Nexo**, il nuovo terminale di pagamento di V2C: si installa una volta sola e resta collegato a ogni caricatore V2C che hai, oggi o in futuro.\n\nPer chi ricarica è semplice: tocca lo schermo, sceglie il caricatore dove ha collegato l'auto e paga con carta, contactless o cellulare. La ricarica parte subito. Nexo funziona su **V2C Payments**, che ti trasferisce automaticamente il **95%** di ogni incasso, e si monta su palo o a parete a seconda dello spazio. Nella pagina di Nexo trovi come funziona, con demo interattiva e confronto con il POS integrato.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/it/nexo-terminale-pagamento-installazione/",
       "testo_link": "Leggi",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Eccedenza fotovoltaica: ricaricare con l'inverter SolaX",
-      "testo": "Il caricatore Trydan di V2C può ricaricare l'auto elettrica con l'eccedenza solare di un impianto fotovoltaico con inverter SolaX, leggendo i dati di produzione tramite la chiavetta Pocket WiFi V2. Il collegamento funziona dal firmware **1.6.11** di Trydan, abbinato al firmware **V2.033.20** della chiavetta, con comunicazione via WiFi nella rete di casa; se si interrompe, il display mostra un codice di errore.\n\nLa soluzione riguarda impianti con inverter come il **SolaX X1-Hybrid**, monofase, o il trifase X3-Hybrid; nell'elenco di compatibilità V2C aggiornato al **25 settembre 2026** compare anche il modello X1 Boost. Trydan non legge lo stato di carica della batteria SolaX, ma solo l'eccedenza verso la rete, quindi in un impianto con accumulo la ricarica dell'auto aumenta dopo che la batteria di casa si è riempita. Il montaggio del caricatore spetta sempre a un installatore qualificato della rete V2C.",
+      "testo": "Se il tuo impianto fotovoltaico ha un inverter SolaX, il tuo Trydan può ricaricare l'auto solo con l'energia che ti avanza, alzando e abbassando la corrente in base a quanto produci in quel momento.\n\nTrydan legge i dati dell'inverter tramite la chiavetta **Pocket WiFi V2**, che deve avere il firmware **V2.033.20**, mentre il caricatore deve avere almeno la versione **1.6.11**. Nell'app V2C Cloud basta scegliere SolaX, inserire l'IP della chiavetta e il tipo di impianto. Se vedi gli errori ERR 04006 o ERR 04009, la comunicazione tra i due dispositivi si è interrotta. Trydan non legge la batteria dell'inverter, quindi se hai un accumulo, questo si carica per primo e all'auto arriva meno corrente. Nel blog trovi la guida completa, con i passaggi e i requisiti per farlo funzionare.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/it/cargare-auto-elettrica-inverter-solax/",
       "testo_link": "Leggi",

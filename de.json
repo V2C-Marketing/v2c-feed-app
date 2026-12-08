@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T14:51:42Z",
+  "aggiornato": "2026-12-08T08:14:57Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Ladestation zu Hause installieren: Wer, Anforderungen, Dauer",
-      "testo": "Die Installation einer Ladestation zu Hause erfordert einen **zugelassenen Installateur**, der die nach DM 37/2008 vorgeschriebene Konformitätserklärung ausstellt. Die Arbeit richtet sich an alle, die ihr Elektroauto in der Garage oder im privaten Stellplatz laden möchten, mit einer Ladestation wie **Trydan**, die über eine eigene Leitung angeschlossen und durch einen FI-Schutzschalter Typ A abgesichert wird. Dank der dynamischen Leistungssteuerung über die **V2C ControlBox** nutzt die Ladestation nur die freie Leistung, mit einem Minimum von 1,4 kW, wodurch oft keine Erhöhung der Anschlussleistung nötig ist.\n\nDie Montage von Trydan dauert etwa **30 Minuten**, während die Gesamtzeit von der Entfernung zwischen Verteilerkasten und Stellplatz abhängt. In einer Eigentümergemeinschaft genügt bei einem privaten Stellplatz, wenn die Arbeiten keine Gemeinschaftsflächen betreffen, eine schriftliche Mitteilung an die Hausverwaltung. Ab dem 1. Januar 2027 wird das CIR gemäß Anhang X der Norm CEI 0-21 für neue private Ladepunkte verpflichtend.",
+      "testo": "Wer in einer Eigentümergemeinschaft einen eigenen Stellplatz besitzt, braucht für die Installation der Ladestation keine Zustimmung der Versammlung: eine schriftliche Mitteilung an die Verwaltung reicht, solange die Leitung nicht durch Gemeinschaftsflächen führt.\n\nInstalliert wird immer von einer zugelassenen Elektrofachkraft, die Zähler, Sicherungskasten und Abstand zum Stellplatz prüft und am Ende die Konformitätserklärung übergibt. Mit dynamischem Lastmanagement nutzt die Ladestation Trydan nur die am Zähler freie Leistung, sodass fast nie mehr Netzanschlussleistung beantragt werden muss, und die Montage selbst dauert rund **30 Minuten**. Im Blog findest du die komplette Schritt-für-Schritt-Anleitung und die Neuerung zum **CIR**, verpflichtend ab **2027**.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lesen",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C stellt Nexo vor: ein Zahlungsterminal für alles",
-      "testo": "V2C stellt **Nexo** vor, ein einziges Zahlungsterminal, das nur einmal installiert wird und mit allen V2C-Ladestationen einer Anlage verbunden wird, unabhängig vom Modell. Der Kunde berührt den Bildschirm, wählt die Ladestation aus, an der sein Fahrzeug hängt, und zahlt mit Karte, kontaktlos oder Smartphone, ohne App und ohne Lesegerät an jeder Ladestation.\n\nAnders als ein in eine einzelne Ladestation integriertes Zahlungsterminal funktioniert Nexo gleichzeitig mit allen V2C-Modellen (Trydan, Trydan Pro, Alva, Denka, Pole Pro) und verringert so die Zahl der zu wartenden Terminals. Es basiert auf **V2C Payments**, das Zahlungen automatisch überweist und **95 %** beim Betreiber belässt, mit Echtzeit-Übersicht und automatischer Rechnungsstellung. Geeignet für Anlagen mit mehreren Ladestationen, montierbar auf Mast oder Wand.",
+      "testo": "Ein einziges Terminal genügt, um an allen Ladestationen deiner Anlage zu kassieren – egal welches Modell. So funktioniert **Nexo**, das neue Bezahlterminal von V2C: einmal installiert, bleibt es mit jeder V2C-Ladestation verbunden, die du heute hast oder künftig hinzufügst.\n\nFür deinen Kunden ist es einfach: Bildschirm berühren, Ladestation mit dem eigenen Fahrzeug auswählen und mit Karte, kontaktlos oder Handy bezahlen. Der Ladevorgang startet sofort. Nexo läuft über **V2C Payments**, das dir automatisch **95 %** jeder Zahlung überweist, und wird je nach Platz auf einem Pfosten oder an der Wand montiert. Auf der Nexo-Seite erfährst du mehr, mit interaktiver Demo und Vergleich zum integrierten Kartenterminal.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/de/nexo-bezahlterminal-installation/",
       "testo_link": "Lesen",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Photovoltaik-Überschuss: Laden mit dem SolaX-Wechselrichter",
-      "testo": "Die Ladestation Trydan von V2C kann das Elektroauto mit dem Solarüberschuss einer Photovoltaikanlage mit SolaX-Wechselrichter laden, indem sie die Produktionsdaten über das Pocket WiFi V2 ausliest. Die Verbindung funktioniert ab der Firmware **1.6.11** von Trydan zusammen mit der Firmware **V2.033.20** des Geräts, mit WiFi-Kommunikation im Heimnetzwerk; bei einer Unterbrechung zeigt das Display einen Fehlercode an.\n\nDie Lösung betrifft Anlagen mit Wechselrichtern wie dem einphasigen **SolaX X1-Hybrid** oder dem dreiphasigen X3-Hybrid; in der von V2C zum **25. September 2026** aktualisierten Kompatibilitätsliste erscheint zudem das Modell X1 Boost. Trydan liest den Ladestand der SolaX-Batterie nicht aus, sondern nur den Überschuss ins Netz, sodass bei einer Anlage mit Speicher die Ladeleistung des Autos erst steigt, nachdem sich der Hausspeicher gefüllt hat. Die Montage der Ladestation übernimmt stets ein qualifizierter Installateur aus dem V2C-Netzwerk.",
+      "testo": "Wenn deine Solaranlage einen SolaX-Wechselrichter hat, kann deine Trydan das Auto allein mit dem Solarüberschuss laden und die Ladeleistung je nach aktueller Produktion automatisch anpassen.\n\nTrydan liest die Wechselrichterdaten über den Dongle **Pocket WiFi V2** aus, der die Firmware **V2.033.20** braucht, während die Ladestation mindestens Version **1.6.11** haben muss. In der V2C-Cloud-App wählst du einfach SolaX aus und gibst die IP-Adresse des Dongles sowie den Anlagentyp ein. Erscheinen die Fehler ERR 04006 oder ERR 04009, ist die Verbindung zwischen beiden Geräten unterbrochen. Trydan liest den Batteriestand des Wechselrichters nicht aus: Hast du einen Speicher, lädt sich dieser zuerst, und das Auto bekommt weniger Strom. Im Blog findest du die komplette Anleitung mit allen Schritten und Voraussetzungen.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",

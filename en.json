@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-07T14:51:42Z",
+  "aggiornato": "2026-12-08T08:14:57Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installing a home charger: who, requirements and timing",
-      "testo": "Installing a charger at home requires a **licensed installer**, who issues the compliance declaration required under DM 37/2008. The work is for anyone wanting to charge an electric car in a garage or private parking space, using a charger such as **Trydan**, connected through a dedicated line and protected by a type A residual-current device. Thanks to dynamic power management via the **V2C ControlBox**, the charger uses only the available power, with a minimum of 1.4 kW, often avoiding the need to increase the contracted power.\n\nMounting the Trydan takes about **30 minutes**, while the total time depends on the distance between the electrical panel and the parking space. In an apartment building, if the space is privately owned and the work doesn't affect common areas, a written notice to the building manager is enough. From 1 January 2027, the CIR required under Annex X of the CEI 0-21 standard will become mandatory for new private charging points.",
+      "testo": "If your parking spot is privately owned within a block of flats, installing the charger doesn't need the board's approval: a written notice to the building manager is enough, as long as the line doesn't run through shared areas.\n\nIt's always fitted by a licensed installer, who checks the meter, the fuse board and the distance to the parking spot, then hands over the compliance certificate. With dynamic power management, the Trydan charger only uses the power left free at the meter, so you'll rarely need to request more power from the utility, and the installation itself takes about **30 minutes**. The blog has the full step-by-step guide, plus what's changing with the **CIR**, mandatory from **2027**.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Read",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C launches Nexo, one payment terminal for it all",
-      "testo": "V2C introduces **Nexo**, a single payment terminal installed once and connected to every V2C charger in an installation, whatever the model. The customer taps the screen, selects the charger their vehicle is plugged into, and pays by card, contactless or mobile, with no apps to download and no reader at each charging point.\n\nUnlike a payment terminal built into one specific charger, Nexo works with all V2C models at once (Trydan, Trydan Pro, Alva, Denka, Pole Pro), cutting the number of terminals to maintain. It runs on **V2C Payments**, which transfers payments automatically and leaves **95%** for the owner, with a real-time dashboard and automatic invoicing. It suits installations with several chargers and mounts on a pole or on a wall.",
+      "testo": "One terminal is enough to take payments at every charger in your installation, whatever the model. That's **Nexo**, V2C's new payment terminal: install it once and it stays connected to every V2C charger you own, now or in the future.\n\nFor your customer it's simple: tap the screen, pick the charger their car is plugged into, and pay by card, contactless or phone. Charging starts right away. Nexo runs on **V2C Payments**, which transfers you **95%** of every payment automatically, and mounts on a pole or wall depending on the space. The Nexo page has the full breakdown, with an interactive demo and a comparison against a built-in card reader.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/nexo-payment-terminal-installation/",
       "testo_link": "Read",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Solar surplus: charging with the SolaX inverter",
-      "testo": "V2C's Trydan charger can charge the electric car using the solar surplus from a photovoltaic installation with a SolaX inverter, by reading production data through the Pocket WiFi V2 device. The connection works from Trydan firmware **1.6.11** onward, paired with firmware **V2.033.20** on the device, communicating over WiFi on the home network; if the connection drops, the display shows an error code.\n\nThe solution applies to installations with inverters such as the single-phase **SolaX X1-Hybrid** or the three-phase X3-Hybrid; V2C's compatibility list, updated as of **25 September 2026**, also includes the X1 Boost model. Trydan does not read the SolaX battery's state of charge, only the surplus sent to the grid, so in a setup with storage, the car's charging power only increases once the home battery is full. Installation of the charger is always carried out by a qualified installer from the V2C network.",
+      "testo": "If your solar setup has a SolaX inverter, your Trydan can charge the car using only your solar surplus, raising and lowering the current depending on what you're producing at that moment.\n\nTrydan reads the inverter data through the **Pocket WiFi V2** dongle, which needs firmware **V2.033.20**, while the charger needs at least version **1.6.11**. In the V2C Cloud app, you just pick SolaX, enter the dongle's IP and the installation type. If you see the errors ERR 04006 or ERR 04009, communication between the two devices has dropped. Trydan doesn't read the inverter's battery, so if you have storage, it charges first and the car gets less power. The blog has the full guide, with the steps and requirements to get it running.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/charge-electric-car-solax-solar-inverter/",
       "testo_link": "Read",

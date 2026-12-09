@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-09T07:37:09Z",
+  "aggiornato": "2026-12-09T09:12:51Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Instalar o carregador em casa: quem, requisitos e prazos",
-      "testo": "Se o teu lugar de estacionamento é um box próprio dentro de um condomínio, instalar o carregador não precisa da aprovação da assembleia: basta uma comunicação escrita ao administrador, desde que a linha não passe por zonas comuns.\n\nA instalação é sempre feita por um instalador autorizado, que verifica o contador, o quadro elétrico e a distância até ao lugar, entregando no final a declaração de conformidade. Com a gestão dinâmica de potência, o carregador Trydan usa apenas a potência livre no contador, por isso raramente é preciso pedir mais potência ao fornecedor, e a montagem demora cerca de **30 minutos**. No blog encontras o guia completo, passo a passo, e a novidade sobre o **CIR**, obrigatório a partir de **2027**.",
+      "testo": "Instalar um carregador em casa nem sempre significa aumentar a potência contratada: com a gestão dinâmica, o equipamento usa apenas a potência livre e o contador não dispara.\n\nA montagem do **Trydan** demora cerca de **30 minutos**, embora o trabalho completo dependa da distância entre o quadro elétrico e o lugar de estacionamento. É sempre um instalador autorizado que o executa e entrega a declaração de conformidade exigida por lei. Numa garagem própria basta uma comunicação escrita ao administrador; só quando a linha atravessa zonas comuns é que a assembleia decide. A partir de **janeiro de 2027**, os novos pontos de carga privados terão de cumprir o CIR. No blog encontras todos os passos, os prazos e o que muda em condomínios.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/",
       "testo_link": "Ler",
@@ -22,12 +22,16 @@
       "dal": "2026-12-29",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "⚡ O contador não precisa de mais potência para carregares o carro em casa.\nA montagem do Trydan demora cerca de 30 minutos.\nÉ sempre um instalador autorizado que a executa e entrega a declaração de conformidade.\nNuma garagem própria basta uma comunicação escrita ao administrador.\nA partir de janeiro de 2027, os novos pontos de carga privados terão de cumprir o CIR.\nLink na bio.\n\n#v2c #carroeletrico #carregadorcarro #carregarcasa #instaladorautorizado #condominio #trydan #mobilidadeeletrica",
+        "linkedin": "Instalar um carregador em casa nem sempre significa aumentar a potência contratada.\n\nCom a gestão dinâmica, o equipamento usa apenas a potência livre, o contador não dispara e muitas vezes não é preciso pedir um aumento ao comercializador.\n\nA montagem do Trydan demora cerca de 30 minutos, embora o trabalho completo dependa da distância entre o quadro elétrico e o lugar de estacionamento. É sempre um instalador autorizado que o executa e entrega a declaração de conformidade exigida por lei.\n\nNuma garagem própria basta uma comunicação escrita ao administrador; só quando a linha atravessa zonas comuns é que a assembleia decide. A partir de janeiro de 2027, os novos pontos de carga privados terão de cumprir o CIR.\n\nTodos os passos no blog: https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/\n\n#v2c #carroeletrico #carregarcasa #condominio #instaladores",
+        "facebook": "Carregar o carro em casa nem sempre significa aumentar a potência contratada: com a gestão dinâmica, o carregador usa apenas a potência livre. A montagem do Trydan demora cerca de 30 minutos, sempre feita por um instalador autorizado. Numa garagem própria basta uma comunicação escrita ao administrador. Todos os detalhes aqui: https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/\n\n#v2c #carroeletrico #carregarcasa"
+      }
     },
     {
       "id": "wp-es-444848",
       "titolo": "V2C lança o Nexo, um único terminal de pagamento",
-      "testo": "Já não precisas de um leitor de cartão em cada ponto de carregamento da tua instalação. **Nexo**, o novo terminal de pagamento da V2C, instala-se uma única vez e liga-se a todos os carregadores V2C que tiveres, seja qual for o modelo.\n\nO teu cliente toca no ecrã, escolhe o carregador e paga com cartão, contactless ou telemóvel; o carregamento arranca de imediato. O Nexo funciona com Trydan, Trydan Pro, Alva, Denka e Pole Pro, e assenta no **V2C Payments**, que transfere automaticamente **95%** de cada pagamento para a tua conta. Na página do Nexo encontras a demonstração interativa e a comparação com o terminal integrado.",
+      "testo": "Se geres vários carregadores, podes cobrar todas as recargas com um único terminal. O **Nexo** instala-se uma vez e liga-se a todos os carregadores V2C da tua instalação, seja qual for o modelo: Trydan, Trydan Pro, Alva, Denka, Pole Pro. O teu cliente toca no ecrã, escolhe o carregador e paga com cartão, contactless ou telemóvel, e a carga arranca de imediato.\n\nFunciona sobre o V2C Payments: recebes **95%** de cada recarga, com painel em tempo real e faturação automática. Instala-se em poste ou em parede, consoante o espaço. Na página do Nexo encontras uma demonstração interativa e a comparação com o terminal de pagamento integrado em cada carregador.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/pt-pt/nexo-terminal-pagamento-instalacao/",
       "testo_link": "Ler",
@@ -40,12 +44,16 @@
       "dal": "2026-12-15",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "Geres vários carregadores e um terminal para cada um? Com o Nexo, basta um só 🔌\nInstala-se uma vez e funciona com Trydan, Trydan Pro, Alva, Denka e Pole Pro.\nO teu cliente toca no ecrã, escolhe o carregador, paga com cartão ou telemóvel, e a carga arranca de imediato.\nFicas com 95% de cada recarga graças ao V2C Payments.\nLink na bio.\n\n#v2c #nexo #recarga #carregadores #v2cpayments #mobilidadeeletrica #pontosdecarregamento #inovacao",
+        "linkedin": "A V2C lança o Nexo, um terminal de pagamento pensado para quem gere vários carregadores.\n\nInstala-se uma vez e liga-se a todos os carregadores V2C da tua instalação, seja qual for o modelo: Trydan, Trydan Pro, Alva, Denka, Pole Pro. O teu cliente toca no ecrã, escolhe o carregador e paga com cartão, contactless ou telemóvel.\n\nO Nexo funciona sobre o V2C Payments: recebes 95% de cada recarga diretamente na tua conta, com painel em tempo real e faturação automática. Ativar o pagamento num carregador novo leva apenas dois passos.\n\nInstala-se em poste ou em parede, consoante o espaço disponível. Na página do Nexo encontras uma demonstração interativa e a comparação com o terminal integrado em cada carregador.\n\nhttps://v2charge.com/pt-pt/nexo-terminal-pagamento-instalacao/\n\n#v2c #nexo #recarga #gestoresderecarga #instaladores",
+        "facebook": "Geres vários carregadores? Com o Nexo cobras todas as recargas a partir de um único terminal, seja qual for o modelo: Trydan, Trydan Pro, Alva, Denka, Pole Pro. O teu cliente toca no ecrã, escolhe o carregador e paga com cartão ou telemóvel, e a carga arranca de imediato.\n\nhttps://v2charge.com/pt-pt/nexo-terminal-pagamento-instalacao/\n\n#v2c #nexo #recarga #carregadores"
+      }
     },
     {
       "id": "blog-121552",
       "titolo": "Excedente fotovoltaico: carregar com o inversor SolaX",
-      "testo": "Se a tua casa tem um inversor SolaX, o teu Trydan pode ler os dados dele e ajustar a carga do carro ao excedente solar, sem instalar um contador extra no quadro elétrico.\n\nA ligação passa pelo **Pocket WiFi V2** do inversor, com firmware V2.033.20, e um Trydan com firmware **1.6.11** ou posterior, ambos na **mesma rede doméstica**. Na app basta indicar o inversor, o endereço IP e o tipo (0, 1 ou 2). O Trydan não lê a bateria do SolaX: carrega com o que sobra depois de o acumulador de casa encher. Se aparecer um erro ERR 04006 ou ERR 04009, é uma falha de comunicação com a pen. No blog está o guia completo para verificar e atualizar essa versão passo a passo.",
+      "testo": "Se a tua instalação solar tem um inversor SolaX, o Trydan consegue carregar o carro só com a energia que sobra, sem mais nenhum esforço da tua parte. O carregador consulta os dados do inversor **a cada 12 segundos** e sobe ou desce a corrente de carga conforme o que o sol está a produzir.\n\nA ligação passa pelo **Pocket WiFi V2**, o dispositivo que a SolaX instala no inversor e que partilha os dados na rede de casa. O Trydan não lê o estado da bateria, por isso, se tiveres acumulador, ele enche-se primeiro e só depois sobe a carga do carro. Instalar o carregador exige sempre um instalador autorizado. No blog encontras todos os requisitos e o passo a passo para configurar a partir da app.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/",
       "testo_link": "Ler",
@@ -56,7 +64,11 @@
       "dal": "2026-12-08",
       "al": "2026-12-29",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "O teu carregador verifica o sol a cada 12 segundos. ☀️\nCom um inversor SolaX, o Trydan carrega o teu carro só com o excedente solar, sem mais esforço nenhum.\nTens acumulador? Ele enche-se primeiro, só depois sobe a carga do carro.\nA instalação é sempre feita por um instalador autorizado.\nLink na bio 🔗\n\n#v2c #trydan #fotovoltaico #carroeletrico #cargasolar #autoconsumo #energiasolar",
+        "linkedin": "Se geres instalações fotovoltaicas com inversor SolaX, esta novidade interessa aos teus clientes. O Trydan da V2C consegue carregar o carro elétrico só com o excedente solar: o carregador consulta os dados do inversor a cada 12 segundos e ajusta a corrente de carga conforme a produção.\n\nA ligação passa pelo Pocket WiFi V2 da SolaX, na rede de casa. Se a instalação tiver acumulador, ele enche-se primeiro e só depois sobe a carga do carro, porque o Trydan não lê o estado de carga da bateria.\n\nA instalação é sempre feita por um instalador autorizado. Todos os requisitos e a configuração passo a passo estão no blog da V2C.\n\nhttps://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/\n\n#v2c #fotovoltaico #cargasolar #instaladores",
+        "facebook": "Tens uma instalação solar com inversor SolaX? O Trydan da V2C consegue carregar o teu carro elétrico só com o excedente, verificando a produção a cada 12 segundos. Se também tiveres acumulador, ele enche-se primeiro. A instalação é sempre feita por um instalador autorizado. Todos os detalhes aqui: https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/\n\n#v2c #fotovoltaico #cargasolar"
+      }
     }
   ]
 }

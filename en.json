@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-09T07:37:09Z",
+  "aggiornato": "2026-12-09T09:12:51Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installing a home charger: who, requirements and timing",
-      "testo": "If your parking spot is privately owned within a block of flats, installing the charger doesn't need the board's approval: a written notice to the building manager is enough, as long as the line doesn't run through shared areas.\n\nIt's always fitted by a licensed installer, who checks the meter, the fuse board and the distance to the parking spot, then hands over the compliance certificate. With dynamic power management, the Trydan charger only uses the power left free at the meter, so you'll rarely need to request more power from the utility, and the installation itself takes about **30 minutes**. The blog has the full step-by-step guide, plus what's changing with the **CIR**, mandatory from **2027**.",
+      "testo": "Installing a charger at home doesn't always mean upgrading your contracted power: with dynamic power management, the device only draws what's free, so the meter never trips.\n\nMounting the **Trydan** takes about **30 minutes**, though the full job depends on the distance between the fuse board and the parking spot. A licensed installer always carries out the work and issues the compliance declaration required by law. In a private garage, a written notice to the building manager is enough; only a line running through shared areas needs a vote from the owners' meeting. From **January 2027**, new private charging points will need to meet the CIR requirement. The blog covers every step, the timeframes, and what changes in shared buildings.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Read",
@@ -22,12 +22,16 @@
       "dal": "2026-12-29",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "⚡ Your meter doesn't need more power to charge your car at home.\nMounting the Trydan takes about 30 minutes.\nA licensed installer always does the work and issues the compliance declaration.\nIn a private garage, a written notice to the building manager is enough.\nFrom January 2027, new private charging points will need to meet the CIR.\nLink in bio.\n\n#v2c #electriccar #evcharging #homecharging #licensedinstaller #trydan #evlife #sharedbuilding",
+        "linkedin": "Installing a charger at home doesn't always mean upgrading your contracted power.\n\nWith dynamic power management, the device only draws what's free, so the meter never trips and you often don't need to request an increase from your supplier.\n\nMounting the Trydan takes about 30 minutes, though the full job depends on the distance between the fuse board and the parking spot. A licensed installer always carries out the work and issues the compliance declaration required by law.\n\nIn a private garage, a written notice to the building manager is enough; only a line running through shared areas needs a vote from the owners' meeting. From January 2027, new private charging points will need to meet the CIR requirement.\n\nEvery step is on the blog: https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/\n\n#v2c #evcharging #homecharging #sharedbuildings #installers",
+        "facebook": "Charging your car at home doesn't always mean upgrading your contracted power: with dynamic power management, the charger only draws what's free. Mounting the Trydan takes about 30 minutes, always carried out by a licensed installer. In a private garage, a written notice to the building manager is enough. Full details here: https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/\n\n#v2c #electriccar #evcharging"
+      }
     },
     {
       "id": "wp-es-444848",
       "titolo": "V2C launches Nexo, one payment terminal for it all",
-      "testo": "You no longer need a card reader at every charging point in your installation. **Nexo**, V2C's new payment terminal, installs once and connects to every V2C charger you have, whatever the model.\n\nYour customer taps the screen, picks the charger and pays by card, contactless or phone; charging starts right away. Nexo works with Trydan, Trydan Pro, Alva, Denka and Pole Pro, and runs on **V2C Payments**, which automatically transfers **95%** of every payment to your account. On the Nexo page you'll find the interactive demo and the comparison with a built-in card reader.",
+      "testo": "If you manage several chargers, you can take payment for every charge through a single terminal. **Nexo** installs once and connects to every V2C charger on your site, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card, contactless or phone, and charging starts right away.\n\nNexo runs on V2C Payments: you keep **95%** of every charge, with a real-time dashboard and automatic invoicing. It mounts on a pole or on a wall, depending on the space. On the Nexo page you'll find an interactive demo and a comparison with the payment terminal built into a single charger.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/nexo-payment-terminal-installation/",
       "testo_link": "Read",
@@ -40,12 +44,16 @@
       "dal": "2026-12-15",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "Managing several chargers and a card reader for each? Nexo cuts that down to one 🔌\nInstall it once and it works with Trydan, Trydan Pro, Alva, Denka and Pole Pro.\nYour customer taps the screen, picks their charger, pays by card or phone, and charging starts right away.\nYou keep 95% of every charge with V2C Payments.\nLink in bio.\n\n#v2c #nexo #evcharging #chargers #v2cpayments #electricmobility #chargingpoints #innovation",
+        "linkedin": "V2C launches Nexo, a payment terminal built for anyone managing several chargers.\n\nIt installs once and connects to every V2C charger on your site, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card, contactless or phone.\n\nNexo runs on V2C Payments: you keep 95% of every charge, paid straight into your account, with a real-time dashboard and automatic invoicing. Activating payment on a new charger takes just two steps.\n\nIt mounts on a pole or on a wall, depending on the space. On the Nexo page you'll find an interactive demo and a comparison with the payment terminal built into a single charger.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargingoperators #installers",
+        "facebook": "Managing several chargers? With Nexo you can take payment for every charge from a single terminal, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card or phone, and charging starts right away.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargers"
+      }
     },
     {
       "id": "blog-121552",
       "titolo": "Solar surplus: charging with the SolaX inverter",
-      "testo": "If your home has a SolaX inverter, your Trydan can read its data and adjust car charging to match solar surplus, without installing a separate meter in the fuse box.\n\nThe connection runs through the inverter's **Pocket WiFi V2**, with firmware V2.033.20, and a Trydan with firmware **1.6.11** or later, both on the **same home network**. In the app you just enter the inverter, its IP address and the type (0, 1 or 2). Trydan doesn't read the SolaX battery's charge level: it charges with whatever is left after the home storage fills up. If an ERR 04006 or ERR 04009 error appears, it's a communication issue with the dongle. The blog has the full guide to check and update that version step by step.",
+      "testo": "If your solar system has a SolaX inverter, Trydan can charge the car using only the surplus energy, with nothing extra to set up. The charger checks the inverter's data **every 12 seconds** and raises or lowers the charging current based on what the sun is producing.\n\nThe connection runs through the **Pocket WiFi V2**, the device SolaX fits onto the inverter that shares the data on the home network. Trydan doesn't read the battery's charge level, so if you have storage, it fills up first and the car's charging only increases afterward. Installing the charger always requires an authorized installer. The blog has all the requirements and the step-by-step guide to set it up from the app.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/charge-electric-car-solax-solar-inverter/",
       "testo_link": "Read",
@@ -56,7 +64,11 @@
       "dal": "2026-12-08",
       "al": "2026-12-29",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "Your charger checks the sun every 12 seconds. ☀️\nWith a SolaX inverter, Trydan charges your car using only the solar surplus, nothing extra to set up.\nGot battery storage? It fills up first, then the car's charging increases.\nInstallation is always done by an authorized installer.\nLink in bio 🔗\n\n#v2c #trydan #solarpower #evcharging #solarcharging #selfconsumption #electriccars",
+        "linkedin": "If you manage solar installations with a SolaX inverter, this is useful for your customers. Trydan by V2C can charge the electric car using only the solar surplus: the charger checks the inverter's data every 12 seconds and adjusts the charging current based on production.\n\nThe connection runs through SolaX's Pocket WiFi V2 on the home network. If the installation has battery storage, it fills up first and the car's charging only increases afterward, since Trydan doesn't read the battery's charge level.\n\nInstallation always requires an authorized installer. All requirements and the step-by-step setup are on the V2C blog.\n\nhttps://v2charge.com/charge-electric-car-solax-solar-inverter/\n\n#v2c #solarpower #evcharging #installers",
+        "facebook": "Got a solar installation with a SolaX inverter? Trydan by V2C can charge your electric car using only the surplus, checking production every 12 seconds. If you also have battery storage, it fills up first. Installation is always done by an authorized installer. Full details here: https://v2charge.com/charge-electric-car-solax-solar-inverter/\n\n#v2c #solarpower #evcharging"
+      }
     }
   ]
 }

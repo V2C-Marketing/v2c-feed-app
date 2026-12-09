@@ -2,12 +2,12 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-09T07:37:09Z",
+  "aggiornato": "2026-12-09T09:12:51Z",
   "notizie": [
     {
       "id": "blog-171866",
       "titolo": "Installer une borne chez soi : qui, conditions et délais",
-      "testo": "Si ta place de parking est un box en propriété dans une copropriété, installer la borne ne demande pas l'accord de l'assemblée générale : une simple information écrite au syndic suffit, tant que la ligne ne passe pas par les parties communes.\n\nL'installation est toujours réalisée par un installateur agréé, qui vérifie le compteur, le tableau électrique et la distance jusqu'à la place de parking, puis remet l'attestation de conformité. Avec la gestion dynamique de la puissance, la borne Trydan n'utilise que la puissance disponible au compteur, donc il est rarement nécessaire de demander plus de puissance au fournisseur, et le montage dure environ **30 minutes**. Sur le blog, tu trouveras le guide complet, étape par étape, et la nouveauté sur le **CIR**, obligatoire dès **2027**.",
+      "testo": "Installer une borne de recharge chez soi ne veut pas toujours dire augmenter la puissance souscrite : avec la gestion dynamique, l'appareil n'utilise que la puissance disponible et le compteur ne disjoncte pas.\n\nLe montage du **Trydan** prend environ **30 minutes**, même si le travail complet dépend de la distance entre le tableau électrique et la place de stationnement. C'est toujours un installateur agréé qui s'en charge et qui remet l'attestation de conformité exigée par la loi. Dans un garage privé, une simple notification écrite au syndic suffit ; seule une ligne traversant les parties communes requiert l'accord de l'assemblée. Dès **janvier 2027**, les nouveaux points de recharge privés devront respecter le CIR. Sur le blog, tu trouveras toutes les étapes, les délais et ce qui change en copropriété.",
       "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lire",
@@ -22,12 +22,16 @@
       "dal": "2026-12-29",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "⚡ Le compteur n'a pas besoin de plus de puissance pour recharger la voiture à la maison.\nLe montage du Trydan prend environ 30 minutes.\nC'est toujours un installateur agréé qui s'en charge, avec l'attestation de conformité.\nDans un garage privé, une notification écrite au syndic suffit.\nDès janvier 2027, les nouveaux points de recharge privés devront respecter le CIR.\nLien en bio.\n\n#v2c #voitureelectrique #bornederecharge #rechargeadomicile #installateuragree #copropriete #trydan #mobiliteelectrique",
+        "linkedin": "Installer une borne chez soi ne veut pas toujours dire augmenter la puissance souscrite.\n\nAvec la gestion dynamique, l'appareil n'utilise que la puissance disponible : le compteur ne disjoncte pas, et il n'est souvent pas nécessaire de demander une augmentation au fournisseur.\n\nLe montage du Trydan prend environ 30 minutes, même si le travail complet dépend de la distance entre le tableau électrique et la place de stationnement. C'est toujours un installateur agréé qui s'en charge et qui remet l'attestation de conformité exigée par la loi.\n\nDans un garage privé, une simple notification écrite au syndic suffit ; seule une ligne traversant les parties communes requiert l'accord de l'assemblée. Dès janvier 2027, les nouveaux points de recharge privés devront respecter le CIR.\n\nToutes les étapes sur le blog : https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/\n\n#v2c #voitureelectrique #bornederecharge #copropriete #installateurs",
+        "facebook": "Recharger la voiture à la maison ne veut pas dire augmenter la puissance souscrite : avec la gestion dynamique, la borne n'utilise que la puissance disponible. Le montage du Trydan prend environ 30 minutes, toujours réalisé par un installateur agréé. Dans un garage privé, une notification écrite au syndic suffit. Tous les détails ici : https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/\n\n#v2c #voitureelectrique #bornederecharge"
+      }
     },
     {
       "id": "wp-es-444848",
       "titolo": "V2C lance Nexo, un terminal de paiement unique",
-      "testo": "Tu n'as plus besoin d'un lecteur de carte à chaque point de charge de ton installation. **Nexo**, le nouveau terminal de paiement V2C, s'installe une seule fois et se connecte à toutes les bornes de recharge V2C que tu as, quel que soit le modèle.\n\nTon client touche l'écran, choisit sa borne et paie par carte, sans contact ou mobile ; la charge démarre aussitôt. Nexo fonctionne avec Trydan, Trydan Pro, Alva, Denka et Pole Pro, et s'appuie sur **V2C Payments**, qui transfère automatiquement **95 %** de chaque paiement sur ton compte. Sur la page Nexo, tu trouveras la démo interactive et la comparaison avec le terminal intégré.",
+      "testo": "Si tu gères plusieurs bornes de recharge, tu peux encaisser toutes les recharges avec un seul terminal. **Nexo** s'installe une fois et se connecte à toutes les bornes V2C de ton installation, quel que soit le modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro. Ton client touche l'écran, choisit la borne et paie par carte, sans contact ou mobile, et la recharge démarre aussitôt.\n\nNexo fonctionne avec V2C Payments : tu reçois **95 %** de chaque recharge, avec un tableau de bord en temps réel et une facturation automatique. Il s'installe sur poteau ou au mur, selon l'espace. Sur la page Nexo, retrouve une démo interactive et la comparaison avec le terminal de paiement intégré à chaque borne.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/fr/nexo-terminal-paiement-installation/",
       "testo_link": "Lire",
@@ -40,12 +44,16 @@
       "dal": "2026-12-15",
       "al": "",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "Plusieurs bornes de recharge, un seul terminal de paiement ? C'est exactement ça, Nexo 🔌\nIl s'installe une fois et fonctionne avec Trydan, Trydan Pro, Alva, Denka et Pole Pro.\nTon client touche l'écran, choisit sa borne, paie par carte ou mobile, et la recharge démarre aussitôt.\nTu gardes 95% de chaque recharge grâce à V2C Payments.\nLien en bio.\n\n#v2c #nexo #recharge #bornederecharge #v2cpayments #mobiliteelectrique #pointsderecharge #innovation",
+        "linkedin": "V2C lance Nexo, un terminal de paiement pensé pour celles et ceux qui gèrent plusieurs bornes de recharge.\n\nIl s'installe une fois et se connecte à toutes les bornes V2C de ton installation, quel que soit le modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro. Ton client touche l'écran, choisit sa borne et paie par carte, sans contact ou mobile.\n\nNexo fonctionne avec V2C Payments : tu reçois 95 % de chaque recharge directement sur ton compte, avec un tableau de bord en temps réel et une facturation automatique. Activer le paiement sur une nouvelle borne ne prend que deux étapes.\n\nIl s'installe sur poteau ou au mur, selon l'espace disponible. Sur la page Nexo, retrouve une démo interactive et la comparaison avec le terminal intégré à chaque borne.\n\nhttps://v2charge.com/fr/nexo-terminal-paiement-installation/\n\n#v2c #nexo #recharge #gestionnairesderecharge #installateurs",
+        "facebook": "Tu gères plusieurs bornes de recharge ? Avec Nexo, tu encaisses toutes les recharges depuis un seul terminal, quel que soit le modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro. Ton client touche l'écran, choisit sa borne et paie par carte ou mobile, et la recharge démarre aussitôt.\n\nhttps://v2charge.com/fr/nexo-terminal-paiement-installation/\n\n#v2c #nexo #recharge #bornederecharge"
+      }
     },
     {
       "id": "blog-121552",
       "titolo": "Surplus photovoltaïque : charger avec l'onduleur SolaX",
-      "testo": "Si ta maison a un onduleur SolaX, ton Trydan peut lire ses données et ajuster la recharge de la voiture selon le surplus solaire, sans compteur supplémentaire dans le tableau électrique.\n\nLa connexion passe par le **Pocket WiFi V2** de l'onduleur, avec le firmware V2.033.20, et un Trydan avec le firmware **1.6.11** ou plus récent, tous deux sur le **même réseau domestique**. Dans l'application, il suffit d'indiquer l'onduleur, son adresse IP et le type (0, 1 ou 2). Trydan ne lit pas la batterie du SolaX : il recharge avec ce qui reste une fois le stockage de la maison rempli. Si une erreur ERR 04006 ou ERR 04009 apparaît, c'est un problème de communication avec la clé. Le blog propose le guide complet pour vérifier et mettre à jour cette version étape par étape.",
+      "testo": "Si ton installation solaire a un onduleur SolaX, Trydan peut recharger la voiture uniquement avec l'énergie qui reste disponible, sans rien faire de plus. La borne de recharge interroge les données de l'onduleur **toutes les 12 secondes** et augmente ou diminue le courant de charge selon ce que produit le soleil.\n\nLa connexion passe par le **Pocket WiFi V2**, l'appareil que SolaX installe sur l'onduleur et qui partage les données sur le réseau de la maison. Trydan ne lit pas l'état de la batterie, donc si tu as une batterie de stockage, elle se remplit d'abord et la charge de la voiture augmente ensuite. L'installation de la borne nécessite toujours un installateur agréé. Sur le blog, tu trouveras toutes les conditions requises et le pas-à-pas pour la configurer depuis l'application.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/fr/solax-wallbox-surplus-solaire/",
       "testo_link": "Lire",
@@ -56,7 +64,11 @@
       "dal": "2026-12-08",
       "al": "2026-12-29",
       "fissata": false,
-      "social": null
+      "social": {
+        "instagram": "Ta borne vérifie le soleil toutes les 12 secondes. ☀️\nAvec un onduleur SolaX, Trydan recharge ta voiture uniquement avec le surplus solaire, sans rien faire de plus.\nTu as une batterie de stockage ? Elle se remplit d'abord, puis la charge de la voiture augmente.\nL'installation est toujours faite par un installateur agréé.\nLien en bio 🔗\n\n#v2c #trydan #photovoltaique #voitureelectrique #rechargesolaire #autoconsommation #energiesolaire",
+        "linkedin": "Si tu gères des installations photovoltaïques avec onduleur SolaX, voici une info utile pour tes clients. Trydan de V2C peut recharger la voiture électrique uniquement avec le surplus solaire : la borne interroge les données de l'onduleur toutes les 12 secondes et ajuste le courant de charge selon la production.\n\nLa connexion passe par le Pocket WiFi V2 de SolaX, sur le réseau domestique. Si l'installation a une batterie de stockage, elle se remplit d'abord et la charge de la voiture n'augmente qu'ensuite, car Trydan ne lit pas son état de charge.\n\nL'installation reste toujours confiée à un installateur agréé. Toutes les conditions et la configuration pas à pas sont sur le blog V2C.\n\nhttps://v2charge.com/fr/solax-wallbox-surplus-solaire/\n\n#v2c #photovoltaique #rechargesolaire #installateurs",
+        "facebook": "Tu as une installation solaire avec onduleur SolaX ? Trydan de V2C peut recharger ta voiture électrique uniquement avec le surplus, en vérifiant la production toutes les 12 secondes. Avec une batterie de stockage, elle se remplit d'abord. L'installation est toujours faite par un installateur agréé. Tous les détails ici : https://v2charge.com/fr/solax-wallbox-surplus-solaire/\n\n#v2c #photovoltaique #rechargesolaire"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-08T08:14:57Z",
+  "aggiornato": "2026-12-09T07:37:09Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C stellt Nexo vor: ein Zahlungsterminal für alles",
-      "testo": "Ein einziges Terminal genügt, um an allen Ladestationen deiner Anlage zu kassieren – egal welches Modell. So funktioniert **Nexo**, das neue Bezahlterminal von V2C: einmal installiert, bleibt es mit jeder V2C-Ladestation verbunden, die du heute hast oder künftig hinzufügst.\n\nFür deinen Kunden ist es einfach: Bildschirm berühren, Ladestation mit dem eigenen Fahrzeug auswählen und mit Karte, kontaktlos oder Handy bezahlen. Der Ladevorgang startet sofort. Nexo läuft über **V2C Payments**, das dir automatisch **95 %** jeder Zahlung überweist, und wird je nach Platz auf einem Pfosten oder an der Wand montiert. Auf der Nexo-Seite erfährst du mehr, mit interaktiver Demo und Vergleich zum integrierten Kartenterminal.",
+      "testo": "Du brauchst kein Kartenlesegerät mehr an jedem Ladepunkt deiner Anlage. **Nexo**, das neue Zahlungsterminal von V2C, wird einmal installiert und verbindet sich mit allen V2C-Ladestationen, die du hast, egal welches Modell.\n\nDein Kunde tippt auf den Bildschirm, wählt seine Ladestation und zahlt mit Karte, kontaktlos oder Handy; die Ladung startet sofort. Nexo funktioniert mit Trydan, Trydan Pro, Alva, Denka und Pole Pro und läuft über **V2C Payments**, das automatisch **95 %** jeder Zahlung auf dein Konto überweist. Auf der Nexo-Seite findest du die interaktive Demo und den Vergleich mit dem integrierten Kartenterminal.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/de/nexo-bezahlterminal-installation/",
       "testo_link": "Lesen",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Photovoltaik-Überschuss: Laden mit dem SolaX-Wechselrichter",
-      "testo": "Wenn deine Solaranlage einen SolaX-Wechselrichter hat, kann deine Trydan das Auto allein mit dem Solarüberschuss laden und die Ladeleistung je nach aktueller Produktion automatisch anpassen.\n\nTrydan liest die Wechselrichterdaten über den Dongle **Pocket WiFi V2** aus, der die Firmware **V2.033.20** braucht, während die Ladestation mindestens Version **1.6.11** haben muss. In der V2C-Cloud-App wählst du einfach SolaX aus und gibst die IP-Adresse des Dongles sowie den Anlagentyp ein. Erscheinen die Fehler ERR 04006 oder ERR 04009, ist die Verbindung zwischen beiden Geräten unterbrochen. Trydan liest den Batteriestand des Wechselrichters nicht aus: Hast du einen Speicher, lädt sich dieser zuerst, und das Auto bekommt weniger Strom. Im Blog findest du die komplette Anleitung mit allen Schritten und Voraussetzungen.",
+      "testo": "Wenn du zu Hause einen SolaX-Wechselrichter hast, kann dein Trydan dessen Daten direkt auslesen und die Ladeleistung an den Solarüberschuss anpassen – ganz ohne separaten Zähler im Sicherungskasten.\n\nDie Verbindung läuft über den **Pocket WiFi V2** des Wechselrichters mit Firmware V2.033.20 und einen Trydan mit Firmware **1.6.11** oder neuer, beide im **selben Heimnetzwerk**. In der App reicht es, den Wechselrichter, seine IP-Adresse und den Typ (0, 1 oder 2) einzutragen. Trydan liest den Ladezustand der SolaX-Batterie nicht aus: er lädt mit dem Strom, der übrig bleibt, nachdem der Hausspeicher gefüllt ist. Erscheint ein Fehler ERR 04006 oder ERR 04009, liegt ein Kommunikationsproblem mit dem Dongle vor. Im Blog findest du die komplette Anleitung, um diese Version Schritt für Schritt zu prüfen und zu aktualisieren.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",

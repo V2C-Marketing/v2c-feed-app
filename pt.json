@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-08T08:14:57Z",
+  "aggiornato": "2026-12-09T07:37:09Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lança o Nexo, um único terminal de pagamento",
-      "testo": "Basta um único terminal para cobrar em todos os carregadores da tua instalação, seja qual for o modelo. É assim que funciona o **Nexo**, o novo terminal de pagamento da V2C: instala-se uma vez e fica ligado a qualquer carregador V2C que tenhas, hoje ou no futuro.\n\nPara o teu cliente é simples: toca no ecrã, escolhe o carregador onde o carro está ligado e paga com cartão, contactless ou telemóvel. O carregamento arranca de imediato. O Nexo funciona sobre **V2C Payments**, que te transfere automaticamente **95%** de cada pagamento, e monta-se em poste ou na parede, consoante o espaço. Na página do Nexo explicamos como funciona, com demonstração interativa e comparação com o terminal integrado.",
+      "testo": "Já não precisas de um leitor de cartão em cada ponto de carregamento da tua instalação. **Nexo**, o novo terminal de pagamento da V2C, instala-se uma única vez e liga-se a todos os carregadores V2C que tiveres, seja qual for o modelo.\n\nO teu cliente toca no ecrã, escolhe o carregador e paga com cartão, contactless ou telemóvel; o carregamento arranca de imediato. O Nexo funciona com Trydan, Trydan Pro, Alva, Denka e Pole Pro, e assenta no **V2C Payments**, que transfere automaticamente **95%** de cada pagamento para a tua conta. Na página do Nexo encontras a demonstração interativa e a comparação com o terminal integrado.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/pt-pt/nexo-terminal-pagamento-instalacao/",
       "testo_link": "Ler",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Excedente fotovoltaico: carregar com o inversor SolaX",
-      "testo": "Se a tua instalação solar tem um inversor SolaX, o teu Trydan consegue carregar o carro só com o excedente solar, subindo e descendo a corrente conforme o que estás a produzir naquele momento.\n\nO Trydan lê os dados do inversor através do dongle **Pocket WiFi V2**, que precisa do firmware **V2.033.20**, enquanto o carregador precisa de pelo menos a versão **1.6.11**. Na app V2C Cloud basta escolher SolaX, indicar o IP do dongle e o tipo de instalação. Se aparecerem os erros ERR 04006 ou ERR 04009, a comunicação entre os dois dispositivos foi cortada. O Trydan não lê a bateria do inversor, por isso, se tens acumulador, este carrega primeiro e o carro recebe menos corrente. No blog está o guia completo, com os passos e os requisitos para deixar tudo a funcionar.",
+      "testo": "Se a tua casa tem um inversor SolaX, o teu Trydan pode ler os dados dele e ajustar a carga do carro ao excedente solar, sem instalar um contador extra no quadro elétrico.\n\nA ligação passa pelo **Pocket WiFi V2** do inversor, com firmware V2.033.20, e um Trydan com firmware **1.6.11** ou posterior, ambos na **mesma rede doméstica**. Na app basta indicar o inversor, o endereço IP e o tipo (0, 1 ou 2). O Trydan não lê a bateria do SolaX: carrega com o que sobra depois de o acumulador de casa encher. Se aparecer um erro ERR 04006 ou ERR 04009, é uma falha de comunicação com a pen. No blog está o guia completo para verificar e atualizar essa versão passo a passo.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/",
       "testo_link": "Ler",

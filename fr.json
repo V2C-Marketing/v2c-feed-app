@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-08T08:14:57Z",
+  "aggiornato": "2026-12-09T07:37:09Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C lance Nexo, un terminal de paiement unique",
-      "testo": "Un seul terminal suffit pour encaisser sur toutes les bornes de ton installation, quel que soit le modèle. C'est le principe de **Nexo**, le nouveau terminal de paiement V2C : il s'installe une seule fois et reste connecté à chaque borne V2C que tu possèdes, aujourd'hui ou plus tard.\n\nPour ton client, c'est simple : il touche l'écran, choisit la borne où son véhicule est branché et paie par carte, sans contact ou avec son mobile. La recharge démarre aussitôt. Nexo fonctionne avec **V2C Payments**, qui te reverse automatiquement **95 %** de chaque paiement, et se monte sur poteau ou au mur selon l'espace disponible. Sur la page Nexo, tu trouveras son fonctionnement en détail, avec une démo interactive et une comparaison avec le terminal intégré.",
+      "testo": "Tu n'as plus besoin d'un lecteur de carte à chaque point de charge de ton installation. **Nexo**, le nouveau terminal de paiement V2C, s'installe une seule fois et se connecte à toutes les bornes de recharge V2C que tu as, quel que soit le modèle.\n\nTon client touche l'écran, choisit sa borne et paie par carte, sans contact ou mobile ; la charge démarre aussitôt. Nexo fonctionne avec Trydan, Trydan Pro, Alva, Denka et Pole Pro, et s'appuie sur **V2C Payments**, qui transfère automatiquement **95 %** de chaque paiement sur ton compte. Sur la page Nexo, tu trouveras la démo interactive et la comparaison avec le terminal intégré.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/fr/nexo-terminal-paiement-installation/",
       "testo_link": "Lire",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Surplus photovoltaïque : charger avec l'onduleur SolaX",
-      "testo": "Si ton installation solaire a un onduleur SolaX, ta Trydan peut recharger la voiture uniquement avec le surplus d'énergie, en ajustant le courant selon ce que tu produis à chaque instant.\n\nTrydan lit les données de l'onduleur via le dongle **Pocket WiFi V2**, qui doit avoir le firmware **V2.033.20**, tandis que la borne de recharge doit avoir au moins la version **1.6.11**. Dans l'application V2C Cloud, il suffit de choisir SolaX, d'indiquer l'IP du dongle et le type d'installation. Si tu vois les erreurs ERR 04006 ou ERR 04009, la communication entre les deux appareils s'est coupée. Trydan ne lit pas la batterie de l'onduleur : si tu as un accumulateur, celui-ci se charge en premier et la voiture reçoit moins de courant. Le blog propose le guide complet, avec les étapes et les conditions à respecter.",
+      "testo": "Si ta maison a un onduleur SolaX, ton Trydan peut lire ses données et ajuster la recharge de la voiture selon le surplus solaire, sans compteur supplémentaire dans le tableau électrique.\n\nLa connexion passe par le **Pocket WiFi V2** de l'onduleur, avec le firmware V2.033.20, et un Trydan avec le firmware **1.6.11** ou plus récent, tous deux sur le **même réseau domestique**. Dans l'application, il suffit d'indiquer l'onduleur, son adresse IP et le type (0, 1 ou 2). Trydan ne lit pas la batterie du SolaX : il recharge avec ce qui reste une fois le stockage de la maison rempli. Si une erreur ERR 04006 ou ERR 04009 apparaît, c'est un problème de communication avec la clé. Le blog propose le guide complet pour vérifier et mettre à jour cette version étape par étape.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/fr/solax-wallbox-surplus-solaire/",
       "testo_link": "Lire",

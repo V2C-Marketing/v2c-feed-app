@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-08T08:14:57Z",
+  "aggiornato": "2026-12-09T07:37:09Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -27,7 +27,7 @@
     {
       "id": "wp-es-444848",
       "titolo": "V2C launches Nexo, one payment terminal for it all",
-      "testo": "One terminal is enough to take payments at every charger in your installation, whatever the model. That's **Nexo**, V2C's new payment terminal: install it once and it stays connected to every V2C charger you own, now or in the future.\n\nFor your customer it's simple: tap the screen, pick the charger their car is plugged into, and pay by card, contactless or phone. Charging starts right away. Nexo runs on **V2C Payments**, which transfers you **95%** of every payment automatically, and mounts on a pole or wall depending on the space. The Nexo page has the full breakdown, with an interactive demo and a comparison against a built-in card reader.",
+      "testo": "You no longer need a card reader at every charging point in your installation. **Nexo**, V2C's new payment terminal, installs once and connects to every V2C charger you have, whatever the model.\n\nYour customer taps the screen, picks the charger and pays by card, contactless or phone; charging starts right away. Nexo works with Trydan, Trydan Pro, Alva, Denka and Pole Pro, and runs on **V2C Payments**, which automatically transfers **95%** of every payment to your account. On the Nexo page you'll find the interactive demo and the comparison with a built-in card reader.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nexo-lanzamiento-terminal-pago-portada-768x448.jpg",
       "link": "https://v2charge.com/nexo-payment-terminal-installation/",
       "testo_link": "Read",
@@ -45,7 +45,7 @@
     {
       "id": "blog-121552",
       "titolo": "Solar surplus: charging with the SolaX inverter",
-      "testo": "If your solar setup has a SolaX inverter, your Trydan can charge the car using only your solar surplus, raising and lowering the current depending on what you're producing at that moment.\n\nTrydan reads the inverter data through the **Pocket WiFi V2** dongle, which needs firmware **V2.033.20**, while the charger needs at least version **1.6.11**. In the V2C Cloud app, you just pick SolaX, enter the dongle's IP and the installation type. If you see the errors ERR 04006 or ERR 04009, communication between the two devices has dropped. Trydan doesn't read the inverter's battery, so if you have storage, it charges first and the car gets less power. The blog has the full guide, with the steps and requirements to get it running.",
+      "testo": "If your home has a SolaX inverter, your Trydan can read its data and adjust car charging to match solar surplus, without installing a separate meter in the fuse box.\n\nThe connection runs through the inverter's **Pocket WiFi V2**, with firmware V2.033.20, and a Trydan with firmware **1.6.11** or later, both on the **same home network**. In the app you just enter the inverter, its IP address and the type (0, 1 or 2). Trydan doesn't read the SolaX battery's charge level: it charges with whatever is left after the home storage fills up. If an ERR 04006 or ERR 04009 error appears, it's a communication issue with the dongle. The blog has the full guide to check and update that version step by step.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
       "link": "https://v2charge.com/charge-electric-car-solax-solar-inverter/",
       "testo_link": "Read",

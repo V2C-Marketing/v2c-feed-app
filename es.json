@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-09T09:12:51Z",
+  "aggiornato": "2026-12-11T11:22:51Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -12,7 +12,10 @@
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Leer",
       "categoria": "Guida",
-      "pubblico": "privati",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
       "paesi": [
         "IT"
       ],
@@ -29,6 +32,29 @@
       }
     },
     {
+      "id": "wp-es-429830",
+      "titolo": "Nueva versión de V2C Payments: tarifas, ubicaciones y más",
+      "testo": "Ahora puedes cobrar un precio distinto a cada persona que usa el mismo cargador: gratis para tus empleados, una tarifa para visitantes y otra para tu familia. La nueva versión de **V2C Payments** añade tarifas por grupos de usuarios, un asistente para crear tarifas con precios por horas y por días, y ubicaciones que aplican el impuesto correcto en cada factura.\n\nEl **95 %** de cada recarga sigue siendo para ti, y ahora decides si cada cargador es público o privado, con un panel de ingresos y facturas mensuales en PDF. Para comunidades con un único contador llega la **recarga colectiva**, con tarifa por kWh y copropietarios que gestionan su carga desde la app. En el blog tienes la guía completa, paso a paso y con capturas de cada pantalla.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nueva-version-v2c-payments-768x448.jpg",
+      "link": "https://v2charge.com/es/nueva-version-v2c-payments/",
+      "testo_link": "Leer",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-22",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Mismo cargador, un precio distinto para cada persona. 🔌\nGratis para tus empleados, una tarifa para visitantes, otra para tu familia.\nLa nueva versión de V2C Payments trae precios por franjas horarias y por días, y cada ubicación aplica el impuesto correcto.\nEl 95% de cada recarga sigue siendo para ti.\n\nEnlace en la bio.\n\n#v2c #v2cpayments #recargaelectrica #cocheelectrico #movilidadelectrica #recargacolectiva #comunidaddevecinos #cargadores",
+        "linkedin": "La nueva versión de V2C Payments añade tarifas por grupos de usuarios: gratis para empleados, una tarifa para visitantes, otra para familiares, todo en el mismo cargador.\n\nEl nuevo asistente de tarifas permite precios distintos por franjas horarias y por días de la semana. Las ubicaciones aplican el impuesto correcto en cada factura, según la dirección del cargador.\n\nEl 95% de cada recarga sigue siendo para quien gestiona el cargador, con un panel de ingresos y facturas mensuales en PDF. También decides si cada cargador es público o privado.\n\nPara comunidades con un único contador llega la recarga colectiva, con tarifa por kWh y copropietarios que gestionan su carga desde la app.\n\nGuía completa, paso a paso: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #v2cpayments #recargaelectrica #movilidadelectrica #comunidadesdevecinos",
+        "facebook": "Con la nueva versión de V2C Payments decides quién paga qué en tu cargador: gratis para la familia, una tarifa para las visitas. Eliges franjas horarias, días y tipo de tarifa en pocos pasos, y el 95% de cada recarga sigue siendo para ti.\nGuía completa en el blog: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #recargaelectrica #movilidadelectrica"
+      }
+    },
+    {
       "id": "wp-es-444848",
       "titolo": "V2C lanza Nexo, un único terminal de pago para todo",
       "testo": "Si gestionas varios cargadores, puedes cobrar todas las recargas con un único terminal. **Nexo** se instala una vez y se conecta a todos los cargadores V2C de tu instalación, sean del modelo que sean: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Tu cliente toca la pantalla, elige el cargador y paga con tarjeta, contactless o móvil, y la carga arranca al instante.\n\nFunciona sobre V2C Payments: recibes el **95 %** de cada recarga, con panel en tiempo real y facturación automática. Se instala sobre poste o en pared, según el espacio. En la página de Nexo puedes ver una demo interactiva y la comparativa frente al TPV integrado en cada cargador.",
@@ -36,7 +62,10 @@
       "link": "https://v2charge.com/es/nexo-terminal-pago-instalacion/",
       "testo_link": "Leer",
       "categoria": "Novedad V2C",
-      "pubblico": "imprese",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
       "paesi": [],
       "marche": [
         "V2C"
@@ -58,7 +87,10 @@
       "link": "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/",
       "testo_link": "Leer",
       "categoria": "Energia",
-      "pubblico": "privati",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
       "paesi": [],
       "marche": [],
       "dal": "2026-12-08",

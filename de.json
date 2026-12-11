@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-09T09:12:51Z",
+  "aggiornato": "2026-12-11T11:22:51Z",
   "notizie": [
     {
       "id": "blog-171866",
@@ -12,7 +12,10 @@
       "link": "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/",
       "testo_link": "Lesen",
       "categoria": "Guida",
-      "pubblico": "privati",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
       "paesi": [
         "IT"
       ],
@@ -29,6 +32,29 @@
       }
     },
     {
+      "id": "wp-es-429830",
+      "titolo": "Neue Version von V2C Payments: Tarife und Standorte",
+      "testo": "Jetzt kannst du für jede Person, die dieselbe Ladestation nutzt, einen anderen Preis festlegen: kostenlos für deine Mitarbeiter, einen Tarif für Besucher und einen weiteren für deine Familie. Die neue Version von **V2C Payments** bringt Tarife nach Nutzergruppen, einen Assistenten zum Erstellen von Tarifen mit Preisen nach Uhrzeit und Wochentag sowie Standorte, die auf jeder Rechnung die richtige Steuer anwenden.\n\n**95 %** jeder Ladung bleiben weiterhin bei dir, und du entscheidest jetzt, ob jede Ladestation öffentlich oder privat ist, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Für Wohnanlagen mit einem einzigen Zähler gibt es jetzt die **Gemeinschaftsladung**, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten. Im Blog findest du die vollständige Anleitung, Schritt für Schritt und mit Screenshots jeder Ansicht.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/nueva-version-v2c-payments-768x448.jpg",
+      "link": "https://v2charge.com/de/neue-version-v2c-payments/",
+      "testo_link": "Lesen",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-22",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Gleiche Ladestation, ein anderer Preis für jede Person. 🔌\nKostenlos für deine Mitarbeiter, ein Tarif für Besucher, ein anderer für deine Familie.\nDie neue Version von V2C Payments bringt Preise nach Uhrzeit und Wochentag, und jeder Standort wendet die richtige Steuer an.\n95 % jeder Ladung bleiben weiterhin bei dir.\n\nLink in der Bio.\n\n#v2c #v2cpayments #elektroauto #ladestation #emobilität #gemeinschaftsladen #hausverwaltung",
+        "linkedin": "Die neue Version von V2C Payments bringt Tarife nach Nutzergruppen: kostenlos für Mitarbeiter, ein Tarif für Besucher, ein anderer für die Familie – alles an derselben Ladestation.\n\nDer neue Tarif-Assistent ermöglicht unterschiedliche Preise nach Uhrzeit und Wochentag. Jeder Standort wendet auf jeder Rechnung die passende Steuer an, je nach Adresse der Ladestation.\n\n95 % jeder Ladung bleiben weiterhin bei dir, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Du entscheidest außerdem, ob jede Ladestation öffentlich oder privat ist.\n\nFür Wohnanlagen mit einem einzigen Zähler gibt es jetzt die Gemeinschaftsladung, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten.\n\nVollständige Anleitung, Schritt für Schritt: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #v2cpayments #elektromobilität #ladestation #wohnanlagen",
+        "facebook": "Mit der neuen Version von V2C Payments entscheidest du, wer an deiner Ladestation was zahlt: kostenlos für die Familie, ein Tarif für Besuch. Wähle Uhrzeiten, Wochentage und Tarifart in wenigen Schritten – 95 % jeder Ladung bleiben weiterhin bei dir.\nAnleitung im Blog: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #elektromobilität #ladestation"
+      }
+    },
+    {
       "id": "wp-es-444848",
       "titolo": "V2C stellt Nexo vor: ein Zahlungsterminal für alles",
       "testo": "Wenn du mehrere Ladestationen verwaltest, kannst du alle Ladevorgänge über ein einziges Terminal abrechnen. **Nexo** wird einmal installiert und verbindet sich mit allen V2C-Ladestationen deiner Anlage, unabhängig vom Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Dein Kunde tippt auf den Bildschirm, wählt die Ladestation aus und zahlt mit Karte, kontaktlos oder Smartphone – der Ladevorgang startet sofort.\n\nNexo läuft über V2C Payments: Du erhältst **95 %** jeder Ladung, mit Echtzeit-Übersicht und automatischer Abrechnung. Installierbar auf einem Mast oder an der Wand, je nach Platz. Auf der Nexo-Seite zeigen wir eine interaktive Demo und den Vergleich mit dem integrierten Kartenterminal jeder Ladestation.",
@@ -36,7 +62,10 @@
       "link": "https://v2charge.com/de/nexo-bezahlterminal-installation/",
       "testo_link": "Lesen",
       "categoria": "Novedad V2C",
-      "pubblico": "imprese",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
       "paesi": [],
       "marche": [
         "V2C"
@@ -58,7 +87,10 @@
       "link": "https://v2charge.com/de/solax-wallbox/",
       "testo_link": "Lesen",
       "categoria": "Energia",
-      "pubblico": "privati",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
       "paesi": [],
       "marche": [],
       "dal": "2026-12-08",

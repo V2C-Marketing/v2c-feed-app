@@ -2,8 +2,56 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T11:22:51Z",
+  "aggiornato": "2026-12-11T12:09:22Z",
   "notizie": [
+    {
+      "id": "wp-es-365003",
+      "titolo": "Trydan goes bidirectional: V2L, V2G, V2H",
+      "testo": "Your car no longer just charges: from today, it can power your whole home during a blackout. At Power2Drive 2026 we unveiled **Trydan V2L Island Mode**, Trydan's first bidirectional solution, now available.\n\nYou switch it on from the **V2C Cloud** app: Trydan disconnects your home from the grid through a Smart switch in the main panel, and the car's battery takes over, powering lights, heating and essential appliances. It's built for single-family homes sharing an electrical panel with the charger, and needs a V2L-compatible vehicle. Full bidirectionality arrives in **Q1 2027** with V2G and V2H, letting you sell energy back to the grid or split consumption automatically between car and grid. The blog walks through exactly how to turn it on.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/06/lars-hoffmann-todoselectricos-v2c-power2drive-trydan-bidirectional-global-lunch-768x482.jpg",
+      "link": "https://v2charge.com/v2c-presents-trydan-bidirectional-at-power2drive-2026-v2l-island-mode-v2g-and-v2h/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-12",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ When the power goes out, your car can keep your home running.\n\nAt Power2Drive 2026 we unveiled Trydan V2L Island Mode, Trydan's first bidirectional solution, available now.\n\nYou switch it on from the V2C Cloud app: Trydan disconnects your home from the grid and the car's battery powers lights, heating and appliances.\n\nV2G and V2H arrive in 2027, letting you sell energy back to the grid or split consumption automatically.\n\nLink in bio.\n\n#v2c #trydan #v2l #bidirectional #v2g #v2h #electriccar #blackout",
+        "linkedin": "At Power2Drive 2026 in Munich, we unveiled the biggest launch in V2C's history: Trydan goes bidirectional.\n\nTrydan V2L Island Mode is available now. You switch it on from the V2C Cloud app: Trydan disconnects your home from the grid through a Smart switch in the main panel, and the car's battery takes over, powering lights, heating and essential appliances. Built for single-family homes sharing an electrical panel with the charger, and a V2L-compatible vehicle.\n\nIn Q1 2027, V2G and V2H arrive, letting you sell energy back to the grid or automatically split consumption between car and grid.\n\nFull details: https://v2charge.com/v2c-presents-trydan-bidirectional-at-power2drive-2026-v2l-island-mode-v2g-and-v2h/\n\n#v2c #trydan #bidirectionalcharging #v2g #v2h",
+        "facebook": "From today, your car doesn't just charge: it can power your whole home during a blackout. At Power2Drive 2026 we unveiled Trydan V2L Island Mode, available now and switched on from the V2C Cloud app. V2G and V2H arrive in 2027. Full details here: https://v2charge.com/v2c-presents-trydan-bidirectional-at-power2drive-2026-v2l-island-mode-v2g-and-v2h/\n\n#v2c #trydan #blackout #v2l"
+      }
+    },
+    {
+      "id": "wp-es-425304",
+      "titolo": "V2C launches a portal for hourly electricity prices",
+      "testo": "Charging the car at two in the afternoon instead of eight at night can cost up to five times less: on **14 October**, the 6.1TD tariff went from 6.5 to **32.1 c€/kWh**. V2C has launched **tarifaelectrica.v2charge.com**, a free portal with the hourly indexed electricity price, for today and tomorrow, along with a public API with the same data.\n\nThe portal covers the 2.0TD, 3.0TD and 6.1TD tariffs, with the buying price and the selling price for surplus energy for every hour. Tomorrow's prices become final around 21:00. The API, in JSON format and with no registration needed, lets you calculate the cheapest hours or simulate a bill. On the blog, we explain how these prices are calculated and the role EcoCharging plays in making the most of them automatically.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/portal-tarifa-indexada-v2c-1-768x448.jpg",
+      "link": "",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-05",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ On 14 October, charging at 8pm cost almost 5 times more than at 2pm.\nThe 6.1TD tariff went from 6.5 to 32.1 c€/kWh in a few hours.\nYou can now check the hourly electricity price, for today and tomorrow, with V2C's new free portal.\nIt covers the 2.0TD, 3.0TD and 6.1TD tariffs, with buying and selling prices.\n\nlink in bio\n\n#v2c #evcharging #electricityprice #indexedtariff #energysavings #electricmobility #ecocharging #smartcharging",
+        "linkedin": "On 14 October, the indexed 6.1TD tariff went from 6.5 to 32.1 c€/kWh between 2pm and 8pm: almost five times more on the same day.\n\nFor fleet managers, charge point operators and self-consumption installations, knowing in advance when energy is cheaper makes a real difference to operating costs. That's why we launched tarifaelectrica.v2charge.com, a free portal with the hourly electricity price, for today and tomorrow, for the 2.0TD, 3.0TD and 6.1TD tariffs.\n\nAlongside the portal, we offer a free public API, with no registration, to integrate this data into chargers, energy management systems or home automation setups, and calculate the cheapest hours.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #indexedtariff #selfconsumption #electricmobility #energyefficiency",
+        "facebook": "On 14 October, charging at 8pm cost almost 5 times more than at 2pm: the 6.1TD tariff went from 6.5 to 32.1 c€/kWh. With V2C's new free portal, check the hourly electricity price, for today and tomorrow, for the 2.0TD, 3.0TD and 6.1TD tariffs.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #evcharging #electricityprice #indexedtariff"
+      }
+    },
     {
       "id": "blog-171866",
       "titolo": "Installing a home charger: who, requirements and timing",

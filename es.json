@@ -2,8 +2,56 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T11:22:51Z",
+  "aggiornato": "2026-12-11T12:09:22Z",
   "notizie": [
+    {
+      "id": "wp-es-365003",
+      "titolo": "Trydan bidireccional: V2L, V2G y V2H ya aquí",
+      "testo": "Tu coche ya no solo se carga: desde hoy puede alimentar toda tu casa si hay un corte de luz. En Power2Drive 2026 presentamos **Trydan V2L Modo isla**, la primera solución bidireccional de Trydan, ya disponible.\n\nLa activas desde la app **V2C Cloud**: Trydan desconecta la vivienda de la red mediante un Smart switch en el cuadro general, y la batería del coche pasa a alimentar luz, calefacción y electrodomésticos. Es para viviendas unifamiliares con cuadro eléctrico compartido, y requiere un vehículo compatible con V2L. La bidireccionalidad completa llega en **Q1 2027** con V2G y V2H, para vender energía a la red o repartir el consumo automáticamente. En el blog explicamos paso a paso cómo activarlo.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/06/lars-hoffmann-todoselectricos-v2c-power2drive-trydan-bidirectional-global-lunch-768x482.jpg",
+      "link": "https://v2charge.com/es/v2c-presenta-trydan-bidireccional/",
+      "testo_link": "Leer",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-12",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ Si se va la luz, tu coche puede alimentar toda tu casa.\n\nEn Power2Drive 2026 presentamos Trydan V2L Modo isla, la primera solución bidireccional, ya disponible.\n\nLa activas desde la app V2C Cloud: Trydan desconecta tu vivienda de la red y la batería del coche alimenta luz, calefacción y electrodomésticos.\n\nV2G y V2H llegan en 2027, para vender energía a la red o repartir el consumo en automático.\n\nEnlace en la bio.\n\n#v2c #trydan #v2l #bidireccional #v2g #v2h #cocheselectricos #apagon",
+        "linkedin": "En Power2Drive 2026, en Múnich, presentamos el lanzamiento más importante en la historia de V2C: Trydan se vuelve bidireccional.\n\nTrydan V2L Modo isla ya está disponible. Se activa desde la app V2C Cloud: Trydan desconecta la vivienda de la red mediante un Smart switch en el cuadro general, y la batería del vehículo alimenta luz, calefacción y electrodomésticos esenciales. Pensado para viviendas unifamiliares con cuadro eléctrico compartido y un vehículo compatible con V2L.\n\nEn el primer trimestre de 2027 llegarán V2G y V2H, para vender energía a la red o repartir el consumo automáticamente entre coche y red.\n\nMás detalles: https://v2charge.com/es/v2c-presenta-trydan-bidireccional/\n\n#v2c #trydan #recargabidireccional #v2g #v2h",
+        "facebook": "Desde hoy tu coche no solo se carga: puede alimentar toda tu casa si hay un corte de luz. En Power2Drive 2026 presentamos Trydan V2L Modo isla, ya disponible y activable desde la app V2C Cloud. V2G y V2H llegan en 2027. Todos los detalles aquí: https://v2charge.com/es/v2c-presenta-trydan-bidireccional/\n\n#v2c #trydan #apagon #v2l"
+      }
+    },
+    {
+      "id": "wp-es-425304",
+      "titolo": "V2C lanza un portal con el precio de la luz hora a hora",
+      "testo": "Cargar el coche a las dos de la tarde en vez de a las ocho de la noche puede salir hasta cinco veces más barato: el **14 de octubre**, la tarifa 6.1TD pasó de 6,5 a **32,1 c€/kWh**. V2C ha lanzado **tarifaelectrica.v2charge.com**, un portal gratuito con el precio de la luz indexada hora a hora, para hoy y mañana, y una API pública con los mismos datos.\n\nEl portal cubre las tarifas 2.0TD, 3.0TD y 6.1TD, con precio de compra y de excedentes cada hora. Los precios de mañana quedan definitivos sobre las 21:00. La API, en JSON y sin registro, permite calcular las horas más baratas o simular una factura. En el blog explicamos cómo se calculan estos precios y qué papel juega EcoCharging para aprovecharlos automáticamente.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/portal-tarifa-indexada-v2c-1-768x448.jpg",
+      "link": "https://v2charge.com/es/precio-luz-indexada-portal-api/",
+      "testo_link": "Leer",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-05",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ El 14 de octubre, cargar el coche a las 20:00 costaba casi 5 veces más que a las 14:00.\nLa tarifa 6.1TD pasó de 6,5 a 32,1 c€/kWh en pocas horas.\nYa puedes consultar el precio de la luz hora a hora, hoy y mañana, con el nuevo portal gratuito de V2C.\nCubre las tarifas 2.0TD, 3.0TD y 6.1TD, con precio de compra y de excedentes.\n\nenlace en la bio\n\n#v2c #cocheelectrico #tarifaindexada #ahorroenergetico #movilidadelectrica #ecocharging #preciodelaluz #autoconsumo",
+        "linkedin": "El 14 de octubre, la tarifa indexada 6.1TD pasó de 6,5 a 32,1 c€/kWh entre las 14:00 y las 20:00: casi cinco veces más en el mismo día.\n\nPara quienes gestionan flotas, instalaciones de autoconsumo o puntos de recarga, saber de antemano cuándo la energía es más barata marca la diferencia en los costes operativos. Por eso hemos lanzado tarifaelectrica.v2charge.com, un portal gratuito con el precio de la luz hora a hora, para hoy y mañana, para las tarifas 2.0TD, 3.0TD y 6.1TD.\n\nJunto al portal, ofrecemos una API pública gratuita, sin registro, para integrar estos datos en cargadores, sistemas de gestión energética o instalaciones domóticas, y calcular las horas más baratas.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #tarifaindexada #autoconsumo #movilidadelectrica #eficienciaenergetica",
+        "facebook": "El 14 de octubre, cargar el coche a las 20:00 costaba casi 5 veces más que a las 14:00: la tarifa 6.1TD pasó de 6,5 a 32,1 c€/kWh. Con el nuevo portal gratuito de V2C puedes consultar el precio de la luz hora a hora, hoy y mañana, para las tarifas 2.0TD, 3.0TD y 6.1TD.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #cocheelectrico #ahorroenergetico #tarifaindexada"
+      }
+    },
     {
       "id": "blog-171866",
       "titolo": "Instalar el cargador en casa: quién, requisitos y plazos",

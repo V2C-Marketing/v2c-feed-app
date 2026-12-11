@@ -2,8 +2,56 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T11:22:51Z",
+  "aggiornato": "2026-12-11T12:09:22Z",
   "notizie": [
+    {
+      "id": "wp-es-365003",
+      "titolo": "Trydan bidirektional: V2L, V2G und V2H",
+      "testo": "Dein Auto lädt nicht mehr nur – ab heute kann es bei einem Stromausfall dein ganzes Zuhause versorgen. Auf der Power2Drive 2026 haben wir **Trydan V2L Inselmodus** vorgestellt, die erste bidirektionale Lösung von Trydan, ab sofort verfügbar.\n\nDu aktivierst ihn über die App **V2C Cloud**: Trydan trennt dein Haus über einen Smart Switch im Hauptverteiler vom Netz, und die Autobatterie versorgt Licht, Heizung und wichtige Geräte. Die Lösung ist für Einfamilienhäuser mit gemeinsamem Stromkasten gedacht und setzt ein V2L-fähiges Fahrzeug voraus. Die volle Bidirektionalität kommt in **Q1 2027** mit V2G und V2H, um Energie ans Netz zu verkaufen oder den Verbrauch automatisch zwischen Auto und Netz aufzuteilen. Im Blog erklären wir Schritt für Schritt, wie du sie aktivierst.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/06/lars-hoffmann-todoselectricos-v2c-power2drive-trydan-bidirectional-global-lunch-768x482.jpg",
+      "link": "https://v2charge.com/de/v2c-prasentiert-trydan-bidirektional-auf-der-power2drive-2026-v2l-inselmodus-v2g-und-v2h/",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-12",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ Fällt der Strom aus, kann dein Auto dein ganzes Zuhause versorgen.\n\nAuf der Power2Drive 2026 haben wir Trydan V2L Inselmodus vorgestellt, die erste bidirektionale Lösung, ab sofort verfügbar.\n\nDu aktivierst ihn über die App V2C Cloud: Trydan trennt dein Haus vom Netz, und die Autobatterie versorgt Licht, Heizung und Geräte.\n\nV2G und V2H kommen 2027, um Energie ans Netz zu verkaufen oder den Verbrauch automatisch zu verteilen.\n\nLink in der Bio.\n\n#v2c #trydan #v2l #bidirektional #v2g #v2h #elektroauto #stromausfall",
+        "linkedin": "Auf der Power2Drive 2026 in München haben wir den größten Launch in der Geschichte von V2C vorgestellt: Trydan wird bidirektional.\n\nTrydan V2L Inselmodus ist ab sofort verfügbar. Aktiviert wird er über die App V2C Cloud: Trydan trennt das Haus über einen Smart Switch im Hauptverteiler vom Netz, und die Autobatterie versorgt Licht, Heizung und wichtige Geräte. Gedacht für Einfamilienhäuser mit gemeinsamem Stromkasten und einem V2L-fähigen Fahrzeug.\n\nIm ersten Quartal 2027 folgen V2G und V2H, um Energie ans Netz zu verkaufen oder den Verbrauch automatisch zwischen Auto und Netz aufzuteilen.\n\nAlle Details: https://v2charge.com/de/v2c-prasentiert-trydan-bidirektional-auf-der-power2drive-2026-v2l-inselmodus-v2g-und-v2h/\n\n#v2c #trydan #bidirektionalladen #v2g #v2h",
+        "facebook": "Ab heute lädt dein Auto nicht mehr nur – es kann bei einem Stromausfall dein ganzes Zuhause versorgen. Auf der Power2Drive 2026 haben wir Trydan V2L Inselmodus vorgestellt, ab sofort verfügbar und aktivierbar über die App V2C Cloud. V2G und V2H kommen 2027. Alle Details hier: https://v2charge.com/de/v2c-prasentiert-trydan-bidirektional-auf-der-power2drive-2026-v2l-inselmodus-v2g-und-v2h/\n\n#v2c #trydan #stromausfall #v2l"
+      }
+    },
+    {
+      "id": "wp-es-425304",
+      "titolo": "V2C startet Portal mit stündlichen Strompreisen",
+      "testo": "Das Auto um zwei Uhr nachmittags statt um acht Uhr abends zu laden, kann bis zu fünf Mal günstiger sein: Am **14. Oktober** stieg der Tarif 6.1TD von 6,5 auf **32,1 c€/kWh**. V2C hat **tarifaelectrica.v2charge.com** gestartet, ein kostenloses Portal mit dem indexierten Strompreis stundengenau, für heute und morgen, zusammen mit einer öffentlichen API mit denselben Daten.\n\nDas Portal deckt die Tarife 2.0TD, 3.0TD und 6.1TD ab, mit Kauf- und Einspeisepreis für jede Stunde. Die Preise für morgen sind gegen 21:00 Uhr endgültig. Die API im JSON-Format, ohne Registrierung, erlaubt es, die günstigsten Stunden zu berechnen oder eine Rechnung zu simulieren. Im Blog erklären wir, wie diese Preise berechnet werden und welche Rolle EcoCharging spielt, um sie automatisch zu nutzen.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/portal-tarifa-indexada-v2c-1-768x448.jpg",
+      "link": "",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2027-01-05",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "⚡ Am 14. Oktober war Laden um 20:00 Uhr fast 5-mal teurer als um 14:00 Uhr.\nDer Tarif 6.1TD stieg von 6,5 auf 32,1 c€/kWh.\nJetzt kannst du den Strompreis stundengenau einsehen, für heute und morgen, mit dem neuen kostenlosen Portal von V2C.\nEs deckt die Tarife 2.0TD, 3.0TD und 6.1TD ab, mit Kauf- und Einspeisepreis.\n\nLink in der Bio\n\n#v2c #elektroauto #strompreis #ladenzuhause #energiewende #ecocharging #nachhaltigkeit #stromtarif",
+        "linkedin": "Am 14. Oktober stieg der indexierte Tarif 6.1TD zwischen 14:00 und 20:00 Uhr von 6,5 auf 32,1 c€/kWh: fast fünfmal mehr am selben Tag.\n\nFür Flottenbetreiber, Betreiber von Eigenverbrauchsanlagen oder Ladepunkten macht es einen Unterschied, im Voraus zu wissen, wann Energie günstiger ist. Deshalb haben wir tarifaelectrica.v2charge.com gestartet, ein kostenloses Portal mit dem Strompreis stundengenau, für heute und morgen, für die Tarife 2.0TD, 3.0TD und 6.1TD.\n\nNeben dem Portal bieten wir eine kostenlose öffentliche API ohne Registrierung an, um diese Daten in Ladestationen, Energiemanagementsysteme oder Smart-Home-Anlagen zu integrieren und die günstigsten Stunden zu berechnen.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #stromtarif #eigenverbrauch #elektromobilitaet #energieeffizienz",
+        "facebook": "Am 14. Oktober war Laden um 20:00 Uhr fast 5-mal teurer als um 14:00 Uhr: der Tarif 6.1TD stieg von 6,5 auf 32,1 c€/kWh. Mit dem neuen kostenlosen Portal von V2C siehst du den Strompreis stundengenau, für heute und morgen, für die Tarife 2.0TD, 3.0TD und 6.1TD.\n\nhttps://v2charge.com/es/precio-luz-indexada-portal-api/\n\n#v2c #elektroauto #strompreis #stromtarif"
+      }
+    },
     {
       "id": "blog-171866",
       "titolo": "Ladestation zu Hause installieren: Wer, Anforderungen, Dauer",

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T12:09:22Z",
+  "aggiornato": "2026-12-11T14:46:19Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -125,6 +125,29 @@
         "instagram": "Plusieurs bornes de recharge, un seul terminal de paiement ? C'est exactement ça, Nexo 🔌\nIl s'installe une fois et fonctionne avec Trydan, Trydan Pro, Alva, Denka et Pole Pro.\nTon client touche l'écran, choisit sa borne, paie par carte ou mobile, et la recharge démarre aussitôt.\nTu gardes 95% de chaque recharge grâce à V2C Payments.\nLien en bio.\n\n#v2c #nexo #recharge #bornederecharge #v2cpayments #mobiliteelectrique #pointsderecharge #innovation",
         "linkedin": "V2C lance Nexo, un terminal de paiement pensé pour celles et ceux qui gèrent plusieurs bornes de recharge.\n\nIl s'installe une fois et se connecte à toutes les bornes V2C de ton installation, quel que soit le modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro. Ton client touche l'écran, choisit sa borne et paie par carte, sans contact ou mobile.\n\nNexo fonctionne avec V2C Payments : tu reçois 95 % de chaque recharge directement sur ton compte, avec un tableau de bord en temps réel et une facturation automatique. Activer le paiement sur une nouvelle borne ne prend que deux étapes.\n\nIl s'installe sur poteau ou au mur, selon l'espace disponible. Sur la page Nexo, retrouve une démo interactive et la comparaison avec le terminal intégré à chaque borne.\n\nhttps://v2charge.com/fr/nexo-terminal-paiement-installation/\n\n#v2c #nexo #recharge #gestionnairesderecharge #installateurs",
         "facebook": "Tu gères plusieurs bornes de recharge ? Avec Nexo, tu encaisses toutes les recharges depuis un seul terminal, quel que soit le modèle : Trydan, Trydan Pro, Alva, Denka, Pole Pro. Ton client touche l'écran, choisit sa borne et paie par carte ou mobile, et la recharge démarre aussitôt.\n\nhttps://v2charge.com/fr/nexo-terminal-paiement-installation/\n\n#v2c #nexo #recharge #bornederecharge"
+      }
+    },
+    {
+      "id": "wp-es-319048",
+      "titolo": "Certificat de consommation des recharges sur V2C Cloud",
+      "testo": "Si tu charges ta voiture à la maison et que ton entreprise te rembourse l'électricité, tu peux désormais le prouver avec un document détaillant dates, horaires et kWh de chaque session.\n\nLe certificat se télécharge depuis **V2C Cloud**, dans la section des sessions de recharge de ta borne, et peut être filtré par période pour n'obtenir que les dates dont tu as besoin. Si tu gères la recharge de plusieurs salariés, **V2C Business Panel** automatise le calcul et le versement de ces remboursements, en éliminant les processus manuels. Sur le blog, on t'explique étape par étape comment télécharger le certificat et ce que contient chaque champ du rapport.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/04/ev-charging-consumption-certificate-768x448.jpg",
+      "link": "https://v2charge.com/fr/certificat-de-consommation-de-recharges-nouvelle-fonctionnalite-dans-v2c-cloud/",
+      "testo_link": "Lire",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-11",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Tu charges ta voiture à la maison et ton entreprise te rembourse l'électricité ? 🔌\nIl existe maintenant un certificat avec dates, horaires et kWh de chaque recharge.\nTéléchargement direct depuis V2C Cloud, en quelques clics.\nTu peux filtrer par période et ne garder que ce dont tu as besoin.\nLien en bio.\n\n#v2c #voitureelectrique #bornederecharge #mobiliteelectrique #v2ccloud #rechargeamaison #businesspanel #recharge",
+        "linkedin": "Si des salariés de ton entreprise rechargent leur voiture électrique à la maison, tu sais à quel point il peut être compliqué de justifier et rembourser précisément la consommation d'électricité.\n\nAvec la nouvelle fonctionnalité de V2C Cloud, tu peux télécharger un certificat de consommation pour chaque session de recharge : date, heure de début et de fin, kWh fournis. Il se filtre par période pour n'obtenir que les dates dont tu as besoin.\n\nSi tu gères la recharge de plusieurs salariés, V2C Business Panel automatise le calcul et le versement de ces remboursements, en réduisant la charge administrative.\n\nTous les détails sur le blog : https://v2charge.com/fr/certificat-de-consommation-de-recharges-nouvelle-fonctionnalite-dans-v2c-cloud/\n\n#v2c #rechargeentreprise #mobiliteelectrique #businesspanel #gestiondeflotte",
+        "facebook": "Tu charges ta voiture à la maison et ton entreprise te rembourse l'électricité ? Tu peux désormais télécharger depuis V2C Cloud un certificat avec dates, horaires et kWh de chaque recharge, prêt à présenter au bureau. Il se filtre par période. Toutes les étapes sur le blog : https://v2charge.com/fr/certificat-de-consommation-de-recharges-nouvelle-fonctionnalite-dans-v2c-cloud/\n\n#v2c #voitureelectrique #bornederecharge #v2ccloud"
       }
     },
     {

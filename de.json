@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T12:09:22Z",
+  "aggiornato": "2026-12-11T14:46:19Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -125,6 +125,29 @@
         "instagram": "Mehrere Ladestationen, aber nur ein Zahlungsterminal? Genau das kann Nexo 🔌\nEinmal installiert, funktioniert es mit Trydan, Trydan Pro, Alva, Denka und Pole Pro.\nDein Kunde tippt auf den Bildschirm, wählt die Ladestation, zahlt mit Karte oder Smartphone – und der Ladevorgang startet sofort.\nDu behältst 95% jeder Ladung dank V2C Payments.\nLink in der Bio.\n\n#v2c #nexo #ladestation #laden #v2cpayments #elektromobilitaet #ladepunkte #innovation",
         "linkedin": "V2C stellt Nexo vor: ein Zahlungsterminal für alle, die mehrere Ladestationen verwalten.\n\nEs wird einmal installiert und verbindet sich mit allen V2C-Ladestationen deiner Anlage, unabhängig vom Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Dein Kunde tippt auf den Bildschirm, wählt die Ladestation aus und zahlt mit Karte, kontaktlos oder Smartphone.\n\nNexo läuft über V2C Payments: Du erhältst 95 % jeder Ladung direkt auf dein Konto, mit Echtzeit-Übersicht und automatischer Abrechnung. Eine neue Ladestation freizuschalten dauert nur zwei Schritte.\n\nInstallierbar auf einem Mast oder an der Wand, je nach verfügbarem Platz. Auf der Nexo-Seite findest du eine interaktive Demo und den Vergleich mit dem integrierten Kartenterminal jeder Ladestation.\n\nhttps://v2charge.com/de/nexo-bezahlterminal-installation/\n\n#v2c #nexo #laden #ladeparkbetreiber #installateure",
         "facebook": "Verwaltest du mehrere Ladestationen? Mit Nexo rechnest du alle Ladevorgänge über ein einziges Terminal ab, egal welches Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Dein Kunde tippt auf den Bildschirm, wählt die Ladestation und zahlt mit Karte oder Smartphone – sofort startet der Ladevorgang.\n\nhttps://v2charge.com/de/nexo-bezahlterminal-installation/\n\n#v2c #nexo #laden #ladestation"
+      }
+    },
+    {
+      "id": "wp-es-319048",
+      "titolo": "Verbrauchszertifikat für Ladevorgänge in V2C Cloud",
+      "testo": "Wenn du dein Auto zu Hause lädst und dein Unternehmen dir den Strom erstattet, kannst du das jetzt mit einem Dokument belegen: Datum, Uhrzeit und kWh jeder Ladesitzung.\n\nDas Zertifikat lädst du in **V2C Cloud** herunter, im Bereich der Ladesitzungen deiner Ladestation, und du kannst es nach Datum filtern, um nur den benötigten Zeitraum zu erhalten. Verwaltest du die Ladevorgänge mehrerer Mitarbeiter, automatisiert **V2C Business Panel** die Berechnung und Auszahlung dieser Erstattungen und beseitigt manuelle Prozesse. Im Blog erklären wir Schritt für Schritt, wie du das Zertifikat herunterlädst und was jedes Feld im Bericht bedeutet.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/04/ev-charging-consumption-certificate-768x448.jpg",
+      "link": "https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-11",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Du lädst dein Auto zu Hause und dein Arbeitgeber erstattet dir den Strom? 🔌\nJetzt gibt es ein Zertifikat mit Datum, Uhrzeit und kWh jeder Ladung.\nDownload direkt in V2C Cloud, in wenigen Klicks.\nDu kannst nach Zeitraum filtern und nur das Nötige anfordern.\nLink in der Bio.\n\n#v2c #elektroauto #ladestation #emobilitaet #v2ccloud #ladenzuhause #businesspanel #stromkosten",
+        "linkedin": "Wenn in deinem Unternehmen Mitarbeitende ihr Elektroauto zu Hause laden, kennst du die Herausforderung, den Stromverbrauch korrekt zu erstatten.\n\nMit der neuen Funktion in V2C Cloud lässt sich für jede Ladesitzung ein Verbrauchszertifikat herunterladen: Datum, Start- und Endzeit, gelieferte kWh. Du filterst nach Zeitraum und erhältst nur die benötigten Daten.\n\nVerwaltest du die Ladevorgänge mehrerer Mitarbeitender, automatisiert V2C Business Panel die Berechnung und Auszahlung dieser Erstattungen und entlastet so die Verwaltung.\n\nAlle Details im Blog: https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/\n\n#v2c #ladestation #emobilitaet #businesspanel #flottenmanagement",
+        "facebook": "Lädst du dein Auto zu Hause und dein Arbeitgeber erstattet dir den Strom? Jetzt kannst du in V2C Cloud ein Zertifikat mit Datum, Uhrzeit und kWh jeder Ladung herunterladen, bereit zur Vorlage im Büro. Du filterst einfach nach Zeitraum. Alle Schritte im Blog: https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/\n\n#v2c #elektroauto #ladestation #v2ccloud"
       }
     },
     {

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T12:09:22Z",
+  "aggiornato": "2026-12-11T14:46:19Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -125,6 +125,29 @@
         "instagram": "Un solo terminale per pagare tutte le tue stazioni di ricarica 🔌\nNexo si installa una volta sola e funziona con Trydan, Trydan Pro, Alva, Denka e Pole Pro.\nIl tuo cliente tocca lo schermo, sceglie la stazione, paga con carta o smartphone e la ricarica parte subito.\nRicevi il 95% di ogni ricarica con V2C Payments.\nLink in bio.\n\n#v2c #nexo #ricarica #stazionidiricarica #v2cpayments #mobilitaelettrica #puntidiricarica #innovazione",
         "linkedin": "V2C lancia Nexo, un terminale di pagamento pensato per chi gestisce più stazioni di ricarica.\n\nSi installa una volta sola e si collega a tutte le stazioni V2C del tuo impianto, qualunque sia il modello: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Il cliente tocca lo schermo, sceglie la stazione e paga con carta, contactless o smartphone.\n\nNexo funziona su V2C Payments: il 95% di ogni ricarica arriva direttamente sul tuo conto, con pannello in tempo reale e fatturazione automatica. Attivare una nuova stazione richiede solo due passaggi.\n\nSi installa su palo o a parete, in base allo spazio disponibile. Nella pagina di Nexo trovi una demo interattiva e il confronto con il POS integrato in ogni stazione.\n\nhttps://v2charge.com/it/nexo-terminale-pagamento-installazione/\n\n#v2c #nexo #ricarica #gestoridiricarica #installatori",
         "facebook": "Gestisci più stazioni di ricarica? Con Nexo puoi incassare tutte le ricariche da un unico terminale, qualunque sia il modello: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Il cliente tocca lo schermo, sceglie la stazione e paga con carta o smartphone, e la ricarica parte subito.\n\nhttps://v2charge.com/it/nexo-terminale-pagamento-installazione/\n\n#v2c #nexo #ricarica #stazionidiricarica"
+      }
+    },
+    {
+      "id": "wp-es-319048",
+      "titolo": "Certificato di consumo ricariche su V2C Cloud",
+      "testo": "Se ricarichi l'auto a casa e la tua azienda ti rimborsa l'elettricità, ora puoi dimostrarlo con un documento che riporta date, orari e kWh di ogni sessione.\n\nIl certificato si scarica da **V2C Cloud**, nella sezione delle sessioni di ricarica del tuo caricatore, e si può filtrare per intervallo di date per ottenere solo il periodo che ti serve. Se gestisci la ricarica di più dipendenti, **V2C Business Panel** automatizza il calcolo e il pagamento di questi rimborsi, eliminando i processi manuali. Nel blog spieghiamo passo passo come scaricare il certificato e cosa include ogni campo del report.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/04/ev-charging-consumption-certificate-768x448.jpg",
+      "link": "https://v2charge.com/it/certificato-di-consumo-delle-ricariche-nuova-funzionalita-in-v2c-cloud/",
+      "testo_link": "Leggi",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-11",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Ricarichi l'auto a casa e l'azienda ti rimborsa la corrente? 🔌\nOra hai un certificato con date, orari e kWh di ogni ricarica.\nSi scarica da V2C Cloud in pochi click.\nPuoi filtrare per periodo e prendere solo quello che ti serve.\nLink in bio.\n\n#v2c #ricaricaauto #autoelettrica #mobilitaelettrica #v2ccloud #ricaricadomestica #businesspanel #smartcharging",
+        "linkedin": "Se in azienda avete dipendenti che ricaricano l'auto elettrica a casa, sapete quanto può essere complicato rimborsare in modo preciso il consumo di elettricità.\n\nCon la nuova funzionalità di V2C Cloud potete scaricare un certificato di consumo per ogni sessione di ricarica: data, orario di inizio e fine, kWh erogati. Si filtra per intervallo di date, così ottenete solo il periodo che vi serve.\n\nSe gestite la ricarica di più dipendenti, V2C Business Panel automatizza il calcolo e il pagamento dei rimborsi, eliminando i processi manuali e riducendo il carico amministrativo.\n\nTutti i dettagli nel blog: https://v2charge.com/it/certificato-di-consumo-delle-ricariche-nuova-funzionalita-in-v2c-cloud/\n\n#v2c #ricaricaaziendale #mobilitaelettrica #businesspanel #gestioneflotte",
+        "facebook": "Ricarichi l'auto a casa e l'azienda ti rimborsa la corrente? Ora puoi scaricare da V2C Cloud un certificato con date, orari e kWh di ogni ricarica, da presentare in ufficio. Si filtra per il periodo che ti serve. Tutti i passaggi nel blog: https://v2charge.com/it/certificato-di-consumo-delle-ricariche-nuova-funzionalita-in-v2c-cloud/\n\n#v2c #ricaricaauto #autoelettrica #v2ccloud"
       }
     },
     {

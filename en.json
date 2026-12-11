@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T12:09:22Z",
+  "aggiornato": "2026-12-11T14:46:19Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -125,6 +125,29 @@
         "instagram": "Managing several chargers and a card reader for each? Nexo cuts that down to one 🔌\nInstall it once and it works with Trydan, Trydan Pro, Alva, Denka and Pole Pro.\nYour customer taps the screen, picks their charger, pays by card or phone, and charging starts right away.\nYou keep 95% of every charge with V2C Payments.\nLink in bio.\n\n#v2c #nexo #evcharging #chargers #v2cpayments #electricmobility #chargingpoints #innovation",
         "linkedin": "V2C launches Nexo, a payment terminal built for anyone managing several chargers.\n\nIt installs once and connects to every V2C charger on your site, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card, contactless or phone.\n\nNexo runs on V2C Payments: you keep 95% of every charge, paid straight into your account, with a real-time dashboard and automatic invoicing. Activating payment on a new charger takes just two steps.\n\nIt mounts on a pole or on a wall, depending on the space. On the Nexo page you'll find an interactive demo and a comparison with the payment terminal built into a single charger.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargingoperators #installers",
         "facebook": "Managing several chargers? With Nexo you can take payment for every charge from a single terminal, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card or phone, and charging starts right away.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargers"
+      }
+    },
+    {
+      "id": "wp-es-319048",
+      "titolo": "Charging consumption certificate on V2C Cloud",
+      "testo": "If you charge your car at home and your company reimburses you for the electricity, you can now prove it with a document showing dates, times and kWh for each session.\n\nYou download the certificate from **V2C Cloud**, in the charging sessions section of your charger, and you can filter it by date range to get just the period you need. If you manage charging for several employees, **V2C Business Panel** automates the calculation and payout of those reimbursements, eliminating manual processes. The blog walks you through how to download the certificate and what each field in the report covers.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/04/ev-charging-consumption-certificate-768x448.jpg",
+      "link": "https://v2charge.com/consumption-certificate-for-recharges-new-functionality-in-v2c-cloud/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-11",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Charging your car at home and your company reimburses the electricity? 🔌\nNow there's a certificate with dates, times and kWh for each session.\nDownload it straight from V2C Cloud in a few clicks.\nFilter by date range and get just the period you need.\nLink in bio.\n\n#v2c #evcharging #electricvehicle #evcharger #v2ccloud #homecharging #businesspanel #emobility",
+        "linkedin": "If employees at your company charge their electric vehicles at home, you know how tricky it can be to accurately justify and reimburse the electricity used.\n\nWith the new feature in V2C Cloud, you can download a consumption certificate for every charging session: date, start and end time, kWh delivered. Filter it by date range to get just the period you need.\n\nIf you manage charging for several employees, V2C Business Panel automates the calculation and payout of those reimbursements, cutting out manual processes and reducing the administrative workload.\n\nFull details on the blog: https://v2charge.com/consumption-certificate-for-recharges-new-functionality-in-v2c-cloud/\n\n#v2c #evcharging #emobility #businesspanel #fleetmanagement",
+        "facebook": "Charging your car at home and your company reimburses the electricity? You can now download a certificate from V2C Cloud with dates, times and kWh for each session, ready to hand in at the office. Just filter by the period you need. Full steps on the blog: https://v2charge.com/consumption-certificate-for-recharges-new-functionality-in-v2c-cloud/\n\n#v2c #evcharging #electricvehicle #v2ccloud"
       }
     },
     {

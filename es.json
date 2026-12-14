@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T14:46:19Z",
+  "aggiornato": "2026-12-14T14:23:00Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -41,7 +41,9 @@
         "installatore",
         "azienda"
       ],
-      "paesi": [],
+      "paesi": [
+        "ES"
+      ],
       "marche": [],
       "dal": "2027-01-05",
       "al": "",
@@ -126,6 +128,163 @@
         "linkedin": "V2C lanza Nexo, un terminal de pago pensado para quienes gestionan varios cargadores.\n\nSe instala una vez y se conecta a todos los cargadores V2C de tu instalación, sea cual sea el modelo: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Tu cliente toca la pantalla, elige el cargador y paga con tarjeta, contactless o móvil.\n\nNexo funciona sobre V2C Payments: recibes el 95 % de cada recarga en tu cuenta, con panel en tiempo real y facturación automática. Activar el cobro en un cargador nuevo son solo dos pasos.\n\nSe instala sobre poste o en pared, según el espacio disponible. En la página de Nexo puedes ver una demo interactiva y la comparativa frente al TPV integrado en cada cargador.\n\nhttps://v2charge.com/es/nexo-terminal-pago-instalacion/\n\n#v2c #nexo #recarga #gestoresderecarga #instaladores",
         "facebook": "¿Gestionas varios cargadores? Con Nexo puedes cobrar todas las recargas desde un único terminal, sea cual sea el modelo: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Tu cliente toca la pantalla, elige el cargador y paga con tarjeta o móvil, y la carga arranca al instante.\n\nhttps://v2charge.com/es/nexo-terminal-pago-instalacion/\n\n#v2c #nexo #recarga #cargadores"
       }
+    },
+    {
+      "id": "wp-es-86348",
+      "titolo": "Cómo cargar el coche eléctrico con placas solares",
+      "testo": "Puedes cargar tu coche sin pagar casi nada a la red: basta con unas pocas placas solares y un cargador que sepa aprovechar el excedente en el momento exacto.\n\nPara alguien que recorre 10.000 km al año bastan **4 a 5 placas** de 430 Wp. Trydan lee en tiempo real la energía que sobra en casa y decide si va primero al coche o a la batería doméstica, conectándose al inversor por WiFi, Modbus TCP o cable RS485. Para las instalaciones terminadas y pagadas en 2026 existe además una deducción fiscal del **10%** (20% en edificios). En el blog explicamos cómo calcular cuántas placas necesitas según tu consumo real.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/precio-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/cargar-coche-electrico-placas-solares/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Con 4 o 5 placas solares puedes cargar tu coche eléctrico pagando casi nada a la red. ☀️\nTrydan lee en tiempo real la energía que sobra en casa y decide si va primero al coche o a la batería doméstica.\nSe conecta a tu inversor por WiFi, Modbus TCP o cable RS485.\nSi terminas y pagas tu instalación en 2026, hay además una deducción fiscal del 10% (20% en edificios).\nEnlace en la bio.\n\n#v2c #cocheelectrico #placassolares #fotovoltaica #energiasolar #trydan #ahorroenergetico",
+        "linkedin": "Cargar el coche eléctrico con placas solares ya no es solo una idea: para quien recorre 10.000 km al año bastan 4 o 5 placas de 430 Wp.\n\nEl cargador hace el resto. Trydan lee en tiempo real el excedente de energía en casa y decide si va primero al coche o a la batería doméstica, conectándose al inversor por WiFi, Modbus TCP o cable RS485.\n\nPara las instalaciones terminadas y pagadas en 2026 existe además una deducción fiscal del 10% (20% en edificios), algo a tener en cuenta para empresas y gestores de recarga.\n\nEn el blog explicamos cómo calcular cuántas placas necesitas según tu consumo real: https://v2charge.com/es/cargar-coche-electrico-placas-solares/\n\n#v2c #fotovoltaica #cocheelectrico #trydan #movilidadelectrica",
+        "facebook": "Para quien recorre 10.000 km al año bastan 4 o 5 placas solares de 430 Wp para cargar el coche sin depender casi de la red. Trydan sabe cuándo hay energía de sobra y la manda primero al coche o a la batería de casa. En 2026 además hay una deducción fiscal del 10% para instalaciones terminadas y pagadas. Aquí te contamos cómo calcular tus placas: https://v2charge.com/es/cargar-coche-electrico-placas-solares/\n\n#v2c #fotovoltaica #cocheelectrico"
+      }
+    },
+    {
+      "id": "wp-es-405816",
+      "titolo": "Trydan ya prioriza coche o baterías del hogar",
+      "testo": "Ya puedes decidir si tu cargador recurre a las baterías del hogar para cargar el coche, o si prefieres dejarlas completamente al margen. Y si tienes excedente solar, eliges qué se carga primero: el coche o las propias baterías de casa.\n\nLa opción de usar las baterías llega en los modos Red + Fotovoltaica y Fotovoltaica + Mínima potencia, mientras que la prioridad de carga se configura en el modo Fotovoltaica exclusiva. Necesitas firmware **2.5.1** para la prioridad, compatible con cualquier inversor, y **2.5.0** para usar las baterías del hogar, válido con inversores Huawei, Solis, Deye, Sungrow, EMMA o Sigenergy. También hace falta la app **3.2.3** o posterior. En el blog puedes consultar cómo actualizar tu Trydan o Trydan Pro a la última versión.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/09/v2c-charger-home-battery-electric-vehicle-768x448.jpg",
+      "link": "https://v2charge.com/es/trydan-baterias-hogar/",
+      "testo_link": "Leer",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-370958",
+      "titolo": "V2C lanza un asistente de IA para tu cargador",
+      "testo": "A partir de ahora puedes pedirle a una IA que cree un perfil de carga, ajuste la potencia o programe un horario, sin tocar ningún menú. **V2C Assistant** responde dudas sobre tu cargador desde la web o la app V2C Cloud, y si vinculas tu cuenta, pasa a ejecutar esas acciones directamente sobre tu instalación.\n\nSi ya usas Claude, ChatGPT, Gemini o Grok a diario, **V2C MCP** lleva las mismas capacidades a esa conversación, sin abrir otra app. El acceso se autoriza con **OAuth 2.0**: la IA nunca ve tu contraseña y puedes revocarlo cuando quieras. Encontrarás la guía paso a paso para conectar cada asistente.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-assistant-mcp-768x448.jpg",
+      "link": "https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/",
+      "testo_link": "Leer",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "¿Buscando el menú correcto en la app? Ya no hace falta.\nPídele a V2C Assistant que cree un perfil de carga, ajuste la potencia o programe un horario.\nResponde desde la web o V2C Cloud, y si vinculas tu cuenta, actúa directamente sobre tu instalación.\n¿Usas Claude, ChatGPT, Gemini o Grok? Con V2C MCP lo tienes dentro de esa misma conversación.\n\nEnlace en la bio ⚡\n\n#v2c #v2cassistant #v2cmcp #recargaelectrica #inteligenciaartificial #cocheelectrico #cargador #hogarinteligente",
+        "linkedin": "Lanzamos V2C Assistant, un asistente de inteligencia artificial disponible en nuestra web y en la plataforma V2C Cloud (app y web).\n\nSin necesidad de registro, resuelve dudas prácticas: cómo crear un perfil de carga, cómo programar un horario o por qué el cargador no está cargando en un momento dado.\n\nAl vincular la cuenta V2C Cloud, el asistente pasa a actuar directamente sobre la instalación: crea perfiles como \"Red + Fotovoltaica\", configura la potencia contratada o programa la carga en una franja horaria.\n\nPara quienes ya usan Claude, ChatGPT, Gemini o Grok a diario, V2C MCP lleva las mismas capacidades a esa conversación. El acceso se autoriza con OAuth 2.0: la IA nunca ve la contraseña, y se puede revocar en cualquier momento.\n\nGuía paso a paso para conectar cada asistente: https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/\n\n#v2c #v2cassistant #v2cmcp #recargainteligente #fotovoltaica",
+        "facebook": "Desde hoy puedes pedirle a V2C Assistant que cree un perfil de carga, ajuste la potencia o programe un horario, sin tocar ningún menú. Lo encuentras en la web o en la app V2C Cloud, y si vinculas tu cuenta, actúa directamente sobre tu instalación.\n\nPruébalo aquí: https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/\n\n#v2c #v2cassistant #recarga #inteligenciaartificial"
+      }
+    },
+    {
+      "id": "wp-it-446226",
+      "titolo": "Gestión dinámica de carga y solar con V2C Trydan",
+      "testo": "Con un contrato de 3 kW puedes cargar el coche a máxima potencia sin que salte el contador, y si tienes placas solares, usar para el coche la energía que ahora cedes a la red. **V2C Trydan** mide los consumos de la casa en tiempo real y ajusta la potencia de carga al instante.\n\nLa **ControlBox** que hace esta medición viene siempre incluida con Trydan, así que no hay que comprar nada más; también puede leer datos de inversores como GoodWe, Fronius, Huawei o SolarEdge, o de medidores Shelly y Wibeee. Para comunidades o empresas, Trydan soporta **OCPP 1.6** y reparte la potencia entre varios cargadores. Tienes el paso a paso para activarlo y los precios reales de instalación en 2026.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/copertina-gestione-dinamica-fotovoltaico-it-768x448.jpg",
+      "link": "https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [
+        "IT"
+      ],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "¿Contrato de 3 kW y quieres cargar el coche a máxima potencia? 🔌\nCon V2C Trydan la gestión dinámica de carga mide los consumos de casa en tiempo real y ajusta la carga al instante.\nLa ControlBox viene siempre incluida: no compras nada más.\nSi tienes placas solares, usas para el coche la energía que antes cedías a la red.\nEnlace en la bio 👇\n\n#v2c #trydan #cocheselectricos #fotovoltaica #gestiondecarga #cargadorelectrico #energiasolar #recargaencasa",
+        "linkedin": "Un contrato de 3 kW ya no es un límite para cargar el coche eléctrico.\n\nCon V2C Trydan la gestión dinámica de carga mide en tiempo real los consumos de la instalación y ajusta la potencia de carga al instante, sin disparar el contador. La ControlBox que hace esta medición viene siempre incluida con Trydan.\n\nTrydan se conecta por Wi-Fi a inversores de las principales marcas y, en comunidades o empresas, reparte la potencia entre varios cargadores con balanceo estático, dinámico o gestionado desde V2C Cloud. Además soporta el protocolo OCPP 1.6 JSON para integrarse con plataformas de gestión.\n\nLa instalación corre a cargo de un instalador autorizado.\n\nMás información: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #gestiondecarga #cocheelectrico #fotovoltaica #ocpp",
+        "facebook": "¿Contrato de 3 kW pero quieres cargar el coche a máxima potencia? Con V2C Trydan la gestión dinámica de carga ajusta la carga a los consumos de casa en tiempo real, sin disparar el contador. La ControlBox viene siempre incluida. Si tienes placas solares, usas para el coche la energía que antes cedías a la red.\nToda la info aquí: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #cocheelectrico #fotovoltaica"
+      }
+    },
+    {
+      "id": "wp-es-293768",
+      "titolo": "V2C Cloud: gestiona la recarga a distancia",
+      "testo": "Puedes arrancar, pausar o cambiar la intensidad de la carga desde el móvil, estés donde estés, sin pagar ninguna cuota.\n\n**V2C Cloud** programa la carga en las horas más baratas, guarda estadísticas de cada sesión (energía, duración, coste estimado) y, si gestionas varios cargadores, permite dar accesos y permisos distintos a cada usuario desde un solo panel. Es **gratuita** y se configura en minutos, desde el móvil o el navegador. En el blog contamos cómo sacarle partido si gestionas una flota, un hotel o una comunidad de vecinos.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
+      "link": "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/",
+      "testo_link": "Leer",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Puedes pausar la carga desde el móvil aunque estés en el súper. 🔋\nCon V2C Cloud arrancas, pausas o cambias la intensidad de carga estés donde estés.\nProgramas las horas más baratas y ves cada sesión: energía, duración, coste.\n¿Gestionas varios cargadores? Da accesos distintos a cada usuario desde un solo panel.\nTodo gratis, en minutos.\n\nEnlace en la bio.\n\n#v2c #v2ccloud #recargaelectrica #cocheselectricos #movilidadelectrica #ahorroenergetico #gestiondecarga #puntosdecarga",
+        "linkedin": "Gestionar varios cargadores de vehículos eléctricos desde una sola plataforma es ahora más sencillo.\n\nV2C Cloud permite arrancar, pausar o cambiar la intensidad de carga en remoto, programarla en las horas más baratas y consultar estadísticas detalladas de cada sesión: energía, duración, coste estimado.\n\nPara empresas, hoteles, parkings o comunidades que gestionan varios puntos de recarga, la plataforma centraliza el acceso: permisos y usuarios distintos desde un único panel.\n\nEs gratuita, sin cuotas, y se configura en minutos desde el móvil o el navegador.\n\nMás información: https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/\n\n#v2c #recargaelectrica #movilidadelectrica #gestionenergetica #puntosdecarga",
+        "facebook": "Puedes gestionar la carga de tu coche eléctrico desde el móvil, estés donde estés. Con V2C Cloud arrancas, pausas o cambias la intensidad de carga, programas las horas más baratas y controlas cada sesión. Es gratuita y se configura en minutos.\n\nMás información: https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/\n\n#v2c #recargaelectrica #movilidadelectrica"
+      }
+    },
+    {
+      "id": "wp-es-296995",
+      "titolo": "Sistemas de almacenamiento en baterías (BESS)",
+      "testo": "Tu instalación puede almacenar hasta 100 kWh de energía y liberarla cuando más la necesites, recortando hasta un 40% la factura eléctrica. Esto es lo que permite **Oasys**, el nuevo sistema de baterías de V2C pensado para empresas e instalaciones industriales.\n\nEl sistema analiza en tiempo real el consumo, el precio de la luz y la previsión solar para decidir cuándo cargar o liberar energía. Conecta hasta **65 kWp** de fotovoltaica, soporta hasta 10 módulos en paralelo y se pone en marcha en menos de 48 horas. Todo se controla desde **V2C Cloud**, con datos de producción, consumo y almacenamiento en tiempo real. En el blog explicamos cómo funciona por dentro un sistema BESS y en qué se diferencia del almacenamiento doméstico.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
+      "link": "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "100 kWh de energía almacenada y hasta un -40% en la factura. 🔋\nOasys, el nuevo sistema de baterías de V2C, lee tu consumo, el precio de la luz y la previsión solar, y decide solo cuándo cargar o liberar energía.\nConecta hasta 65 kWp de fotovoltaica y se pone en marcha en menos de 48 horas.\nEnlace en la bio.\n\n#v2c #oasys #bess #almacenamiento #fotovoltaica #ahorroenergetico #empresas #industria",
+        "linkedin": "Tu instalación puede almacenar hasta 100 kWh de energía y liberarla cuando más la necesitas, recortando hasta un 40% el coste energético.\n\nEsto es lo que hace Oasys, el nuevo sistema de baterías de V2C pensado para empresas e instalaciones industriales. El sistema analiza en tiempo real el consumo, el precio de la electricidad y la previsión solar para decidir de forma autónoma cuándo cargar o liberar energía.\n\nConecta hasta 65 kWp de fotovoltaica, soporta hasta 10 módulos en paralelo y se pone en marcha en menos de 48 horas. Todo se controla desde V2C Cloud, con datos de producción, consumo y almacenamiento en tiempo real.\n\nConectado a los cargadores V2C, permite coordinar la recarga con los momentos de menor coste energético.\n\nCómo funciona un sistema BESS, en el blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #almacenamiento #eficienciaenergetica #empresas",
+        "facebook": "Tu instalación puede almacenar hasta 100 kWh de energía y liberarla justo cuando la necesitas, recortando hasta un 40% la factura eléctrica. Es lo que hace Oasys, el nuevo sistema de baterías de V2C para empresas e instalaciones industriales: analiza tu consumo y la previsión solar y decide solo cuándo cargar o liberar energía.\n\nMás detalles en el blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #ahorroenergetico #fotovoltaica"
+      }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 y AFIR: cambios en cargadores desde 2027",
+      "testo": "Si ya tienes un cargador instalado, puedes seguir usándolo igual. Pero si instalas uno nuevo o cambias el que tienes, desde el 1 de enero de 2027 tendrá que hablar con el coche en un idioma distinto: el que exige la norma ISO 15118-20.\n\nLa obligación llega con el Reglamento Delegado (UE) 2025/656, que actualiza el AFIR europeo, y afecta tanto a los puntos públicos como a los privados: también a tu garaje comunitario, tu hotel o tu empresa. Cambiar un cable no cuenta como renovación, así que no te obliga a nada. **Trydan ISO 15118-20** ya cumple esta norma, con Plug & Charge y carga bidireccional V2H y V2G.\n\nEntra en el artículo para ver el calendario completo y qué pasa si instalas o renuevas antes de esa fecha.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/es/guia-iso-15118-20-afir/",
+      "testo_link": "Leer",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

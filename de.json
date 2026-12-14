@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T14:46:19Z",
+  "aggiornato": "2026-12-14T14:23:00Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -41,7 +41,9 @@
         "installatore",
         "azienda"
       ],
-      "paesi": [],
+      "paesi": [
+        "ES"
+      ],
       "marche": [],
       "dal": "2027-01-05",
       "al": "",
@@ -126,6 +128,163 @@
         "linkedin": "V2C stellt Nexo vor: ein Zahlungsterminal für alle, die mehrere Ladestationen verwalten.\n\nEs wird einmal installiert und verbindet sich mit allen V2C-Ladestationen deiner Anlage, unabhängig vom Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Dein Kunde tippt auf den Bildschirm, wählt die Ladestation aus und zahlt mit Karte, kontaktlos oder Smartphone.\n\nNexo läuft über V2C Payments: Du erhältst 95 % jeder Ladung direkt auf dein Konto, mit Echtzeit-Übersicht und automatischer Abrechnung. Eine neue Ladestation freizuschalten dauert nur zwei Schritte.\n\nInstallierbar auf einem Mast oder an der Wand, je nach verfügbarem Platz. Auf der Nexo-Seite findest du eine interaktive Demo und den Vergleich mit dem integrierten Kartenterminal jeder Ladestation.\n\nhttps://v2charge.com/de/nexo-bezahlterminal-installation/\n\n#v2c #nexo #laden #ladeparkbetreiber #installateure",
         "facebook": "Verwaltest du mehrere Ladestationen? Mit Nexo rechnest du alle Ladevorgänge über ein einziges Terminal ab, egal welches Modell: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Dein Kunde tippt auf den Bildschirm, wählt die Ladestation und zahlt mit Karte oder Smartphone – sofort startet der Ladevorgang.\n\nhttps://v2charge.com/de/nexo-bezahlterminal-installation/\n\n#v2c #nexo #laden #ladestation"
       }
+    },
+    {
+      "id": "wp-es-86348",
+      "titolo": "Elektroauto mit Solarenergie laden",
+      "testo": "Du kannst dein Auto fast ohne Netzstrom laden: ein paar Solarmodule reichen, wenn die Ladestation den Überschuss im richtigen Moment nutzt.\n\nBei 10.000 km im Jahr reichen **4 bis 5 Module** mit 430 Wp. Trydan liest in Echtzeit die überschüssige Energie im Haus aus und entscheidet, ob sie zuerst ins Auto oder in den Hausspeicher fließt – die Verbindung zum Wechselrichter läuft über WiFi, Modbus TCP oder ein RS485-Kabel. In Spanien gibt es für 2026 fertiggestellte und bezahlte Anlagen zudem einen Steuerabzug von **10 %** (20 % bei Mehrfamilienhäusern). Im Blog erklären wir, wie du anhand deines tatsächlichen Verbrauchs berechnest, wie viele Module du brauchst.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/precio-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/it/come-caricare-auto-elettrica-pannelli-solari/",
+      "testo_link": "Lesen",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Mit nur 4 bis 5 Solarmodulen kannst du dein E-Auto laden, fast ohne Netzstrom zu zahlen. ☀️\nTrydan liest in Echtzeit den Überschuss im Haus aus und entscheidet, ob er zuerst ins Auto oder in den Hausspeicher fließt.\nDie Verbindung zum Wechselrichter läuft über WiFi, Modbus TCP oder ein RS485-Kabel.\nIn Spanien gibt's für 2026 fertiggestellte Anlagen sogar einen Steuerabzug von 10 % (20 % bei Mehrfamilienhäusern).\nLink in der Bio.\n\n#v2c #elektroauto #solarenergie #photovoltaik #laden #trydan #nachhaltigkeit",
+        "linkedin": "Ein Elektroauto mit Solarenergie zu laden, ist einfacher, als es klingt: Bei 10.000 km im Jahr reichen 4 bis 5 Module mit 430 Wp.\n\nDen Rest übernimmt die Ladestation. Trydan liest in Echtzeit die überschüssige Energie im Haus aus und entscheidet, ob sie zuerst ins Auto oder in den Hausspeicher fließt – die Verbindung zum Wechselrichter läuft über WiFi, Modbus TCP oder ein RS485-Kabel.\n\nIn Spanien gibt es für 2026 fertiggestellte und bezahlte Anlagen zudem einen Steuerabzug von 10 % (20 % bei Mehrfamilienhäusern) – relevant für Ladepark-Betreiber und Installateure.\n\nIm Blog erklären wir, wie viele Module du anhand deines tatsächlichen Verbrauchs brauchst: https://v2charge.com/es/cargar-coche-electrico-placas-solares/\n\n#v2c #photovoltaik #elektroauto #trydan #ladeinfrastruktur",
+        "facebook": "Bei 10.000 km im Jahr reichen 4 bis 5 Solarmodule mit 430 Wp, um dein Auto fast ohne Netzstrom zu laden. Trydan erkennt den Überschuss im Haus und schickt ihn zuerst ins Auto oder in den Hausspeicher. In Spanien gibt's für 2026 fertiggestellte Anlagen sogar einen Steuerabzug von 10 %. Hier erklären wir, wie du deinen Bedarf berechnest: https://v2charge.com/es/cargar-coche-electrico-placas-solares/\n\n#v2c #photovoltaik #elektroauto"
+      }
+    },
+    {
+      "id": "wp-es-405816",
+      "titolo": "Trydan entscheidet: Auto oder Hausbatterie",
+      "testo": "Du kannst jetzt selbst entscheiden, ob deine Ladestation auf die Hausbatterien zugreifen darf, um das Auto zu laden, oder ob sie komplett außen vor bleiben. Und bei Solarüberschuss wählst du zusätzlich, was zuerst geladen wird: das Auto oder die Hausbatterien.\n\nDie Batterienutzung steht in den Modi Netz + Photovoltaik und Photovoltaik + Mindestleistung zur Verfügung, die Ladepriorität stellst du im Modus Photovoltaik exklusiv ein. Dafür brauchst du Firmware **2.5.1** für die Priorität, kompatibel mit jedem Wechselrichter, und **2.5.0** für die Hausbatterien, passend zu den Wechselrichtern Huawei, Solis, Deye, Sungrow, EMMA oder Sigenergy. Außerdem brauchst du die App ab Version **3.2.3**. Im Blog erfährst du, wie du deinen Trydan oder Trydan Pro auf die neueste Version aktualisierst.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/09/v2c-charger-home-battery-electric-vehicle-768x448.jpg",
+      "link": "https://v2charge.com/de/trydan-hausbatterien/",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-370958",
+      "titolo": "V2C startet KI-Assistent für deine Ladestation",
+      "testo": "Ab sofort bittest du eine KI, ein Ladeprofil anzulegen, die Leistung einzustellen oder einen Zeitplan zu programmieren, ohne im Menü der App zu suchen. **V2C Assistant** beantwortet deine Fragen zur Ladestation über die Website oder die V2C Cloud App, und sobald du dein Konto verknüpfst, führt er diese Aktionen direkt an deiner Anlage aus.\n\nNutzt du bereits täglich Claude, ChatGPT, Gemini oder Grok, bringt **V2C MCP** dieselben Funktionen direkt in dieses Gespräch, ohne eine weitere App zu öffnen. Der Zugriff wird über **OAuth 2.0** autorisiert: Die KI sieht dein Passwort nie, und du kannst den Zugang jederzeit widerrufen. Du findest die Schritt-für-Schritt-Anleitung für jeden Assistenten.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-assistant-mcp-768x448.jpg",
+      "link": "https://v2charge.com/de/v2c-mcp-assistent/",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Nie wieder im App-Menü suchen.\nBitte V2C Assistant einfach, ein Ladeprofil anzulegen, die Leistung einzustellen oder einen Zeitplan zu programmieren.\nEr antwortet über die Website oder V2C Cloud, und sobald du dein Konto verknüpfst, handelt er direkt an deiner Anlage.\nNutzt du Claude, ChatGPT, Gemini oder Grok? Mit V2C MCP hast du das Gleiche direkt in diesem Chat.\n\nLink in der Bio ⚡\n\n#v2c #v2cassistant #v2cmcp #ladestation #kuenstlicheintelligenz #elektroauto #ladeinfrastruktur #smartcharging",
+        "linkedin": "Wir stellen V2C Assistant vor, einen KI-Assistenten, der auf unserer Website und in der V2C Cloud Plattform (App und Web) verfügbar ist.\n\nGanz ohne Registrierung beantwortet er praktische Fragen: wie man ein Ladeprofil anlegt, einen Zeitplan programmiert oder warum die Ladestation gerade nicht lädt.\n\nSobald das V2C Cloud Konto verknüpft ist, handelt der Assistent direkt an der Anlage: er legt Profile wie \"Netz + Photovoltaik\" an, stellt die vertraglich vereinbarte Leistung ein oder programmiert die Ladung für einen bestimmten Zeitraum.\n\nFür alle, die bereits täglich Claude, ChatGPT, Gemini oder Grok nutzen, bringt V2C MCP dieselben Funktionen direkt in dieses Gespräch. Der Zugriff wird über OAuth 2.0 autorisiert: Die KI sieht das Passwort nie, und der Zugang lässt sich jederzeit widerrufen.\n\nSchritt-für-Schritt-Anleitung für jeden Assistenten: https://v2charge.com/de/v2c-mcp-assistent/\n\n#v2c #v2cassistant #v2cmcp #ladestation #photovoltaik",
+        "facebook": "Ab sofort bittest du V2C Assistant, ein Ladeprofil anzulegen, die Leistung einzustellen oder einen Zeitplan zu programmieren, ganz ohne im Menü zu suchen. Du findest ihn auf der Website oder in der V2C Cloud App, und sobald du dein Konto verknüpfst, handelt er direkt an deiner Anlage.\n\nHier ausprobieren: https://v2charge.com/de/v2c-mcp-assistent/\n\n#v2c #v2cassistant #ladestation #kuenstlicheintelligenz"
+      }
+    },
+    {
+      "id": "wp-it-446226",
+      "titolo": "Dynamisches Lastmanagement und Solar mit V2C Trydan",
+      "testo": "Mit einem 3-kW-Vertrag lädst du das Auto mit maximaler Leistung, ohne dass die Sicherung auslöst, und nutzt mit Solarmodulen den Strom fürs Auto, den du sonst ins Netz einspeisen würdest. **V2C Trydan** misst den Hausverbrauch in Echtzeit und passt die Ladeleistung sofort an.\n\nDie **ControlBox**, die diese Messung übernimmt, ist bei Trydan immer im Lieferumfang enthalten, du musst also nichts zusätzlich kaufen; sie kann auch Daten von Wechselrichtern wie GoodWe, Fronius, Huawei oder SolarEdge lesen, oder von Shelly- und Wibeee-Zählern. Für Wohnanlagen oder Unternehmen unterstützt Trydan **OCPP 1.6** und verteilt die Leistung auf mehrere Ladestationen. Du findest die Schritt-für-Schritt-Einrichtung und die realen Installationspreise von 2026.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/copertina-gestione-dinamica-fotovoltaico-it-768x448.jpg",
+      "link": "https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/",
+      "testo_link": "Lesen",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [
+        "IT"
+      ],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "3-kW-Vertrag und trotzdem volle Ladeleistung? 🔌\nMit V2C Trydan misst das dynamische Lastmanagement den Hausverbrauch in Echtzeit und passt die Ladeleistung sofort an.\nDie ControlBox ist immer dabei: du brauchst nichts extra kaufen.\nMit Solarmodulen nutzt du für dein Auto den Strom, den du sonst ins Netz einspeisen würdest.\nLink in der Bio 👇\n\n#v2c #trydan #elektroauto #photovoltaik #lastmanagement #ladestation #solarenergie #zuhauseladen",
+        "linkedin": "Ein 3-kW-Vertrag ist kein Hindernis mehr fürs Laden deines Elektroautos.\n\nMit V2C Trydan misst das dynamische Lastmanagement in Echtzeit den Hausverbrauch und passt die Ladeleistung entsprechend an, ohne dass die Sicherung auslöst. Die ControlBox für diese Messung ist bei Trydan immer im Lieferumfang enthalten.\n\nTrydan verbindet sich per Wi-Fi mit Wechselrichtern führender Hersteller und verteilt in Wohnanlagen oder Unternehmen die Leistung über mehrere Ladestationen, statisch, dynamisch oder über die V2C Cloud gesteuert. Zusätzlich unterstützt es das Protokoll OCPP 1.6 JSON für die Anbindung an Lademanagement-Plattformen.\n\nDie Installation übernimmt ein autorisierter Installateur.\n\nMehr dazu: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #lastmanagement #elektromobilitaet #photovoltaik #ocpp",
+        "facebook": "3-kW-Vertrag, aber du willst dein Auto trotzdem mit voller Leistung laden? Mit V2C Trydan passt das dynamische Lastmanagement die Ladeleistung in Echtzeit an den Hausverbrauch an, ohne dass die Sicherung auslöst. Die ControlBox ist immer dabei. Mit Solarmodulen nutzt du für dein Auto den Strom, den du sonst ins Netz einspeisen würdest.\nMehr dazu: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #elektroauto #photovoltaik"
+      }
+    },
+    {
+      "id": "wp-es-293768",
+      "titolo": "V2C Cloud: Ladepunkte zentral verwalten",
+      "testo": "Du kannst die Ladung vom Handy aus starten, pausieren oder in der Stärke ändern, egal wo du bist, ohne dafür eine Gebühr zu zahlen.\n\n**V2C Cloud** plant die Ladung zu den günstigsten Stunden, speichert Statistiken zu jeder Sitzung (Energie, Dauer, geschätzte Kosten) und erlaubt, falls du mehrere Ladestationen verwaltest, unterschiedliche Zugänge und Rechte pro Nutzer über ein einziges Panel. Sie ist **kostenlos** und in wenigen Minuten eingerichtet, per Handy oder Browser. Im Blog erklären wir, wie du sie nutzt, wenn du eine Flotte, ein Hotel oder eine Wohnanlage verwaltest.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
+      "link": "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/",
+      "testo_link": "Lesen",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Du kannst das Laden vom Handy aus stoppen, auch wenn du gerade einkaufst. 🔋\nMit V2C Cloud startest, pausierst oder änderst du die Ladeleistung, egal wo du bist.\nDu planst die günstigsten Stunden und siehst jede Sitzung: Energie, Dauer, Kosten.\nMehrere Ladestationen? Vergib unterschiedliche Zugänge pro Nutzer über ein einziges Panel.\nAlles kostenlos, in wenigen Minuten eingerichtet.\n\nLink in der Bio.\n\n#v2c #v2ccloud #elektroauto #ladestation #emobilitaet #ladeninfrastruktur #energiesparen #ladenmanagement",
+        "linkedin": "Mehrere Ladestationen für Elektrofahrzeuge über eine einzige Plattform zu verwalten, ist heute einfacher.\n\nV2C Cloud ermöglicht es, die Ladung aus der Ferne zu starten, zu pausieren oder in der Leistung anzupassen, sie zu den günstigsten Stunden zu planen und detaillierte Statistiken zu jeder Sitzung einzusehen: Energie, Dauer, geschätzte Kosten.\n\nFür Unternehmen, Hotels, Parkhäuser oder Wohnanlagen mit mehreren Ladepunkten zentralisiert die Plattform den Zugriff: unterschiedliche Nutzer und Rechte über ein einziges Panel.\n\nSie ist kostenlos, ohne Gebühren, und in wenigen Minuten per Handy oder Browser eingerichtet.\n\nMehr erfahren: https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/\n\n#v2c #elektromobilitaet #ladestation #energiemanagement #ladepunkte",
+        "facebook": "Du kannst die Ladung deines Elektroautos vom Handy aus steuern, egal wo du bist. Mit V2C Cloud startest, pausierst oder änderst du die Ladeleistung, planst die günstigsten Stunden und behältst jede Sitzung im Blick. Kostenlos und in wenigen Minuten eingerichtet.\n\nMehr erfahren: https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/\n\n#v2c #elektromobilitaet #ladestation"
+      }
+    },
+    {
+      "id": "wp-es-296995",
+      "titolo": "Batteriespeichersysteme (BESS): was sie sind",
+      "testo": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und so bis zu 40 % der Stromrechnung sparen. Das ermöglicht **Oasys**, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen.\n\nDas System analysiert in Echtzeit Verbrauch, Strompreis und Solarprognose, um zu entscheiden, wann geladen oder entladen wird. Es verbindet sich mit bis zu **65 kWp** Photovoltaik, unterstützt bis zu 10 Module parallel und ist in weniger als 48 Stunden einsatzbereit. Alles lässt sich über **V2C Cloud** steuern, mit Echtzeitdaten zu Erzeugung, Verbrauch und Speicherung. Im Blog erklären wir, wie ein BESS-System im Inneren funktioniert und was es vom Heimspeicher unterscheidet.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
+      "link": "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/",
+      "testo_link": "Lesen",
+      "categoria": "Energía",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "100 kWh Energie speichern – bis zu -40 % auf der Stromrechnung. ⚡\nOasys, das neue Batteriesystem von V2C, liest Verbrauch, Strompreis und Solarprognose und entscheidet selbst, wann geladen oder entladen wird.\nVerbindet sich mit bis zu 65 kWp Photovoltaik und ist in weniger als 48 Stunden startklar.\nLink in der Bio.\n\n#v2c #oasys #bess #batteriespeicher #photovoltaik #energieeffizienz #unternehmen #industrie",
+        "linkedin": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und so bis zu 40 % der Stromkosten sparen.\n\nDas ermöglicht Oasys, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen. Es analysiert in Echtzeit Verbrauch, Strompreis und Solarprognose, um automatisch zu entscheiden, wann geladen oder entladen wird.\n\nEs verbindet sich mit bis zu 65 kWp Photovoltaik, unterstützt bis zu 10 Module parallel und ist in weniger als 48 Stunden einsatzbereit. Alles lässt sich über V2C Cloud steuern, mit Echtzeitdaten zu Erzeugung, Verbrauch und Speicherung.\n\nVerbunden mit den Ladestationen von V2C lässt sich das Laden gezielt auf die günstigsten Stromzeiten abstimmen.\n\nWie ein BESS-System funktioniert, im Blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #batteriespeicher #energieeffizienz #unternehmen",
+        "facebook": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und bis zu 40 % der Stromrechnung sparen. Das schafft Oasys, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen: Es liest Verbrauch und Solarprognose und entscheidet selbst, wann geladen oder entladen wird.\n\nMehr dazu im Blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #energieeffizienz #photovoltaik"
+      }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 und AFIR: was sich 2027 ändert",
+      "testo": "Wenn du bereits eine Ladestation installiert hast, kannst du sie weiter wie gewohnt nutzen. Installierst du aber eine neue oder tauschst deine aktuelle aus, muss sie ab dem **1. Januar 2027** anders mit dem Auto sprechen: so, wie es die Norm ISO 15118-20 verlangt.\n\nDie Pflicht kommt mit der Delegierten Verordnung (EU) 2025/656, die die europäische AFIR aktualisiert, und betrifft öffentliche wie private Ladepunkte – auch deine Gemeinschaftsgarage, dein Hotel oder dein Unternehmen. Ein Kabel zu tauschen zählt nicht als Erneuerung, das verpflichtet dich zu nichts. **Trydan ISO 15118-20** erfüllt diese Norm bereits, mit Plug & Charge und bidirektionalem Laden V2H und V2G.\n\nIm Artikel findest du den vollständigen Zeitplan und was passiert, wenn du vor diesem Datum installierst oder erneuerst.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/",
+      "testo_link": "Lesen",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

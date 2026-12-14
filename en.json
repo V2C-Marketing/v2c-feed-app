@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-11T14:46:19Z",
+  "aggiornato": "2026-12-14T14:23:00Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -41,7 +41,9 @@
         "installatore",
         "azienda"
       ],
-      "paesi": [],
+      "paesi": [
+        "ES"
+      ],
       "marche": [],
       "dal": "2027-01-05",
       "al": "",
@@ -126,6 +128,163 @@
         "linkedin": "V2C launches Nexo, a payment terminal built for anyone managing several chargers.\n\nIt installs once and connects to every V2C charger on your site, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card, contactless or phone.\n\nNexo runs on V2C Payments: you keep 95% of every charge, paid straight into your account, with a real-time dashboard and automatic invoicing. Activating payment on a new charger takes just two steps.\n\nIt mounts on a pole or on a wall, depending on the space. On the Nexo page you'll find an interactive demo and a comparison with the payment terminal built into a single charger.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargingoperators #installers",
         "facebook": "Managing several chargers? With Nexo you can take payment for every charge from a single terminal, whatever the model: Trydan, Trydan Pro, Alva, Denka, Pole Pro. Your customer taps the screen, picks the charger and pays by card or phone, and charging starts right away.\n\nhttps://v2charge.com/nexo-payment-terminal-installation/\n\n#v2c #nexo #evcharging #chargers"
       }
+    },
+    {
+      "id": "wp-es-86348",
+      "titolo": "Charging your EV with solar panels",
+      "testo": "You can charge your car while paying the grid almost nothing: a handful of solar panels does it, as long as the charger knows how to use the surplus at the right moment.\n\nFor someone driving 10,000 km a year, **4 to 5 panels** rated at 430 Wp are enough. Trydan reads the home's surplus energy in real time and decides whether it goes to the car first or to the home battery, connecting to the inverter via WiFi, Modbus TCP or an RS485 cable. In Spain, installations completed and paid for in 2026 also qualify for a **10%** tax deduction (20% for apartment buildings). The blog explains how to work out how many panels you need based on your actual consumption.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/precio-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/charging-electric-car-solar-panels/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "4 to 5 solar panels are enough to charge your EV while paying the grid almost nothing. ☀️\nTrydan reads your home's surplus energy in real time and decides whether it goes to the car first or to the home battery.\nIt connects to your inverter via WiFi, Modbus TCP or an RS485 cable.\nInstallations completed and paid for in Spain in 2026 even come with a 10% tax deduction (20% for apartment buildings).\nLink in bio.\n\n#v2c #evcharging #solarpower #evsolar #trydan #solarenergy #sustainability",
+        "linkedin": "Charging an EV with solar panels is simpler than it sounds: for someone driving 10,000 km a year, 4 to 5 panels rated at 430 Wp are enough.\n\nThe charger does the rest. Trydan reads the home's surplus energy in real time and decides whether it goes to the car first or to the home battery, connecting to the inverter via WiFi, Modbus TCP or an RS485 cable.\n\nIn Spain, installations completed and paid for in 2026 also qualify for a 10% tax deduction (20% for apartment buildings) — worth knowing for charging managers and installers.\n\nThe blog explains how to work out how many panels you need based on actual consumption: https://v2charge.com/charging-electric-car-solar-panels/\n\n#v2c #solarenergy #evcharging #trydan #evinfrastructure",
+        "facebook": "For someone driving 10,000 km a year, 4 to 5 solar panels rated at 430 Wp are enough to charge an EV while barely touching the grid. Trydan spots the home's surplus energy and sends it to the car first or to the home battery. Installations finished and paid for in Spain in 2026 even get a 10% tax deduction. Here's how to work out what you need: https://v2charge.com/charging-electric-car-solar-panels/\n\n#v2c #solarenergy #evcharging"
+      }
+    },
+    {
+      "id": "wp-es-405816",
+      "titolo": "Trydan now prioritizes car or home batteries",
+      "testo": "You can now choose whether your charger can draw on your home batteries to charge the car, or keep them completely out of the loop. And when there's solar surplus, you also decide what charges first: the car or the home batteries.\n\nThe battery option is available in Grid + Solar and Solar + Minimum power modes, while charging priority is set in Solar only mode. You need firmware **2.5.1** for priority, which works with any inverter, and **2.5.0** for using home batteries, compatible with Huawei, Solis, Deye, Sungrow, EMMA or Sigenergy inverters. You'll also need the app on version **3.2.3** or later. The blog explains how to update your Trydan or Trydan Pro to the latest firmware version.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/09/v2c-charger-home-battery-electric-vehicle-768x448.jpg",
+      "link": "https://v2charge.com/trydan-home-batteries/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-370958",
+      "titolo": "V2C launches an AI assistant for your charger",
+      "testo": "You can now ask an AI to create a charging profile, adjust the power or schedule a time slot, without hunting through the app's menus. **V2C Assistant** answers your questions about your charger from the website or the V2C Cloud app, and once you link your account, it starts acting directly on your installation.\n\nIf you already use Claude, ChatGPT, Gemini or Grok every day, **V2C MCP** brings those same capabilities into that same conversation, without opening another app. Access is authorised through **OAuth 2.0**: the AI never sees your password, and you can revoke it anytime. You'll find a step-by-step guide to connect each assistant.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-assistant-mcp-768x448.jpg",
+      "link": "https://v2charge.com/v2c-launches-an-ai-assistant-and-mcp-to-manage-your-charger/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Stop hunting through app menus.\nAsk V2C Assistant to create a charging profile, adjust the power or schedule a time slot.\nIt answers from the website or V2C Cloud, and once you link your account, it acts directly on your installation.\nAlready using Claude, ChatGPT, Gemini or Grok? V2C MCP brings the same thing into that chat.\n\nLink in bio ⚡\n\n#v2c #v2cassistant #v2cmcp #evcharger #artificialintelligence #electriccar #smartcharging #evcharging",
+        "linkedin": "We're launching V2C Assistant, an AI assistant available on our website and on the V2C Cloud platform (app and web).\n\nWith no sign-up required, it answers practical questions: how to create a charging profile, how to schedule a time slot, or why the charger isn't charging right now.\n\nOnce you link your V2C Cloud account, the assistant starts acting directly on your installation: it creates profiles like \"Grid + Solar\", sets the contracted power, or schedules charging for a specific time window.\n\nFor anyone already using Claude, ChatGPT, Gemini or Grok every day, V2C MCP brings the same capabilities into that same conversation. Access is authorised through OAuth 2.0: the AI never sees your password, and you can revoke it at any time.\n\nStep-by-step guide to connect each assistant: https://v2charge.com/v2c-launches-an-ai-assistant-and-mcp-to-manage-your-charger/\n\n#v2c #v2cassistant #v2cmcp #evcharging #solarenergy",
+        "facebook": "You can now ask V2C Assistant to create a charging profile, adjust the power or schedule a time slot, without hunting through menus. Find it on the website or in the V2C Cloud app, and once you link your account, it acts directly on your installation.\n\nTry it here: https://v2charge.com/v2c-launches-an-ai-assistant-and-mcp-to-manage-your-charger/\n\n#v2c #v2cassistant #evcharging #artificialintelligence"
+      }
+    },
+    {
+      "id": "wp-it-446226",
+      "titolo": "Dynamic load management and solar with V2C Trydan",
+      "testo": "With a 3 kW contract you can charge the car at full power without tripping the breaker, and if you have solar panels, use for the car the energy you'd otherwise send back to the grid. **V2C Trydan** measures the home's consumption in real time and adjusts the charging power instantly.\n\nThe **ControlBox** that takes this measurement always comes included with Trydan, so there's nothing extra to buy; it can also read data from inverters like GoodWe, Fronius, Huawei or SolarEdge, or from Shelly and Wibeee meters. For communities or businesses, Trydan supports **OCPP 1.6** and balances power across several chargers. You'll find the step-by-step setup and the real installation prices recorded in 2026.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/copertina-gestione-dinamica-fotovoltaico-it-768x448.jpg",
+      "link": "https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [
+        "IT"
+      ],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "3 kW contract and still want full charging power? 🔌\nWith V2C Trydan, dynamic load management measures the home's consumption in real time and adjusts charging power instantly.\nThe ControlBox always comes included: nothing extra to buy.\nWith solar panels, you use for the car the energy you'd otherwise send back to the grid.\nLink in bio 👇\n\n#v2c #trydan #electricvehicle #solarpower #loadmanagement #evcharger #solarenergy #homecharging",
+        "linkedin": "A 3 kW contract is no longer a limit for charging an electric car.\n\nWith V2C Trydan, dynamic load management measures the installation's consumption in real time and adjusts the charging power accordingly, without tripping the breaker. The ControlBox that takes this measurement always comes included with Trydan.\n\nTrydan connects via Wi-Fi to inverters from leading brands and, in communities or businesses, balances power across several chargers with static, dynamic or V2C Cloud-managed balancing. It also supports the OCPP 1.6 JSON protocol for integration with charging management platforms.\n\nInstallation is carried out by an authorized installer.\n\nRead more: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #loadmanagement #electricvehicle #solarpower #ocpp",
+        "facebook": "3 kW contract but still want to charge your car at full power? With V2C Trydan, dynamic load management adjusts charging power to your home's consumption in real time, without tripping the breaker. The ControlBox always comes included. With solar panels, you use for the car the energy you'd otherwise send back to the grid.\nRead more: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #electricvehicle #solarpower"
+      }
+    },
+    {
+      "id": "wp-es-293768",
+      "titolo": "V2C Cloud: manage charging remotely",
+      "testo": "You can start, pause or change the charging intensity from your phone, wherever you are, without paying any fee.\n\n**V2C Cloud** schedules charging for the cheapest hours, keeps statistics for every session (energy, duration, estimated cost) and, if you manage several chargers, lets you grant different access and permissions to each user from one panel. It's **free** and takes minutes to set up, from your phone or browser. On the blog we explain how to make the most of it if you manage a fleet, a hotel or a residents' community.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
+      "link": "https://v2charge.com/v2c-cloud-charging-point-management-software/",
+      "testo_link": "Read",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "You can pause your charging session from your phone mid grocery run. 🔋\nWith V2C Cloud you start, pause or change the charging intensity wherever you are.\nSchedule charging for the cheapest hours and check every session: energy, duration, cost.\nManaging several chargers? Give different access to each user from one panel.\nAll free, set up in minutes.\n\nLink in bio.\n\n#v2c #v2ccloud #evcharging #electricvehicle #emobility #energysavings #chargingmanagement #evcharger",
+        "linkedin": "Managing several EV chargers from a single platform is now easier.\n\nV2C Cloud lets you start, pause or adjust charging intensity remotely, schedule it for the cheapest hours, and check detailed statistics for every session: energy, duration, estimated cost.\n\nFor businesses, hotels, car parks or residents' communities managing several charging points, the platform centralises access: different users and permissions from one panel.\n\nIt's free, with no fees, and takes minutes to set up from your phone or browser.\n\nLearn more: https://v2charge.com/v2c-cloud-charging-point-management-software/\n\n#v2c #evcharging #emobility #energymanagement #chargingpoints",
+        "facebook": "You can manage your EV charging from your phone, wherever you are. With V2C Cloud you start, pause or change the charging intensity, schedule the cheapest hours and check every session. Free, and set up in minutes.\n\nLearn more: https://v2charge.com/v2c-cloud-charging-point-management-software/\n\n#v2c #evcharging #emobility"
+      }
+    },
+    {
+      "id": "wp-es-296995",
+      "titolo": "Battery energy storage systems (BESS) explained",
+      "testo": "Your installation can store up to 100 kWh of energy and release it exactly when you need it, cutting your electricity bill by up to 40%. That's what **Oasys** does, V2C's new battery system built for businesses and industrial sites.\n\nThe system reads consumption, electricity prices and solar forecasts in real time to decide when to charge or discharge. It connects up to **65 kWp** of solar power, supports up to 10 modules in parallel, and starts running in under 48 hours. Everything is monitored through **V2C Cloud**, with live data on production, consumption and storage. The blog breaks down how a BESS system works inside and how it differs from home storage.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
+      "link": "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "100 kWh of stored energy and up to -40% off your electricity bill. ⚡\nOasys, V2C's new battery system, reads your consumption, electricity prices and solar forecasts, and decides on its own when to charge or discharge.\nConnects up to 65 kWp of solar and gets running in under 48 hours.\nLink in bio.\n\n#v2c #oasys #bess #energystorage #solarpower #energysavings #business #industrial",
+        "linkedin": "Your installation can store up to 100 kWh of energy and release it exactly when you need it, cutting your electricity bill by up to 40%.\n\nThat's what Oasys does, V2C's new battery system built for businesses and industrial sites. It reads consumption, electricity prices and solar forecasts in real time to decide on its own when to charge or discharge.\n\nIt connects up to 65 kWp of solar power, supports up to 10 modules in parallel, and starts running in under 48 hours. Everything is monitored through V2C Cloud, with live data on production, consumption and storage.\n\nConnected to V2C chargers, it lets you line up charging with the cheapest energy hours.\n\nHow a BESS system works, on the blog: https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/\n\n#v2c #bess #energystorage #energyefficiency #business",
+        "facebook": "Your installation can store up to 100 kWh of energy and release it exactly when you need it, cutting your electricity bill by up to 40%. That's what Oasys does, V2C's new battery system for businesses and industrial sites: it reads your consumption and solar forecasts and decides on its own when to charge or discharge.\n\nMore on the blog: https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/\n\n#v2c #bess #energysavings #solarpower"
+      }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 and AFIR: what changes in 2027",
+      "testo": "If you already have a charger installed, you can keep using it exactly as before. But if you install a new one or replace yours, from **January 1, 2027** it will need to talk to the car in a different language: the one required by the ISO 15118-20 standard.\n\nThe requirement comes from Delegated Regulation (EU) 2025/656, which updates the European AFIR, and covers both public and private points: your shared garage, your hotel, or your business too. Replacing a cable doesn't count as a renewal, so it won't trigger anything. **Trydan ISO 15118-20** already meets this standard, with Plug & Charge and V2H and V2G bidirectional charging.\n\nRead the article for the full timeline and what happens if you install or renew before that date.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/iso-15118-20-afir-guide/",
+      "testo_link": "Read",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

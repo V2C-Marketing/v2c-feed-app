@@ -1105,7 +1105,7 @@ title = "ISO 15118-20：2027 年充电桩有哪些变化"
 body = "自 2027 年 1 月 1 日起，欧盟境内新装或更换的充电桩必须符合 ISO 15118-20。已安装的充电桩不受影响。"
 image_alt = "黄昏时分，Trydan 在现代住宅外为电动汽车充电"
 [[news]]
-id = "prueba-control"
+id = "prueba-script"
 image = "wp-es-86348.webp"
 link = "https://v2charge.com/"
 priority = 10
@@ -1113,29 +1113,11 @@ starts_at = "2026-12-01T00:00:00Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
-title = "Prueba: control"
+title = "Prueba <script>alert(1)</script>"
 body = "Noticia de prueba, solo en el entorno de pruebas."
 image_alt = "Prueba"
 
 [news.text.es]
-title = "Prueba: control"
-body = "Noticia de prueba, solo en el entorno de pruebas."
-image_alt = "Prueba"
-[[news]]
-id = "prueba-caducada"
-image = "wp-es-86348.webp"
-link = "https://v2charge.com/"
-priority = 10
-starts_at = "2026-11-01T00:00:00Z"
-ends_at = "2026-12-01T00:00:00Z"
-platforms = ["android", "ios"]
-
-[news.text.en]
-title = "Prueba: caducada"
-body = "Noticia de prueba, solo en el entorno de pruebas."
-image_alt = "Prueba"
-
-[news.text.es]
-title = "Prueba: caducada"
+title = "Prueba <script>alert(1)</script>"
 body = "Noticia de prueba, solo en el entorno de pruebas."
 image_alt = "Prueba"

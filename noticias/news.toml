@@ -807,7 +807,7 @@ link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recar
 title = "V2C Cloud: controlla la ricarica ovunque tu sia"
 body = "Avvia, metti in pausa o cambia la potenza dallo smartphone, programma le ore più economiche e consulta ogni sessione. È gratuita."
 image_alt = "Pannello di controllo di V2C Cloud con le statistiche di ricarica"
-link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/"
+link = "https://v2charge.com/it/v2c-cloud/"
 
 [news.text.de]
 title = "V2C Cloud: Laden von überall steuern"
@@ -968,7 +968,6 @@ link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
 title = "Oasys: l'accumulo a batterie V2C per le aziende"
 body = "Accumula fino a 100 kWh e usali quando l'energia costa di più. Si collega fino a 65 kWp di fotovoltaico e si controlla da V2C Cloud."
 image_alt = "Armadi di batterie Oasys in un magazzino industriale"
-link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
 
 [news.text.de]
 title = "Oasys: V2C-Batteriespeicher für Unternehmen"

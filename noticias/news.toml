@@ -47,7 +47,7 @@ link = "https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-sol
 title = "Carrega amb excedent solar i un inversor SolaX"
 body = "Trydan llegeix el teu inversor SolaX cada 12 segons i ajusta la càrrega segons el sol. Es connecta a través del Pocket WiFi V2."
 image_alt = "Trydan al costat d'un inversor SolaX en un garatge, carregant un cotxe"
-link = "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/"
+link = "https://v2charge.com/ca/com-carregar-un-cotxe-electric-amb-l-inversor-solar-solax/"
 
 [news.text.eu]
 title = "Kargatu eguzki-soberakinarekin eta SolaX inbertsorearekin"
@@ -59,21 +59,25 @@ link = "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax
 title = "Laden met zonne-overschot en een SolaX-omvormer"
 body = "Trydan leest je SolaX-omvormer elke 12 seconden uit en stemt het laden af op de zon. De verbinding loopt via de Pocket WiFi V2."
 image_alt = "Trydan naast een SolaX-omvormer in een garage, terwijl hij een auto laadt"
+link = "https://v2charge.com/nl/hoe-laad-je-een-elektrische-auto-op-met-de-solax-omvormer/"
 
 [news.text.pl]
 title = "Ładuj nadwyżką słoneczną z falownikiem SolaX"
 body = "Trydan odczytuje dane z twojego falownika SolaX co 12 sekund i dopasowuje ładowanie do słońca. Łączy się przez Pocket WiFi V2."
 image_alt = "Trydan obok falownika SolaX w garażu podczas ładowania samochodu"
+link = "https://v2charge.com/pl/ladowarka-solax/"
 
 [news.text.lt]
 title = "Krauk saulės energijos pertekliumi su SolaX inverteriu"
 body = "Trydan kas 12 sekundžių nuskaito tavo SolaX inverterio duomenis ir pritaiko įkrovimą pagal saulę. Jungiamasi per Pocket WiFi V2."
 image_alt = "Trydan garaže prie SolaX inverterio įkrauna automobilį"
+link = "https://v2charge.com/lt/solax-ikroviklis/"
 
 [news.text.cs]
 title = "Nabíjej ze solárních přebytků se střídačem SolaX"
 body = "Trydan každých 12 sekund čte data z tvého střídače SolaX a přizpůsobuje nabíjení podle slunce. Připojuje se přes Pocket WiFi V2."
 image_alt = "Trydan vedle střídače SolaX v garáži nabíjí auto"
+link = "https://v2charge.com/cs/nabijecka-solax/"
 
 [news.text.zh]
 title = "用光伏余电和 SolaX 逆变器充电"
@@ -202,7 +206,7 @@ link = "https://v2charge.com/pt-pt/como-carregar-um-carro-eletrico-com-paineis-s
 title = "Carrega el cotxe amb plaques solars"
 body = "Fas 10.000 km l'any? N'hi ha prou amb 4 o 5 plaques de 430 Wp. Trydan envia l'excedent solar al cotxe en el moment adequat."
 image_alt = "Dona endollant el seu cotxe elèctric davant d'una casa amb plaques solars"
-link = "https://v2charge.com/es/cargar-coche-electrico-placas-solares/"
+link = "https://v2charge.com/ca/com-carregar-un-cotxe-electric-amb-plaques-solars/"
 
 [news.text.eu]
 title = "Kargatu autoa eguzki-plakekin"
@@ -214,6 +218,7 @@ link = "https://v2charge.com/es/cargar-coche-electrico-placas-solares/"
 title = "Laad je auto op met zonnepanelen"
 body = "Rijd je 10.000 km per jaar? Dan zijn 4 of 5 panelen van 430 Wp genoeg. Trydan stuurt het zonne-overschot op het juiste moment naar je auto."
 image_alt = "Vrouw sluit haar elektrische auto aan voor een huis met zonnepanelen"
+link = "https://v2charge.com/nl/auto-opladen-elektrisch-zonneplaat/"
 
 [news.text.pl]
 title = "Ładuj auto energią z paneli słonecznych"
@@ -224,11 +229,13 @@ image_alt = "Kobieta podłącza samochód elektryczny przed domem z panelami sł
 title = "Įkrauk automobilį saulės moduliais"
 body = "Nuvažiuoji 10 000 km per metus? Užtenka 4 ar 5 modulių po 430 Wp. Trydan tinkamu metu nukreipia saulės energijos perteklių į automobilį."
 image_alt = "Moteris prie namo su saulės moduliais jungia savo elektromobilį"
+link = "https://v2charge.com/lt/kaip-krauti-elektrin-automobil-su-saul-s-kolektoriais/"
 
 [news.text.cs]
 title = "Nabíjej auto ze solárních panelů"
 body = "Najezdíš 10 000 km ročně? Stačí 4 nebo 5 panelů po 430 Wp. Trydan pošle solární přebytky do auta ve správnou chvíli."
 image_alt = "Žena zapojuje svůj elektromobil před domem se solárními panely"
+link = "https://v2charge.com/cs/jak-nabijet-elektricke-auto-se-solarnimi-panely/"
 
 [news.text.zh]
 title = "用光伏板给汽车充电"
@@ -283,33 +290,37 @@ link = "https://v2charge.com/pt-pt/nexo-terminal-pagamento-instalacao/"
 title = "Nexo: un sol terminal de pagament per a tots els carregadors"
 body = "El client tria el carregador i paga amb targeta, sense contacte o amb el mòbil. Funciona amb Trydan, Trydan Pro, Alva, Denka i Pole Pro."
 image_alt = "Dona fent servir la pantalla tàctil del terminal Nexo en un aparcament amb carregadors"
-link = "https://v2charge.com/es/nexo-terminal-pago-instalacion/"
+link = "https://v2charge.com/ca/nexo-terminal-pagament-installacio/"
 
 [news.text.eu]
 title = "Nexo: ordainketa-terminal bakarra kargagailu guztientzat"
 body = "Kargagailua aukeratu eta txartelez, kontakturik gabe edo mugikorrez ordaintzen da. Trydan, Trydan Pro, Alva, Denka eta Pole Prorekin dabil."
 image_alt = "Emakumea Nexo terminalaren ukipen-pantaila erabiltzen, kargagailuak dituen aparkaleku batean"
-link = "https://v2charge.com/es/nexo-terminal-pago-instalacion/"
+link = "https://v2charge.com/eu/nexo-ordainketa-terminala-instalazioa/"
 
 [news.text.nl]
 title = "Nexo: één betaalterminal voor al je laadpalen"
 body = "Klanten kiezen de laadpaal en betalen met hun pas, contactloos of met hun telefoon. Werkt met Trydan, Trydan Pro, Alva, Denka en Pole Pro."
 image_alt = "Vrouw gebruikt het touchscreen van de Nexo-terminal op een parkeerplaats met laadpalen"
+link = "https://v2charge.com/nl/nexo-betaalterminal-installatie/"
 
 [news.text.pl]
 title = "Nexo: jeden terminal płatniczy dla wszystkich ładowarek"
 body = "Klient wybiera ładowarkę i płaci kartą, zbliżeniowo lub telefonem. Działa z ładowarkami Trydan, Trydan Pro, Alva, Denka i Pole Pro."
 image_alt = "Kobieta korzysta z ekranu dotykowego terminala Nexo na parkingu z ładowarkami"
+link = "https://v2charge.com/pl/nexo-terminal-platniczy-instalacja/"
 
 [news.text.lt]
 title = "Nexo: vienas mokėjimo terminalas visiems tavo įkrovikliams"
 body = "Klientas pasirenka įkroviklį ir moka kortele, bekontakčiu būdu ar telefonu. Veikia su Trydan, Trydan Pro, Alva, Denka ir Pole Pro."
 image_alt = "Moteris naudojasi Nexo terminalo jutikliniu ekranu automobilių aikštelėje su įkrovikliais"
+link = "https://v2charge.com/lt/nexo-mokejimo-terminalas/"
 
 [news.text.cs]
 title = "Nexo: jeden platební terminál pro všechny tvé nabíječky"
 body = "Zákazník si vybere nabíječku a zaplatí kartou, bezkontaktně nebo mobilem. Funguje s modely Trydan, Trydan Pro, Alva, Denka a Pole Pro."
 image_alt = "Žena používá dotykovou obrazovku terminálu Nexo na parkovišti s nabíječkami"
+link = "https://v2charge.com/cs/nexo-platebni-terminal-instalace/"
 
 [news.text.zh]
 title = "Nexo：所有充电桩共用一台支付终端"
@@ -363,33 +374,37 @@ link = "https://v2charge.com/pt-pt/nova-versao-v2c-payments/"
 title = "Nou V2C Payments: tarifes per grup d'usuaris"
 body = "Un preu per a cada grup al mateix carregador: gratis per al personal i una altra tarifa per a visites. El 95 % de cada càrrega és teu."
 image_alt = "Tauler de V2C Payments amb gràfics d'ingressos, nombre de càrregues i energia"
-link = "https://v2charge.com/es/nueva-version-v2c-payments/"
+link = "https://v2charge.com/ca/nova-versio-v2c-payments/"
 
 [news.text.eu]
 title = "V2C Payments berria: tarifak erabiltzaile taldeka"
 body = "Prezio bat talde bakoitzarentzat kargagailu berean: doan langileentzat, beste tarifa bat bisitarientzat. Karga bakoitzaren % 95 zuretzat."
 image_alt = "V2C Payments panela, diru-sarreren, karga kopuruaren eta energiaren grafikoekin"
-link = "https://v2charge.com/es/nueva-version-v2c-payments/"
+link = "https://v2charge.com/eu/v2c-payments-bertsio-berria/"
 
 [news.text.nl]
 title = "Nieuw in V2C Payments: tarieven per gebruikersgroep"
 body = "Per groep een eigen prijs op dezelfde laadpaal: gratis voor medewerkers, een ander tarief voor bezoekers. Je houdt 95% van elke laadbeurt."
 image_alt = "Dashboard van V2C Payments met grafieken van omzet, aantal laadbeurten en energie"
+link = "https://v2charge.com/nl/nieuwe-versie-v2c-payments/"
 
 [news.text.pl]
 title = "Nowość w V2C Payments: taryfy dla grup użytkowników"
 body = "Osobna cena dla każdej grupy na tej samej ładowarce: za darmo dla pracowników, inna stawka dla gości. Zatrzymujesz 95% z każdego ładowania."
 image_alt = "Panel V2C Payments z wykresami przychodów, liczby ładowań i energii"
+link = "https://v2charge.com/pl/nowa-wersja-v2c-payments/"
 
 [news.text.lt]
 title = "Naujas V2C Payments: tarifai pagal naudotojų grupes"
 body = "Kiekvienai grupei kita kaina tame pačiame įkroviklyje: darbuotojams nemokamai, lankytojams kitas tarifas. Tau lieka 95 % kiekvieno įkrovimo."
 image_alt = "V2C Payments skydelis su pajamų, įkrovimų skaičiaus ir energijos grafikais"
+link = "https://v2charge.com/lt/nauja-versija-v2c-payments/"
 
 [news.text.cs]
 title = "Nový V2C Payments: tarify podle skupin uživatelů"
 body = "Na jedné nabíječce nastav každé skupině jinou cenu: zaměstnanci zdarma, návštěvy za jiný tarif. Z každého nabití ti zůstává 95 %."
 image_alt = "Přehled V2C Payments s grafy tržeb, počtu nabíjení a energie"
+link = "https://v2charge.com/cs/nova-verze-v2c-payments/"
 
 [news.text.zh]
 title = "全新 V2C Payments：按用户组设置费率"
@@ -517,33 +532,37 @@ link = "https://v2charge.com/pt-pt/trydan-baterias-casa/"
 title = "Trydan: primer el cotxe o la bateria de casa, tu tries"
 body = "Decideix si Trydan pot fer servir les bateries de casa i, amb excedent solar, què es carrega primer: el cotxe o les bateries."
 image_alt = "Dona al costat d'un carregador Trydan i una bateria domèstica en un garatge"
-link = "https://v2charge.com/es/trydan-baterias-hogar/"
+link = "https://v2charge.com/ca/trydan-bateries-hogar/"
 
 [news.text.eu]
 title = "Trydan: lehenik autoa ala etxeko bateria, zuk aukeratu"
 body = "Erabaki Trydanek etxeko bateriak erabil ditzakeen ala ez eta, eguzki-soberakina dagoenean, zer kargatu lehenik: autoa ala bateriak."
 image_alt = "Emakumea Trydan kargagailu baten eta etxeko bateria baten ondoan, garaje batean"
-link = "https://v2charge.com/es/trydan-baterias-hogar/"
+link = "https://v2charge.com/eu/trydan-etxeko-bateriak/"
 
 [news.text.nl]
 title = "Trydan: eerst de auto of de thuisbatterij, jij kiest"
 body = "Bepaal of Trydan je thuisbatterijen mag gebruiken en wat bij zonne-overschot eerst laadt: de auto of de batterijen."
 image_alt = "Vrouw naast een Trydan-laadpaal en een thuisbatterij in een garage"
+link = "https://v2charge.com/nl/trydan-thuisbatterijen/"
 
 [news.text.pl]
 title = "Trydan: najpierw auto czy baterie domowe, ty wybierasz"
 body = "Zdecyduj, czy Trydan może korzystać z domowych baterii i co przy nadwyżce z fotowoltaiki ładuje się najpierw: auto czy baterie."
 image_alt = "Kobieta obok ładowarki Trydan i domowego magazynu energii w garażu"
+link = "https://v2charge.com/pl/trydan-baterie-domowe/"
 
 [news.text.lt]
 title = "Trydan: pirma automobilis ar namų baterija, renkiesi tu"
 body = "Nuspręsk, ar Trydan gali naudoti namų baterijas ir, esant saulės energijos pertekliui, ką krauti pirmiausia: automobilį ar baterijas."
 image_alt = "Moteris garaže prie Trydan įkroviklio ir namų baterijos"
+link = "https://v2charge.com/lt/trydan-namu-baterijos/"
 
 [news.text.cs]
 title = "Trydan: nejdřív auto, nebo domácí baterie? Vyber si"
 body = "Rozhodni, jestli Trydan může využívat domácí baterie a co se při solárních přebytcích nabije dřív: auto, nebo baterie."
 image_alt = "Žena v garáži vedle nabíječky Trydan a domácí baterie"
+link = "https://v2charge.com/cs/trydan-domaci-baterie/"
 
 [news.text.zh]
 title = "Trydan：先充汽车还是家用电池，由你决定"
@@ -597,33 +616,37 @@ link = "https://v2charge.com/pt-pt/v2c-lanca-um-assistente-de-ia-e-mcp-para-gere
 title = "V2C Assistant: gestiona el carregador xatejant"
 body = "Demana a una IA que creï un perfil de càrrega, ajusti la potència o programi una franja horària. És a l'app V2C Cloud i al web."
 image_alt = "Xat de V2C Assistant creant un perfil de càrrega amb xarxa i energia solar"
-link = "https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/"
+link = "https://v2charge.com/ca/v2c-llanca-un-assistent-d-ia-i-mcp-per-gestionar-el-teu-carregador/"
 
 [news.text.eu]
 title = "V2C Assistant: kudeatu kargagailua txateatuz"
 body = "Eskatu AA bati karga-profil bat sortzeko, potentzia doitzeko edo ordutegi bat programatzeko. V2C Cloud aplikazioan eta webgunean dago."
 image_alt = "V2C Assistant txata, sareko eta eguzkiko energiarekin karga-profil bat sortzen"
-link = "https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/"
+link = "https://v2charge.com/eu/v2c-k-ia-eta-mcp-laguntzaile-bat-aurkezten-du-zure-kargagailua-kudeatzeko/"
 
 [news.text.nl]
 title = "V2C Assistant: beheer je laadpaal via chat"
 body = "Vraag een AI om een laadprofiel te maken, het vermogen in te stellen of een tijdslot te plannen. In de V2C Cloud-app en op de website."
 image_alt = "Chat met V2C Assistant, die een laadprofiel maakt met netstroom en zonne-energie"
+link = "https://v2charge.com/nl/v2c-lanceert-een-ai-assistent-en-mcp-om-je-lader-te-beheren-2/"
 
 [news.text.pl]
 title = "V2C Assistant: zarządzaj ładowarką na czacie"
 body = "Poproś AI o utworzenie profilu ładowania, ustawienie mocy lub zaplanowanie przedziału czasowego. Działa w aplikacji V2C Cloud i na stronie."
 image_alt = "Czat V2C Assistant tworzący profil ładowania z energią z sieci i ze słońca"
+link = "https://v2charge.com/pl/v2c-wprowadza-asystenta-ai-i-mcp-do-zarzadzania-twoja-ladowarka/"
 
 [news.text.lt]
 title = "V2C Assistant: valdyk įkroviklį pokalbiu"
 body = "Paprašyk DI sukurti įkrovimo profilį, nustatyti galią ar suplanuoti laiko intervalą. Jį rasi V2C Cloud programėlėje ir svetainėje."
 image_alt = "V2C Assistant pokalbis kuria įkrovimo profilį su tinklo ir saulės energija"
+link = "https://v2charge.com/lt/v2c-pristato-ai-asistenta-ir-mcp-kad-valdytumete-savo-ikrovikli/"
 
 [news.text.cs]
 title = "V2C Assistant: ovládej nabíječku v chatu"
 body = "Požádej AI, ať vytvoří nabíjecí profil, nastaví výkon nebo naplánuje časové okno. Najdeš ho v aplikaci V2C Cloud a na webu."
 image_alt = "Chat V2C Assistant vytváří nabíjecí profil se sítí a solární energií"
+link = "https://v2charge.com/cs/v2c-spousti-asistenta-ai-a-mcp-pro-spravu-vasi-nabijecky/"
 
 [news.text.zh]
 title = "V2C Assistant：聊天即可管理充电桩"
@@ -751,33 +774,37 @@ link = "https://v2charge.com/pt-pt/v2c-apresenta-trydan-bidirecional-na-power2dr
 title = "Trydan V2L: el teu cotxe dona llum a casa"
 body = "En una apagada, la bateria del cotxe alimenta llums i electrodomèstics. Activa-ho des de V2C Cloud, amb un cotxe compatible amb V2L."
 image_alt = "Visitants a l'estand de V2C a Power2Drive 2026"
-link = "https://v2charge.com/es/v2c-presenta-trydan-bidireccional/"
+link = "https://v2charge.com/ca/v2c-presenta-trydan-bidireccional-a-power2drive-2026-v2l-mode-illa-v2g-i-v2h/"
 
 [news.text.eu]
 title = "Trydan V2L: elikatu etxea zure autoarekin"
 body = "Argia joaten bada, autoaren bateriak argiak eta etxetresnak elikatzen ditu. V2C Cloud-etik aktibatzen da, V2L onartzen duen autoarekin."
 image_alt = "Bisitariak V2C-ren standean, Power2Drive 2026 azokan"
-link = "https://v2charge.com/es/v2c-presenta-trydan-bidireccional/"
+link = "https://v2charge.com/eu/v2c-aurkezten-du-trydan-bi-norabidekoa-power2drive-2026-n-v2l-uharte-modua-v2g-eta-v2h/"
 
 [news.text.nl]
 title = "Trydan V2L: je auto levert stroom aan je huis"
 body = "Bij een stroomstoring levert de accu van je auto stroom aan je verlichting en apparaten. Zet het aan in V2C Cloud, als je auto V2L heeft."
 image_alt = "Bezoekers op de stand van V2C op Power2Drive 2026"
+link = "https://v2charge.com/nl/v2c-presenteert-trydan-bidirectioneel-op-power2drive-2026-v2l-eilandmodus-v2g-en-v2h/"
 
 [news.text.pl]
 title = "Trydan V2L: samochód zasila twój dom"
 body = "Podczas przerwy w dostawie prądu akumulator auta zasila oświetlenie i sprzęty domowe. Włączysz to w V2C Cloud, jeśli auto obsługuje V2L."
 image_alt = "Odwiedzający na stoisku V2C na targach Power2Drive 2026"
+link = "https://v2charge.com/pl/v2c-prezentuje-trydan-dwukierunkowy-na-power2drive-2026-tryb-v2l-v2g-i-v2h/"
 
 [news.text.lt]
 title = "Trydan V2L: tavo automobilis maitina namus"
 body = "Dingus elektrai, automobilio baterija maitina šviestuvus ir buitinę techniką. Įjunk per V2C Cloud, jei automobilis suderinamas su V2L."
 image_alt = "Lankytojai V2C stende parodoje Power2Drive 2026"
+link = "https://v2charge.com/lt/v2c-pristato-trydan-dvipusi-power2drive-2026-v2l-salos-rezimas-v2g-ir-v2h/"
 
 [news.text.cs]
 title = "Trydan V2L: auto napájí tvůj dům"
 body = "Při výpadku proudu napájí baterie auta světla a spotřebiče. Zapneš to ve V2C Cloud, auto musí podporovat V2L."
 image_alt = "Návštěvníci u stánku V2C na veletrhu Power2Drive 2026"
+link = "https://v2charge.com/cs/v2c-predstavuje-trydan-bidirekcni-na-power2drive-2026-v2l-mod-ostrov-v2g-a-v2h/"
 
 [news.text.zh]
 title = "Trydan V2L：用车为家里供电"
@@ -813,13 +840,13 @@ link = "https://v2charge.com/it/v2c-cloud/"
 title = "V2C Cloud: Laden von überall steuern"
 body = "Starte oder pausiere das Laden, ändere die Leistung per Smartphone, plane die günstigsten Stunden und prüfe jeden Ladevorgang. Kostenlos."
 image_alt = "V2C-Cloud-Dashboard mit Ladestatistiken"
-link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/"
+link = "https://v2charge.com/de/v2c-cloud/"
 
 [news.text.fr]
 title = "V2C Cloud : pilote la recharge où que tu sois"
 body = "Lance ou mets en pause la recharge, change la puissance sur ton mobile, programme les heures creuses et consulte chaque session. Gratuit."
 image_alt = "Tableau de bord V2C Cloud avec des statistiques de recharge"
-link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/"
+link = "https://v2charge.com/fr/v2c-cloud/"
 
 [news.text.pt]
 title = "V2C Cloud: controla o carregamento em qualquer lado"
@@ -831,33 +858,37 @@ link = "https://v2charge.com/pt-pt/v2c-cloud-software-de-gest-o-de-pontos-de-car
 title = "V2C Cloud: controla la càrrega des d'on vulguis"
 body = "Inicia, pausa o canvia la potència de càrrega des del mòbil, programa les hores més barates i consulta cada sessió. És gratis."
 image_alt = "Tauler de control de V2C Cloud amb estadístiques de càrrega"
-link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/"
+link = "https://v2charge.com/ca/v2c-cloud-programari-de-gestio-de-punts-de-recarrega/"
 
 [news.text.eu]
 title = "V2C Cloud: kontrolatu karga edonondik"
 body = "Hasi, eten edo aldatu karga-potentzia mugikorretik, programatu ordu merkeenak eta kontsultatu saio bakoitza. Doakoa da."
 image_alt = "V2C Cloud kontrol-panela, karga-estatistikekin"
-link = "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/"
+link = "https://v2charge.com/eu/v2c-cloud-eus/"
 
 [news.text.nl]
 title = "V2C Cloud: bedien het laden waar je ook bent"
 body = "Start of pauzeer het laden, wijzig het vermogen vanaf je telefoon, plan de goedkoopste uren en bekijk elke laadsessie. Het is gratis."
 image_alt = "Dashboard van V2C Cloud met laadstatistieken"
+link = "https://v2charge.com/nl/v2c-cloud-software-voor-het-beheer-van-oplaadpunten/"
 
 [news.text.pl]
 title = "V2C Cloud: steruj ładowaniem z dowolnego miejsca"
 body = "Włączaj i wstrzymuj ładowanie, zmieniaj moc w telefonie, planuj najtańsze godziny i sprawdzaj każdą sesję. Za darmo."
 image_alt = "Panel sterowania V2C Cloud ze statystykami ładowania"
+link = "https://v2charge.com/pl/v2c-cloud/"
 
 [news.text.lt]
 title = "V2C Cloud: valdyk įkrovimą iš bet kur"
 body = "Telefonu pradėk, pristabdyk ar keisk įkrovimo galią, suplanuok pigiausias valandas ir peržiūrėk kiekvieną sesiją. Tai nemokama."
 image_alt = "V2C Cloud valdymo skydelis su įkrovimo statistika"
+link = "https://v2charge.com/lt/v2c-cloud-krovimo-ta-k-valdymo-programin-ranga/"
 
 [news.text.cs]
 title = "V2C Cloud: ovládej nabíjení odkudkoli"
 body = "Spusť, pozastav nebo změň nabíjecí výkon z mobilu, naplánuj nejlevnější hodiny a prohlédni si každé nabíjení. Je to zdarma."
 image_alt = "Ovládací panel V2C Cloud se statistikami nabíjení"
+link = "https://v2charge.com/cs/v2c-cloud-software-pro-spravu-nabijecich-stanic/"
 
 [news.text.zh]
 title = "V2C Cloud：随时随地控制充电"
@@ -893,7 +924,6 @@ link = "https://v2charge.com/it/certificato-di-consumo-delle-ricariche-nuova-fun
 title = "Deine Verbrauchsbescheinigung fürs Laden herunterladen"
 body = "Datum, Uhrzeit und kWh jedes Ladevorgangs in einem Dokument, bereit für die Erstattung durch deine Firma. Du findest sie in der V2C Cloud."
 image_alt = "Beispiel einer V2C-Verbrauchsbescheinigung mit einer Tabelle der Ladevorgänge"
-link = "https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/"
 
 [news.text.fr]
 title = "Télécharge ton certificat de consommation de recharge"
@@ -911,33 +941,37 @@ link = "https://v2charge.com/pt-pt/certificado-de-consumo-de-recargas-nova-funci
 title = "Descarrega el certificat de consum de les teves càrregues"
 body = "Dates, hores i kWh de cada sessió en un document, a punt per al reemborsament de la teva empresa. El trobaràs a V2C Cloud."
 image_alt = "Exemple de certificat de consum de càrrega de V2C amb una taula de sessions"
-link = "https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/"
+link = "https://v2charge.com/ca/certificat-de-consum-de-recarregues-nova-funcionalitat-a-v2c-cloud/"
 
 [news.text.eu]
 title = "Deskargatu zure kargen kontsumo-ziurtagiria"
 body = "Saio bakoitzaren datak, orduak eta kWh-ak dokumentu bakarrean, zure enpresak dirua itzul diezazun. V2C Cloud-en duzu."
 image_alt = "V2C kargen kontsumo-ziurtagiri baten adibidea, saioen taula batekin"
-link = "https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/"
+link = "https://v2charge.com/eu/kargatzeko-kontsumo-ziurtagiria-funtzionalitate-berria-v2c-cloud-en/"
 
 [news.text.nl]
 title = "Download je verbruikscertificaat voor het laden"
 body = "Datum, tijd en kWh van elke laadsessie in één document, klaar voor de onkostenvergoeding van je werkgever. Je vindt het in V2C Cloud."
 image_alt = "Voorbeeld van een V2C-verbruikscertificaat met een tabel met laadsessies"
+link = "https://v2charge.com/nl/certificaat-van-oplaadverbruik-nieuwe-functionaliteit-in-v2c-cloud/"
 
 [news.text.pl]
 title = "Pobierz zaświadczenie o zużyciu energii na ładowanie"
 body = "Daty, godziny i kWh każdej sesji w jednym dokumencie, gotowym do zwrotu kosztów przez twoją firmę. Znajdziesz je w V2C Cloud."
 image_alt = "Przykładowe zaświadczenie o zużyciu energii V2C z tabelą sesji ładowania"
+link = "https://v2charge.com/pl/certyfikat-zuzycia-ladowania-nowa-funkcjonalnosc-w-v2c-cloud/"
 
 [news.text.lt]
 title = "Atsisiųsk įkrovimo suvartojimo pažymą"
 body = "Kiekvienos sesijos datos, laikas ir kWh viename dokumente, paruošti įmonės kompensacijai. Pažymą rasi V2C Cloud programėlėje."
 image_alt = "V2C įkrovimo suvartojimo pažymos pavyzdys su sesijų lentele"
+link = "https://v2charge.com/lt/krovimo-vartojimo-sertifikatas-nauja-funkcija-v2c-cloud/"
 
 [news.text.cs]
 title = "Stáhni si potvrzení o spotřebě při nabíjení"
 body = "Datum, čas a kWh každého nabíjení v jednom dokumentu, připravené k proplacení firmou. Najdeš ho ve V2C Cloud."
 image_alt = "Ukázka potvrzení V2C o spotřebě při nabíjení s tabulkou jednotlivých nabíjení"
+link = "https://v2charge.com/cs/certifikat-o-spotrebe-nabijeni-nova-funkce-ve-v2c-cloud/"
 
 [news.text.zh]
 title = "下载你的充电用电证明"
@@ -973,13 +1007,11 @@ image_alt = "Armadi di batterie Oasys in un magazzino industriale"
 title = "Oasys: V2C-Batteriespeicher für Unternehmen"
 body = "Speichere bis zu 100 kWh und nutze sie, wenn Strom teurer ist. Bis zu 65 kWp Solarleistung anschließbar, Überwachung in der V2C Cloud."
 image_alt = "Oasys-Batterieschränke in einer Industriehalle"
-link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
 
 [news.text.fr]
 title = "Oasys : le stockage sur batteries V2C pour les entreprises"
 body = "Stocke jusqu'à 100 kWh et utilise-les quand l'énergie coûte plus cher. Accepte jusqu'à 65 kWp de solaire, suivi depuis V2C Cloud."
 image_alt = "Armoires de batteries Oasys dans un entrepôt industriel"
-link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
 
 [news.text.pt]
 title = "Oasys: armazenamento em baterias V2C para empresas"
@@ -991,7 +1023,7 @@ link = "https://v2charge.com/pt-pt/sistemas-de-armazenamento-de-energia-em-bater
 title = "Oasys: emmagatzematge amb bateries V2C per a empreses"
 body = "Emmagatzema fins a 100 kWh i fes-los servir quan l'energia és més cara. Admet fins a 65 kWp solars i es supervisa des de V2C Cloud."
 image_alt = "Armaris de bateries Oasys en una nau industrial"
-link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
+link = "https://v2charge.com/ca/sistemes-d-emmagatzematge-d-energia-en-bateries-bess-que-son-i-com-funcionen/"
 
 [news.text.eu]
 title = "Oasys: V2C bateria-biltegiratzea enpresentzat"
@@ -1003,6 +1035,7 @@ link = "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/"
 title = "Oasys: batterijopslag van V2C voor bedrijven"
 body = "Sla tot 100 kWh op en gebruik die als energie duurder is. Er kan tot 65 kWp aan zonnepanelen op en je bewaakt alles via V2C Cloud."
 image_alt = "Batterijkasten van Oasys in een industriële hal"
+link = "https://v2charge.com/nl/energieopslagsystemen-in-batterijen-bess-wat-zijn-ze-en-hoe-werken-ze/"
 
 [news.text.pl]
 title = "Oasys: magazyn energii V2C dla firm"
@@ -1013,11 +1046,13 @@ image_alt = "Szafy bateryjne Oasys w hali przemysłowej"
 title = "Oasys: V2C baterijų kaupikliai verslui"
 body = "Sukaupk iki 100 kWh ir naudok, kai energija brangesnė. Galima prijungti iki 65 kWp saulės elektrinę, o sistemą stebėti per V2C Cloud."
 image_alt = "Oasys baterijų spintos pramoniniame sandėlyje"
+link = "https://v2charge.com/lt/bess-sistemas-almacenamiento-energia-baterias-lt/"
 
 [news.text.cs]
 title = "Oasys: bateriové úložiště V2C pro firmy"
 body = "Ulož až 100 kWh a využij je, když je energie dražší. Zvládne až 65 kWp z fotovoltaiky a sledovat ho můžeš ve V2C Cloud."
 image_alt = "Bateriové skříně Oasys v průmyslové hale"
+link = "https://v2charge.com/cs/systemy-ukladani-energie-v-bateriich-bess-co-to-je-a-jak-funguji/"
 
 [news.text.zh]
 title = "Oasys：面向企业的 V2C 电池储能"
@@ -1071,33 +1106,37 @@ link = "https://v2charge.com/pt-pt/guia-iso-15118-20-afir/"
 title = "ISO 15118-20: què canvia per als carregadors el 2027"
 body = "Des de l'1 de gener de 2027, a la UE els carregadors nous o substituïts han de complir la ISO 15118-20. Si ja tens el teu, no canvia res."
 image_alt = "Trydan carregant un cotxe elèctric davant d'una casa moderna al capvespre"
-link = "https://v2charge.com/es/guia-iso-15118-20-afir/"
+link = "https://v2charge.com/ca/guia-iso-15118-20-afir/"
 
 [news.text.eu]
 title = "ISO 15118-20: zer aldatzen da kargagailuetan 2027an"
 body = "2027ko urtarrilaren 1etik, EBn kargagailu berriek edo ordezkatuek ISO 15118-20 bete behar dute. Zurea jarrita badago, ez da ezer aldatzen."
 image_alt = "Trydan auto elektriko bat kargatzen, etxe moderno baten aurrean ilunabarrean"
-link = "https://v2charge.com/es/guia-iso-15118-20-afir/"
+link = "https://v2charge.com/eu/iso-15118-20-afir-gida/"
 
 [news.text.nl]
 title = "ISO 15118-20: wat er in 2027 verandert voor laadpalen"
 body = "Vanaf 1 januari 2027 moeten nieuwe of vervangen laadpalen in de EU voldoen aan ISO 15118-20. Staat de jouwe er al, dan verandert er niets."
 image_alt = "Trydan laadt een elektrische auto op bij een modern huis in de schemering"
+link = "https://v2charge.com/nl/afir-iso-15118-20-laadpalen-2027/"
 
 [news.text.pl]
 title = "ISO 15118-20: co się zmieni w ładowarkach w 2027 roku"
 body = "Od 1 stycznia 2027 r. nowe lub wymieniane ładowarki w UE muszą spełniać normę ISO 15118-20. Jeśli twoja już działa, nic się nie zmienia."
 image_alt = "Trydan ładuje samochód elektryczny przed nowoczesnym domem o zmierzchu"
+link = "https://v2charge.com/pl/iso-15118-20-afir-wymagania-2027/"
 
 [news.text.lt]
 title = "ISO 15118-20: kas keičiasi įkrovikliams 2027 m."
 body = "Nuo 2027 m. sausio 1 d. nauji ar pakeisti įkrovikliai ES turi atitikti ISO 15118-20. Jei tavo įkroviklis jau įrengtas, niekas nesikeičia."
 image_alt = "Trydan įkrauna elektromobilį prie modernaus namo sutemus"
+link = "https://v2charge.com/lt/iso-15118-20-afir-reikalavimai-2027/"
 
 [news.text.cs]
 title = "ISO 15118-20: co se v roce 2027 mění u nabíječek"
 body = "Od 1. ledna 2027 musí nové nebo vyměněné nabíječky v EU splňovat ISO 15118-20. Pokud tu svou už máš nainstalovanou, nic se nemění."
 image_alt = "Trydan nabíjí elektromobil před moderním domem za soumraku"
+link = "https://v2charge.com/cs/iso-15118-20-afir-nabijecky-2027/"
 
 [news.text.zh]
 title = "ISO 15118-20：2027 年充电桩有哪些变化"

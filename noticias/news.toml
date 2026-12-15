@@ -5,7 +5,7 @@ id = "blog-121552"
 image = "blog-121552.webp"
 link = "https://v2charge.com/charge-electric-car-solax-solar-inverter/"
 priority = 50
-starts_at = "2026-12-07T09:30:28Z"
+starts_at = "2026-12-07T08:00:05Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -89,7 +89,7 @@ id = "blog-171866"
 image = "blog-171866.webp"
 link = "https://v2charge.com/it/colonnina-ricarica-auto-elettrica-casa-prezzo-incentivi/"
 priority = 50
-starts_at = "2026-12-07T09:19:10Z"
+starts_at = "2026-12-07T08:00:07Z"
 platforms = ["android", "ios"]
 countries = ["IT"]
 audiences = ["business", "installer"]
@@ -164,8 +164,8 @@ image_alt = "女士拿着手机站在正在充电的电动汽车旁"
 id = "wp-es-86348"
 image = "wp-es-86348.webp"
 link = "https://v2charge.com/charging-electric-car-solar-panels/"
-priority = 70
-starts_at = "2026-12-14T07:00:09Z"
+priority = 50
+starts_at = "2026-11-12T11:53:10Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -246,8 +246,8 @@ image_alt = "女士在装有光伏板的房子前为电动汽车插上充电枪"
 id = "wp-es-444848"
 image = "wp-es-444848.webp"
 link = "https://v2charge.com/nexo-payment-terminal-installation/"
-priority = 75
-starts_at = "2026-12-07T11:36:56Z"
+priority = 50
+starts_at = "2026-10-28T10:00:23Z"
 platforms = ["android", "ios"]
 audiences = ["business", "installer"]
 
@@ -331,8 +331,8 @@ image_alt = "女士在设有充电桩的停车场使用 Nexo 终端的触摸屏"
 id = "wp-es-429830"
 image = "wp-es-429830.webp"
 link = "https://v2charge.com/new-version-v2c-payments/"
-priority = 75
-starts_at = "2026-12-11T11:22:51Z"
+priority = 50
+starts_at = "2026-10-20T15:36:57Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -415,8 +415,8 @@ image_alt = "V2C Payments 仪表板，显示收入、充电次数和电量图表
 id = "wp-es-425304"
 image = "wp-es-425304.webp"
 link = "https://v2charge.com/es/precio-luz-indexada-portal-api/"
-priority = 75
-starts_at = "2026-12-11T12:05:41Z"
+priority = 50
+starts_at = "2026-10-14T09:06:25Z"
 platforms = ["android", "ios"]
 countries = ["ES"]
 
@@ -489,8 +489,8 @@ image_alt = "V2C 门户页面，标题为“指数化电价，逐小时显示”
 id = "wp-es-405816"
 image = "wp-es-405816.webp"
 link = "https://v2charge.com/trydan-home-batteries/"
-priority = 60
-starts_at = "2026-12-14T07:05:41Z"
+priority = 50
+starts_at = "2026-09-15T08:21:17Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -573,8 +573,8 @@ image_alt = "车库里站在 Trydan 充电桩和家用电池旁的女士"
 id = "wp-es-370958"
 image = "wp-es-370958.webp"
 link = "https://v2charge.com/v2c-launches-an-ai-assistant-and-mcp-to-manage-your-charger/"
-priority = 65
-starts_at = "2026-12-14T07:05:08Z"
+priority = 50
+starts_at = "2026-07-09T10:21:29Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -657,8 +657,8 @@ image_alt = "V2C Assistant 对话界面正在创建使用电网和光伏电力�
 id = "wp-it-446226"
 image = "wp-it-446226.webp"
 link = "https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/"
-priority = 70
-starts_at = "2026-12-14T06:59:59Z"
+priority = 50
+starts_at = "2026-10-27T10:00:00Z"
 platforms = ["android", "ios"]
 countries = ["IT"]
 
@@ -731,8 +731,8 @@ image_alt = "外墙上的 Trydan 充电桩，汽车停在装有光伏板的房�
 id = "wp-es-365003"
 image = "wp-es-365003.webp"
 link = "https://v2charge.com/v2c-presents-trydan-bidirectional-at-power2drive-2026-v2l-island-mode-v2g-and-v2h/"
-priority = 75
-starts_at = "2026-12-11T12:09:22Z"
+priority = 50
+starts_at = "2026-06-23T14:00:14Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -815,8 +815,8 @@ image_alt = "Power2Drive 2026 展会上 V2C 展位的参观者"
 id = "wp-es-293768"
 image = "wp-es-293768.webp"
 link = "https://v2charge.com/v2c-cloud-charging-point-management-software/"
-priority = 75
-starts_at = "2026-12-14T07:00:02Z"
+priority = 50
+starts_at = "2025-12-31T17:32:51Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -899,8 +899,8 @@ image_alt = "V2C Cloud 控制面板，显示充电统计数据"
 id = "wp-es-319048"
 image = "wp-es-319048.webp"
 link = "https://v2charge.com/consumption-certificate-for-recharges-new-functionality-in-v2c-cloud/"
-priority = 75
-starts_at = "2026-12-11T14:46:19Z"
+priority = 50
+starts_at = "2026-04-28T11:23:50Z"
 platforms = ["android", "ios"]
 
 [news.text.en]
@@ -982,8 +982,8 @@ image_alt = "V2C 充电用电证明示例，含充电记录表格"
 id = "wp-es-296995"
 image = "wp-es-296995.webp"
 link = "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/"
-priority = 65
-starts_at = "2026-12-14T07:04:09Z"
+priority = 50
+starts_at = "2026-01-30T14:33:43Z"
 platforms = ["android", "ios"]
 audiences = ["business", "installer"]
 
@@ -1063,8 +1063,8 @@ image_alt = "工业仓库中的 Oasys 电池柜"
 id = "wp-es-467536"
 image = "wp-es-467536.webp"
 link = "https://v2charge.com/iso-15118-20-afir-guide/"
-priority = 65
-starts_at = "2026-12-14T07:00:16Z"
+priority = 50
+starts_at = "2026-12-09T13:29:33Z"
 platforms = ["android", "ios"]
 
 [news.text.en]

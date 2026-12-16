@@ -812,6 +812,90 @@ body = "停电时，车辆电池可为照明和家电供电。在 V2C Cloud 中�
 image_alt = "Power2Drive 2026 展会上 V2C 展位的参观者"
 
 [[news]]
+id = "wp-es-321167"
+image = "wp-es-321167.webp"
+link = "https://v2charge.com/new-feature-in-the-v2c-app-target-energy-charging/"
+priority = 50
+starts_at = "2026-05-06T08:23:31Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "New feature: charge by target energy"
+body = "Tell your Trydan how many kWh you want, and it stops on its own. Trydan and Trydan Pro with firmware 2.4.3 or later."
+image_alt = "Phone with the V2C app: Enable desired charge set to 50 kWh and a window with a slider from 1 to 120 kWh."
+
+[news.text.es]
+title = "Nueva función: carga por energía objetivo"
+body = "Dile a tu Trydan cuántos kWh quieres y se para solo al alcanzarlos. En Trydan y Trydan Pro con firmware 2.4.3 o superior."
+image_alt = "Móvil con la app V2C: opción Enable desired charge con 50 kWh y ventana con un deslizador de 1 a 120 kWh."
+link = "https://v2charge.com/es/app-v2c-carga-energia-objetivo/"
+
+[news.text.it]
+title = "Nuova funzione: ricarica per energia richiesta"
+body = "Dici al tuo Trydan quanti kWh vuoi caricare e si ferma da solo. Su Trydan e Trydan Pro con firmware 2.4.3 o superiore."
+image_alt = "Telefono con l'app V2C: opzione Enable desired charge a 50 kWh e finestra con un cursore da 1 a 120 kWh."
+link = "https://v2charge.com/it/nuova-funzionalita-nell-app-di-v2c-ricarica-per-energia-obiettivo/"
+
+[news.text.de]
+title = "Neue Funktion: Laden nach Energiemenge"
+body = "Sag deinem Trydan, wie viele kWh du laden willst, und er stoppt von selbst. Für Trydan und Trydan Pro ab Firmware 2.4.3."
+image_alt = "Handy mit der V2C-App: Option Enable desired charge mit 50 kWh und Fenster mit einem Schieberegler von 1 bis 120 kWh."
+link = "https://v2charge.com/de/zielladung-v2c-app-trydan/"
+
+[news.text.fr]
+title = "Nouvelle fonction : charge par énergie cible"
+body = "Tu indiques à ton Trydan combien de kWh tu veux charger, et il s'arrête tout seul. Sur Trydan et Trydan Pro à partir du firmware 2.4.3."
+image_alt = "Téléphone avec l'appli V2C : option Enable desired charge à 50 kWh et fenêtre avec un curseur de 1 à 120 kWh."
+link = "https://v2charge.com/fr/nouvelle-fonctionnalite-dans-l-application-v2c-chargement-par-energie-cible/"
+
+[news.text.pt]
+title = "Nova função: carregar por energia-alvo"
+body = "Dizes ao teu Trydan quantos kWh queres e ele para sozinho ao atingi-los. Em Trydan e Trydan Pro com firmware 2.4.3 ou superior."
+image_alt = "Telemóvel com a app V2C: opção Enable desired charge com 50 kWh e janela com um cursor de 1 a 120 kWh."
+link = "https://v2charge.com/pt-pt/nova-funcionalidade-no-aplicativo-da-v2c-carga-por-energia-alvo/"
+
+[news.text.ca]
+title = "Nova funció: càrrega per energia objectiu"
+body = "Dius al teu Trydan quants kWh vols i s'atura sol en arribar-hi. Per a Trydan i Trydan Pro amb firmware 2.4.3 o superior."
+image_alt = "Mòbil amb l'app V2C: opció Enable desired charge amb 50 kWh i finestra amb un control lliscant d'1 a 120 kWh."
+link = "https://v2charge.com/ca/nova-funcionalitat-a-l-app-de-v2c-carrega-per-energia-objectiu/"
+
+[news.text.eu]
+title = "Funtzio berria: ezarritako energiara arte kargatu"
+body = "Esan zure Trydani zenbat kWh kargatu nahi dituzun, eta bere kabuz geldituko da. Trydan eta Trydan Pron, 2.4.3 firmwaretik aurrera."
+image_alt = "V2C aplikazioa mugikorrean: Enable desired charge aukera 50 kWh-tan eta leihoa 1etik 120 kWh-rako graduatzailearekin."
+link = "https://v2charge.com/eu/v2c-aplikazioan-funtzionalitate-berri-bat-helburuko-energia-bidezko-karga/"
+
+[news.text.nl]
+title = "Nieuwe functie: laden tot een energiedoel"
+body = "Je vertelt je Trydan hoeveel kWh je wilt laden en hij stopt vanzelf. Voor Trydan en Trydan Pro met firmware 2.4.3 of hoger."
+image_alt = "Telefoon met de V2C-app: optie Enable desired charge op 50 kWh en venster met een schuifregelaar van 1 tot 120 kWh."
+link = "https://v2charge.com/nl/nieuwe-functionaliteit-in-de-v2c-app-opladen-op-basis-van-doelenergie/"
+
+[news.text.pl]
+title = "Nowa funkcja: ładowanie do zadanej energii"
+body = "Mówisz swojemu Trydanowi, ile kWh chcesz naładować, a on sam się zatrzyma. Trydan i Trydan Pro z oprogramowaniem 2.4.3 lub nowszym."
+image_alt = "Telefon z aplikacją V2C: opcja Enable desired charge ustawiona na 50 kWh i okno z suwakiem od 1 do 120 kWh."
+link = "https://v2charge.com/pl/nowa-funkcjonalnosc-w-aplikacji-v2c-ladowanie-wedlug-celu-energetycznego/"
+
+[news.text.lt]
+title = "Nauja funkcija: įkrovimas iki pasirinkto kWh kiekio"
+body = "Nurodai savo Trydanui, kiek kWh nori įkrauti, ir jis pats sustos. Trydan ir Trydan Pro su 2.4.3 ar naujesne programine įranga."
+image_alt = "Telefonas su V2C programėle: parinktis Enable desired charge ties 50 kWh ir langas su slankikliu nuo 1 iki 120 kWh."
+link = "https://v2charge.com/lt/app-v2c-carga-energia-objetivo-lt/"
+
+[news.text.cs]
+title = "Nová funkce: nabíjení na zvolený počet kWh"
+body = "Řekneš svému Trydanu, kolik kWh chceš nabít, a sám se zastaví. Trydan a Trydan Pro s firmwarem 2.4.3 nebo novějším."
+image_alt = "Telefon s aplikací V2C: volba Enable desired charge na 50 kWh a okno s posuvníkem od 1 do 120 kWh."
+link = "https://v2charge.com/cs/nova-funkce-v-aplikaci-v2c-nabijeni-podle-cilove-energie/"
+
+[news.text.zh]
+title = "新功能：按目标电量充电"
+body = "告诉你的 Trydan 想充多少 kWh，达到后会自动停止。Trydan 和 Trydan Pro 需固件 2.4.3 或更高版本。"
+image_alt = "手机显示 V2C 应用：Enable desired charge 选项设为 50 kWh，窗口中有 1 至 120 kWh 的滑块。"
+
+[[news]]
 id = "wp-es-293768"
 image = "wp-es-293768.webp"
 link = "https://v2charge.com/v2c-cloud-charging-point-management-software/"
@@ -1058,87 +1142,3 @@ link = "https://v2charge.com/cs/systemy-ukladani-energie-v-bateriich-bess-co-to-
 title = "Oasys：面向企业的 V2C 电池储能"
 body = "最多可储存 100 kWh，在电价较高时使用。可接入最高 65 kWp 的光伏，并通过 V2C Cloud 监控。"
 image_alt = "工业仓库中的 Oasys 电池柜"
-
-[[news]]
-id = "wp-es-467536"
-image = "wp-es-467536.webp"
-link = "https://v2charge.com/iso-15118-20-afir-guide/"
-priority = 50
-starts_at = "2026-12-09T13:29:33Z"
-platforms = ["android", "ios"]
-
-[news.text.en]
-title = "ISO 15118-20: what changes for chargers in 2027"
-body = "From 1 January 2027, new or replaced chargers in the EU must meet ISO 15118-20. If yours is already installed, nothing changes."
-image_alt = "Trydan charging an electric car outside a modern house at dusk"
-
-[news.text.es]
-title = "ISO 15118-20: qué cambia en los cargadores en 2027"
-body = "Desde el 1 de enero de 2027, los cargadores nuevos o sustituidos en la UE deben cumplir la ISO 15118-20. El que ya tienes sigue valiendo."
-image_alt = "Trydan cargando un coche eléctrico frente a una casa moderna al atardecer"
-link = "https://v2charge.com/es/guia-iso-15118-20-afir/"
-
-[news.text.it]
-title = "ISO 15118-20: cosa cambia per i caricatori dal 2027"
-body = "Dal 1° gennaio 2027 i caricatori nuovi o sostituiti nell'UE devono rispettare la ISO 15118-20. Quello già installato resta valido."
-image_alt = "Trydan che ricarica un'auto elettrica davanti a una casa moderna al tramonto"
-link = "https://v2charge.com/it/guida-iso-15118-20-afir/"
-
-[news.text.de]
-title = "ISO 15118-20: Was sich 2027 für Wallboxen ändert"
-body = "Ab 1. Januar 2027 müssen neue oder ersetzte Wallboxen in der EU die ISO 15118-20 erfüllen. Ist deine schon installiert, ändert sich nichts."
-image_alt = "Trydan lädt in der Abenddämmerung ein Elektroauto vor einem modernen Haus"
-link = "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/"
-
-[news.text.fr]
-title = "ISO 15118-20 : ce qui change pour les bornes en 2027"
-body = "Dès le 1er janvier 2027, les bornes neuves ou remplacées dans l'UE doivent suivre l'ISO 15118-20. Si la tienne est posée, rien ne change."
-image_alt = "Trydan rechargeant une voiture électrique devant une maison moderne au crépuscule"
-link = "https://v2charge.com/fr/guide-iso-15118-20-afir/"
-
-[news.text.pt]
-title = "ISO 15118-20: o que muda nos carregadores em 2027"
-body = "A partir de 1 de janeiro de 2027, carregadores novos ou substituídos na UE têm de cumprir a ISO 15118-20. Se o teu já existe, nada muda."
-image_alt = "Trydan a carregar um carro elétrico em frente a uma casa moderna ao entardecer"
-link = "https://v2charge.com/pt-pt/guia-iso-15118-20-afir/"
-
-[news.text.ca]
-title = "ISO 15118-20: què canvia per als carregadors el 2027"
-body = "Des de l'1 de gener de 2027, a la UE els carregadors nous o substituïts han de complir la ISO 15118-20. Si ja tens el teu, no canvia res."
-image_alt = "Trydan carregant un cotxe elèctric davant d'una casa moderna al capvespre"
-link = "https://v2charge.com/ca/guia-iso-15118-20-afir/"
-
-[news.text.eu]
-title = "ISO 15118-20: zer aldatzen da kargagailuetan 2027an"
-body = "2027ko urtarrilaren 1etik, EBn kargagailu berriek edo ordezkatuek ISO 15118-20 bete behar dute. Zurea jarrita badago, ez da ezer aldatzen."
-image_alt = "Trydan auto elektriko bat kargatzen, etxe moderno baten aurrean ilunabarrean"
-link = "https://v2charge.com/eu/iso-15118-20-afir-gida/"
-
-[news.text.nl]
-title = "ISO 15118-20: wat er in 2027 verandert voor laadpalen"
-body = "Vanaf 1 januari 2027 moeten nieuwe of vervangen laadpalen in de EU voldoen aan ISO 15118-20. Staat de jouwe er al, dan verandert er niets."
-image_alt = "Trydan laadt een elektrische auto op bij een modern huis in de schemering"
-link = "https://v2charge.com/nl/afir-iso-15118-20-laadpalen-2027/"
-
-[news.text.pl]
-title = "ISO 15118-20: co się zmieni w ładowarkach w 2027 roku"
-body = "Od 1 stycznia 2027 r. nowe lub wymieniane ładowarki w UE muszą spełniać normę ISO 15118-20. Jeśli twoja już działa, nic się nie zmienia."
-image_alt = "Trydan ładuje samochód elektryczny przed nowoczesnym domem o zmierzchu"
-link = "https://v2charge.com/pl/iso-15118-20-afir-wymagania-2027/"
-
-[news.text.lt]
-title = "ISO 15118-20: kas keičiasi įkrovikliams 2027 m."
-body = "Nuo 2027 m. sausio 1 d. nauji ar pakeisti įkrovikliai ES turi atitikti ISO 15118-20. Jei tavo įkroviklis jau įrengtas, niekas nesikeičia."
-image_alt = "Trydan įkrauna elektromobilį prie modernaus namo sutemus"
-link = "https://v2charge.com/lt/iso-15118-20-afir-reikalavimai-2027/"
-
-[news.text.cs]
-title = "ISO 15118-20: co se v roce 2027 mění u nabíječek"
-body = "Od 1. ledna 2027 musí nové nebo vyměněné nabíječky v EU splňovat ISO 15118-20. Pokud tu svou už máš nainstalovanou, nic se nemění."
-image_alt = "Trydan nabíjí elektromobil před moderním domem za soumraku"
-link = "https://v2charge.com/cs/iso-15118-20-afir-nabijecky-2027/"
-
-[news.text.zh]
-title = "ISO 15118-20：2027 年充电桩有哪些变化"
-body = "自 2027 年 1 月 1 日起，欧盟境内新装或更换的充电桩必须符合 ISO 15118-20。已安装的充电桩不受影响。"
-image_alt = "黄昏时分，Trydan 在现代住宅外为电动汽车充电"

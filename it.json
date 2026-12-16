@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-14T14:23:00Z",
+  "aggiornato": "2026-12-16T13:17:49Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -102,6 +102,29 @@
         "instagram": "Stessa stazione di ricarica, un prezzo diverso per ogni persona. 🔌\nGratis per i tuoi dipendenti, una tariffa per i visitatori, un'altra per la tua famiglia.\nLa nuova versione di V2C Payments porta prezzi per fasce orarie e per giorni, e ogni ubicazione applica l'imposta corretta.\nIl 95% di ogni ricarica resta sempre a te.\n\nLink in bio.\n\n#v2c #v2cpayments #ricaricaelettrica #autoelettrica #stazionediricarica #mobilitàelettrica #ricaricacollettiva #condominio",
         "linkedin": "La nuova versione di V2C Payments aggiunge tariffe per gruppi di utenti: gratis per i dipendenti, una tariffa per i visitatori, un'altra per la famiglia, tutto sulla stessa stazione di ricarica.\n\nLa procedura guidata per creare tariffe permette prezzi diversi per fasce orarie e per giorni della settimana. Le ubicazioni applicano l'imposta corretta su ogni fattura, in base all'indirizzo della stazione.\n\nIl 95% di ogni ricarica resta a chi gestisce la stazione, con un pannello delle entrate e fatture mensili in PDF. Decidi anche se ogni stazione è pubblica o privata.\n\nPer i condomini con un unico contatore arriva la ricarica collettiva, con tariffa a kWh e comproprietari che gestiscono la propria ricarica dall'app.\n\nGuida completa, passo per passo: https://v2charge.com/it/nuova-versione-v2c-payments/\n\n#v2c #v2cpayments #ricaricaelettrica #mobilitàelettrica #condomini",
         "facebook": "Con la nuova versione di V2C Payments decidi chi paga cosa sulla tua stazione di ricarica: gratis per la famiglia, una tariffa per gli ospiti. Scegli fasce orarie, giorni e tipo di tariffa in pochi passaggi, e il 95% di ogni ricarica resta sempre a te.\nGuida completa sul blog: https://v2charge.com/it/nuova-versione-v2c-payments/\n\n#v2c #ricaricaelettrica #mobilitàelettrica"
+      }
+    },
+    {
+      "id": "wp-es-321167",
+      "titolo": "Nuova funzione: ricarica per energia richiesta",
+      "testo": "Non devi più restare a controllare la ricarica per fermarla in tempo: dici al tuo Trydan quanti kWh vuoi caricare e si ferma da solo una volta raggiunti.\n\nLa funzione arriva su **Trydan** e **Trydan Pro** con firmware **2.4.3** o superiore. Si attiva da Impostazioni > Opzioni speciali, abilitando Visualizza obiettivo di ricarica; poi basta inserire i kWh nella schermata principale del caricatore. Puoi usarla anche per avvicinarti a una percentuale di batteria: con una batteria da 60 kWh al 50%, servono circa 18 kWh per arrivare all'80%. Sul blog spieghiamo come abbinarla alla programmazione oraria per risparmiare ancora di più.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/05/desired-charge-768x448.jpg",
+      "link": "https://v2charge.com/it/nuova-funzionalita-nell-app-di-v2c-ricarica-per-energia-obiettivo/",
+      "testo_link": "Leggi",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-16",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Basta restare incollato all'app per fermare la ricarica al momento giusto.\nOra dici al tuo Trydan quanti kWh vuoi caricare e lui si ferma da solo.\nFunziona anche per avvicinarti a una percentuale di batteria.\nDisponibile con firmware 2.4.3 o superiore.\n\nLink in bio 🔋\n\n#v2c #trydan #ricaricaelettrica #autoelettrica #ricarica #mobilitaelettrica #kwh #ev\nhttps://v2charge.com/it/nuova-funzionalita-nell-app-di-v2c-ricarica-per-energia-obiettivo/",
+        "linkedin": "Con l'ultimo aggiornamento dell'app V2C, i caricatori Trydan e Trydan Pro con firmware 2.4.3 o superiore permettono di impostare un obiettivo di ricarica in kWh: basta indicare quanta energia serve e il sistema si ferma da solo una volta raggiunta.\n\nPer gestori di ricarica e installatori abilitati è un modo in più per dare controllo preciso agli utenti finali, senza dover monitorare manualmente ogni sessione. La funzione si attiva da Impostazioni > Opzioni speciali, abilitando Visualizza obiettivo di ricarica, e si può combinare con la programmazione oraria per ottimizzare ulteriormente i costi energetici.\n\nTutti i dettagli nel link.\n\nhttps://v2charge.com/it/nuova-funzionalita-nell-app-di-v2c-ricarica-per-energia-obiettivo/\n\n#v2c #trydan #ricaricaelettrica #mobilitaelettrica #efficienzaenergetica",
+        "facebook": "Con il tuo Trydan puoi dire esattamente quanti kWh vuoi caricare, e lui si ferma da solo una volta raggiunti. Niente più controlli manuali per fermare la ricarica in tempo. Disponibile con firmware 2.4.3 o superiore su Trydan e Trydan Pro.\n\nhttps://v2charge.com/it/nuova-funzionalita-nell-app-di-v2c-ricarica-per-energia-obiettivo/\n\n#v2c #ricaricaelettrica #trydan"
       }
     },
     {
@@ -224,7 +247,7 @@
       "titolo": "V2C Cloud: gestisci la ricarica da remoto",
       "testo": "Puoi avviare, mettere in pausa o cambiare l'intensità della ricarica dal cellulare, ovunque tu sia, senza pagare alcun canone.\n\n**V2C Cloud** programma la ricarica nelle ore più economiche, salva le statistiche di ogni sessione (energia, durata, costo stimato) e, se gestisci più caricatori, permette di dare accessi e permessi diversi a ogni utente da un unico pannello. È **gratuita** e si configura in pochi minuti, dal cellulare o dal browser. Sul blog raccontiamo come sfruttarla se gestisci una flotta, un hotel o un condominio.",
       "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
-      "link": "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/",
+      "link": "https://v2charge.com/it/v2c-cloud/",
       "testo_link": "Leggi",
       "categoria": "App",
       "pubblico": [
@@ -248,7 +271,7 @@
       "titolo": "Sistemi di accumulo a batteria (BESS): cosa sono",
       "testo": "Il tuo impianto può immagazzinare fino a 100 kWh di energia e rilasciarla quando ne hai più bisogno, tagliando fino al 40% la bolletta elettrica. È quello che permette **Oasys**, il nuovo sistema a batterie di V2C pensato per aziende e impianti industriali.\n\nIl sistema analizza in tempo reale i consumi, il prezzo dell'elettricità e le previsioni solari per decidere quando caricare o rilasciare energia. Si collega fino a **65 kWp** di fotovoltaico, supporta fino a 10 moduli in parallelo e si mette in funzione in meno di 48 ore. Tutto si controlla da **V2C Cloud**, con dati di produzione, consumo e accumulo in tempo reale. Nel blog spieghiamo come funziona un sistema BESS e in cosa si differenzia dall'accumulo domestico.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
-      "link": "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/",
+      "link": "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/",
       "testo_link": "Leggi",
       "categoria": "Energía",
       "pubblico": [
@@ -265,26 +288,6 @@
         "linkedin": "Il tuo impianto può accumulare fino a 100 kWh di energia e rilasciarla quando serve, riducendo fino al 40% il costo energetico.\n\nÈ quello che fa Oasys, il nuovo sistema a batterie di V2C pensato per aziende e impianti industriali. Il sistema analizza in tempo reale consumi, prezzi dell'elettricità e previsioni solari per decidere in autonomia quando caricare o rilasciare energia.\n\nSi collega fino a 65 kWp di fotovoltaico, supporta fino a 10 moduli in parallelo e si mette in funzione in meno di 48 ore. Tutto si controlla da V2C Cloud, con dati di produzione, consumo e accumulo in tempo reale.\n\nCollegato ai caricatori V2C, permette di coordinare la ricarica con i momenti di minor costo energetico.\n\nIl funzionamento di un sistema BESS, nel blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #accumulo #efficienzaenergetica #aziende",
         "facebook": "Il tuo impianto può accumulare fino a 100 kWh di energia e usarla quando ti serve davvero, tagliando fino al 40% la bolletta. È quello che fa Oasys, il nuovo sistema a batterie di V2C per aziende e impianti industriali: analizza consumi e previsioni solari e decide da solo quando caricare o rilasciare energia.\n\nTutti i dettagli nel blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #risparmioenergetico #fotovoltaico"
       }
-    },
-    {
-      "id": "wp-es-467536",
-      "titolo": "ISO 15118-20 e AFIR: cosa cambia dal 2027",
-      "testo": "Se hai già un caricatore installato, puoi continuare a usarlo come prima. Ma se ne installi uno nuovo o sostituisci quello che hai, dal **1° gennaio 2027** dovrà parlare con l'auto in un linguaggio diverso: quello richiesto dalla norma ISO 15118-20.\n\nL'obbligo arriva con il Regolamento Delegato (UE) 2025/656, che aggiorna l'AFIR europeo, e riguarda sia i punti pubblici sia quelli privati: anche il tuo garage condominiale, il tuo hotel o la tua azienda. Sostituire un cavo non conta come rinnovo, quindi non ti obbliga a nulla. **Trydan ISO 15118-20** rispetta già questa norma, con Plug & Charge e ricarica bidirezionale V2H e V2G.\n\nEntra nell'articolo per vedere il calendario completo e cosa succede se installi o rinnovi prima di quella data.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
-      "link": "https://v2charge.com/it/guida-iso-15118-20-afir/",
-      "testo_link": "Leggi",
-      "categoria": "Normativa",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": null
     },
     {
       "id": "wp-es-319048",

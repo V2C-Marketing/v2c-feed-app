@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-14T14:23:00Z",
+  "aggiornato": "2026-12-16T13:17:49Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -102,6 +102,29 @@
         "instagram": "Même borne, un tarif différent pour chaque personne. 🔌\nGratuit pour tes employés, un tarif pour les visiteurs, un autre pour ta famille.\nLa nouvelle version de V2C Payments apporte des prix par créneaux horaires et par jours, et chaque emplacement applique la bonne taxe.\n95 % de chaque recharge te reviennent toujours.\n\nLien en bio.\n\n#v2c #v2cpayments #rechargeelectrique #voitureelectrique #mobiliteelectrique #rechargecollective #copropriete #bornederecharge",
         "linkedin": "La nouvelle version de V2C Payments ajoute des tarifs par groupes d'utilisateurs : gratuit pour les employés, un tarif pour les visiteurs, un autre pour la famille, le tout sur la même borne.\n\nLe nouvel assistant de tarifs permet des prix différents par créneaux horaires et par jours de la semaine. Les emplacements appliquent la bonne taxe sur chaque facture, selon l'adresse de la borne.\n\n95 % de chaque recharge reviennent toujours à qui gère la borne, avec un tableau de bord des revenus et des factures mensuelles en PDF. Tu choisis aussi si chaque borne est publique ou privée.\n\nPour les copropriétés avec un seul compteur, la recharge collective arrive, avec un tarif au kWh et des copropriétaires qui gèrent leur recharge depuis l'application.\n\nGuide complet, étape par étape : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #v2cpayments #rechargeelectrique #mobiliteelectrique #copropriete",
         "facebook": "Avec la nouvelle version de V2C Payments, tu décides qui paie quoi sur ta borne : gratuit pour la famille, un tarif pour les invités. Choisis les créneaux horaires, les jours et le type de tarif en quelques étapes, et 95 % de chaque recharge te reviennent toujours.\nGuide complet sur le blog : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #rechargeelectrique #mobiliteelectrique"
+      }
+    },
+    {
+      "id": "wp-es-321167",
+      "titolo": "Nouvelle fonction : charge par énergie cible",
+      "testo": "Plus besoin de surveiller la charge pour l'arrêter à temps: tu indiques à ton Trydan combien de kWh tu veux charger, et il s'arrête tout seul une fois l'objectif atteint.\n\nLa fonction arrive sur **Trydan** et **Trydan Pro** avec le firmware **2.4.3** ou supérieur. Elle s'active depuis Paramètres > Options spéciales, en activant Afficher l'objectif de charge; il suffit ensuite de saisir les kWh sur l'écran principal de la borne. Tu peux aussi t'en servir pour viser un pourcentage de batterie: avec une batterie de 60 kWh à 50 %, il faut environ 18 kWh pour atteindre 80 %. Sur le blog, on explique comment la combiner avec la programmation horaire pour économiser davantage.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/05/desired-charge-768x448.jpg",
+      "link": "https://v2charge.com/fr/nouvelle-fonctionnalite-dans-l-application-v2c-chargement-par-energie-cible/",
+      "testo_link": "Lire",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-16",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Fini de surveiller la charge pour l'arrêter à temps.\nTu dis à ton Trydan combien de kWh tu veux charger, et il s'arrête tout seul.\nPratique aussi pour viser un pourcentage de batterie.\nDisponible dès le firmware 2.4.3.\n\nLien en bio 🔋\n\n#v2c #trydan #voitureelectrique #recharge #mobiliteelectrique #kwh #ev #bornederecharge\nhttps://v2charge.com/fr/nouvelle-fonctionnalite-dans-l-application-v2c-chargement-par-energie-cible/",
+        "linkedin": "Avec la dernière mise à jour de l'application V2C, les bornes Trydan et Trydan Pro équipées du firmware 2.4.3 ou supérieur permettent de fixer un objectif de charge en kWh : tu indiques l'énergie nécessaire et le système arrête la charge automatiquement une fois l'objectif atteint.\n\nPour les gestionnaires de recharge et les installateurs agréés, c'est un moyen de plus de donner aux utilisateurs un contrôle précis, sans surveiller chaque session manuellement. La fonction s'active depuis Paramètres > Options spéciales, en activant Afficher l'objectif de charge, et se combine avec la programmation horaire pour optimiser encore les coûts.\n\nTous les détails dans le lien.\n\nhttps://v2charge.com/fr/nouvelle-fonctionnalite-dans-l-application-v2c-chargement-par-energie-cible/\n\n#v2c #trydan #voitureelectrique #mobiliteelectrique #efficaciteenergetique",
+        "facebook": "Avec ton Trydan, tu indiques combien de kWh tu veux charger, et il s'arrête tout seul une fois l'objectif atteint. Plus besoin de surveiller la charge pour l'arrêter à temps. Disponible dès le firmware 2.4.3 sur Trydan et Trydan Pro.\n\nhttps://v2charge.com/fr/nouvelle-fonctionnalite-dans-l-application-v2c-chargement-par-energie-cible/\n\n#v2c #voitureelectrique #trydan"
       }
     },
     {
@@ -224,7 +247,7 @@
       "titolo": "V2C Cloud : gérez la recharge à distance",
       "testo": "Tu peux lancer, mettre en pause ou changer l'intensité de la charge depuis ton mobile, où que tu sois, sans payer d'abonnement.\n\n**V2C Cloud** programme la charge aux heures les moins chères, garde les statistiques de chaque session (énergie, durée, coût estimé) et, si tu gères plusieurs bornes, permet de donner des accès et permissions différents à chaque utilisateur depuis un seul panneau. Elle est **gratuite** et se configure en quelques minutes, depuis le mobile ou le navigateur. Sur le blog, on explique comment en tirer parti si tu gères une flotte, un hôtel ou une copropriété.",
       "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
-      "link": "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/",
+      "link": "https://v2charge.com/fr/v2c-cloud/",
       "testo_link": "Lire",
       "categoria": "App",
       "pubblico": [
@@ -248,7 +271,7 @@
       "titolo": "Systèmes de stockage par batterie (BESS)",
       "testo": "Ton installation peut stocker jusqu'à 100 kWh d'énergie et la libérer au moment où tu en as besoin, réduisant jusqu'à 40 % la facture d'électricité. C'est ce que permet **Oasys**, le nouveau système de batteries de V2C pensé pour les entreprises et les installations industrielles.\n\nLe système analyse en temps réel la consommation, le prix de l'électricité et les prévisions solaires pour décider quand charger ou libérer l'énergie. Il se connecte à jusqu'à **65 kWc** de photovoltaïque, prend en charge jusqu'à 10 modules en parallèle et se met en service en moins de 48 heures. Tout se pilote depuis **V2C Cloud**, avec les données de production, de consommation et de stockage en temps réel. Sur le blog, on explique comment fonctionne un système BESS et en quoi il diffère du stockage domestique.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
-      "link": "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/",
+      "link": "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/",
       "testo_link": "Lire",
       "categoria": "Energía",
       "pubblico": [
@@ -265,26 +288,6 @@
         "linkedin": "Ton installation peut stocker jusqu'à 100 kWh d'énergie et la libérer au moment où tu en as besoin, réduisant jusqu'à 40 % la facture d'électricité.\n\nC'est ce que permet Oasys, le nouveau système de batteries de V2C pensé pour les entreprises et les installations industrielles. Le système analyse en temps réel la consommation, le prix de l'électricité et les prévisions solaires pour décider seul quand charger ou libérer l'énergie.\n\nIl se connecte à jusqu'à 65 kWc de photovoltaïque, prend en charge jusqu'à 10 modules en parallèle et se met en service en moins de 48 heures. Tout se pilote depuis V2C Cloud, avec les données de production, de consommation et de stockage en temps réel.\n\nConnecté aux bornes de recharge V2C, il permet de caler la recharge sur les heures les moins coûteuses.\n\nComment fonctionne un système BESS, sur le blog : https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #stockage #efficaciteenergetique #entreprises",
         "facebook": "Ton installation peut stocker jusqu'à 100 kWh d'énergie et la libérer juste quand tu en as besoin, réduisant jusqu'à 40 % la facture d'électricité. C'est ce que fait Oasys, le nouveau système de batteries de V2C pour les entreprises et les sites industriels : il lit ta consommation et la prévision solaire et décide seul quand charger ou libérer l'énergie.\n\nPlus de détails sur le blog : https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #stockage #photovoltaique"
       }
-    },
-    {
-      "id": "wp-es-467536",
-      "titolo": "ISO 15118-20 et AFIR: les changements dès 2027",
-      "testo": "Si tu as déjà une borne installée, tu peux continuer à l'utiliser normalement. Mais si tu en installes une nouvelle ou remplaces la tienne, à partir du **1er janvier 2027**, elle devra parler à la voiture dans un langage différent : celui qu'exige la norme ISO 15118-20.\n\nCette obligation vient du règlement délégué (UE) 2025/656, qui met à jour l'AFIR européen, et concerne aussi bien les bornes publiques que privées : ton garage collectif, ton hôtel ou ton entreprise aussi. Remplacer un câble ne compte pas comme un renouvellement, donc ça ne t'oblige à rien. **Trydan ISO 15118-20** respecte déjà cette norme, avec Plug & Charge et charge bidirectionnelle V2H et V2G.\n\nVa lire l'article pour voir le calendrier complet et ce qui se passe si tu installes ou renouvelles avant cette date.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
-      "link": "https://v2charge.com/fr/guide-iso-15118-20-afir/",
-      "testo_link": "Lire",
-      "categoria": "Normativa",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": null
     },
     {
       "id": "wp-es-319048",

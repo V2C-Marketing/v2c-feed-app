@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-14T14:23:00Z",
+  "aggiornato": "2026-12-16T13:17:49Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -102,6 +102,29 @@
         "instagram": "Gleiche Ladestation, ein anderer Preis für jede Person. 🔌\nKostenlos für deine Mitarbeiter, ein Tarif für Besucher, ein anderer für deine Familie.\nDie neue Version von V2C Payments bringt Preise nach Uhrzeit und Wochentag, und jeder Standort wendet die richtige Steuer an.\n95 % jeder Ladung bleiben weiterhin bei dir.\n\nLink in der Bio.\n\n#v2c #v2cpayments #elektroauto #ladestation #emobilität #gemeinschaftsladen #hausverwaltung",
         "linkedin": "Die neue Version von V2C Payments bringt Tarife nach Nutzergruppen: kostenlos für Mitarbeiter, ein Tarif für Besucher, ein anderer für die Familie – alles an derselben Ladestation.\n\nDer neue Tarif-Assistent ermöglicht unterschiedliche Preise nach Uhrzeit und Wochentag. Jeder Standort wendet auf jeder Rechnung die passende Steuer an, je nach Adresse der Ladestation.\n\n95 % jeder Ladung bleiben weiterhin bei dir, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Du entscheidest außerdem, ob jede Ladestation öffentlich oder privat ist.\n\nFür Wohnanlagen mit einem einzigen Zähler gibt es jetzt die Gemeinschaftsladung, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten.\n\nVollständige Anleitung, Schritt für Schritt: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #v2cpayments #elektromobilität #ladestation #wohnanlagen",
         "facebook": "Mit der neuen Version von V2C Payments entscheidest du, wer an deiner Ladestation was zahlt: kostenlos für die Familie, ein Tarif für Besuch. Wähle Uhrzeiten, Wochentage und Tarifart in wenigen Schritten – 95 % jeder Ladung bleiben weiterhin bei dir.\nAnleitung im Blog: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #elektromobilität #ladestation"
+      }
+    },
+    {
+      "id": "wp-es-321167",
+      "titolo": "Neue Funktion: Laden nach Energiemenge",
+      "testo": "Du musst die Ladung nicht mehr im Auge behalten, um sie rechtzeitig zu stoppen: Du sagst deinem Trydan, wie viele kWh du laden willst, und er stoppt von selbst.\n\nDie Funktion gibt es für **Trydan** und **Trydan Pro** ab Firmware **2.4.3**. Aktiviert wird sie unter Einstellungen > Spezielle Optionen mit Ladeziel anzeigen; danach gibst du die kWh im Hauptbildschirm der Ladestation ein. Damit näherst du dich auch einem bestimmten Akkustand: Bei einer 60-kWh-Batterie mit 50 % brauchst du etwa 18 kWh, um auf 80 % zu kommen. Im Blog erklären wir, wie du sie mit der Zeitplanung kombinierst, um noch mehr zu sparen.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/05/desired-charge-768x448.jpg",
+      "link": "https://v2charge.com/de/zielladung-v2c-app-trydan/",
+      "testo_link": "Lesen",
+      "categoria": "App",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-16",
+      "al": "",
+      "fissata": false,
+      "social": {
+        "instagram": "Schluss mit dem Blick aufs Handy, um die Ladung rechtzeitig zu stoppen.\nDu sagst deinem Trydan, wie viele kWh du laden willst, und er stoppt von selbst.\nFunktioniert auch, um dich einem Akkustand anzunähern.\nAb Firmware 2.4.3.\n\nLink in der Bio 🔋\n\n#v2c #trydan #elektroauto #laden #emobilität #kwh #ev #ladestation\nhttps://v2charge.com/de/zielladung-v2c-app-trydan/",
+        "linkedin": "Mit dem neuesten Update der V2C-App lässt sich bei Trydan und Trydan Pro ab Firmware 2.4.3 ein Ladeziel in kWh festlegen: Du gibst die benötigte Energiemenge ein, und das System stoppt die Ladung automatisch, sobald sie erreicht ist.\n\nFür Betreiber von Ladeinfrastruktur und zugelassene Installateure ist das eine zusätzliche Möglichkeit, Endnutzern präzise Kontrolle zu geben, ohne jede Ladesession manuell überwachen zu müssen. Aktiviert wird die Funktion unter Einstellungen > Spezielle Optionen mit Ladeziel anzeigen, kombinierbar mit der Zeitplanung für noch mehr Einsparungen.\n\nAlle Details im Link.\n\nhttps://v2charge.com/de/zielladung-v2c-app-trydan/\n\n#v2c #trydan #elektroauto #emobilität #energieeffizienz",
+        "facebook": "Mit deinem Trydan sagst du, wie viele kWh du laden willst, und er stoppt von selbst, sobald sie erreicht sind. Kein Blick mehr aufs Handy, um die Ladung rechtzeitig zu beenden. Ab Firmware 2.4.3 für Trydan und Trydan Pro.\n\nhttps://v2charge.com/de/zielladung-v2c-app-trydan/\n\n#v2c #elektroauto #trydan"
       }
     },
     {
@@ -224,7 +247,7 @@
       "titolo": "V2C Cloud: Ladepunkte zentral verwalten",
       "testo": "Du kannst die Ladung vom Handy aus starten, pausieren oder in der Stärke ändern, egal wo du bist, ohne dafür eine Gebühr zu zahlen.\n\n**V2C Cloud** plant die Ladung zu den günstigsten Stunden, speichert Statistiken zu jeder Sitzung (Energie, Dauer, geschätzte Kosten) und erlaubt, falls du mehrere Ladestationen verwaltest, unterschiedliche Zugänge und Rechte pro Nutzer über ein einziges Panel. Sie ist **kostenlos** und in wenigen Minuten eingerichtet, per Handy oder Browser. Im Blog erklären wir, wie du sie nutzt, wenn du eine Flotte, ein Hotel oder eine Wohnanlage verwaltest.",
       "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
-      "link": "https://v2charge.com/es/v2c-cloud-programa-de-gestion-de-puntos-de-recarga/",
+      "link": "https://v2charge.com/de/v2c-cloud/",
       "testo_link": "Lesen",
       "categoria": "App",
       "pubblico": [
@@ -248,7 +271,7 @@
       "titolo": "Batteriespeichersysteme (BESS): was sie sind",
       "testo": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und so bis zu 40 % der Stromrechnung sparen. Das ermöglicht **Oasys**, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen.\n\nDas System analysiert in Echtzeit Verbrauch, Strompreis und Solarprognose, um zu entscheiden, wann geladen oder entladen wird. Es verbindet sich mit bis zu **65 kWp** Photovoltaik, unterstützt bis zu 10 Module parallel und ist in weniger als 48 Stunden einsatzbereit. Alles lässt sich über **V2C Cloud** steuern, mit Echtzeitdaten zu Erzeugung, Verbrauch und Speicherung. Im Blog erklären wir, wie ein BESS-System im Inneren funktioniert und was es vom Heimspeicher unterscheidet.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/01/bess-sistema-almacenamiento-energia-bateria-oasys-768x448.jpg",
-      "link": "https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/",
+      "link": "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/",
       "testo_link": "Lesen",
       "categoria": "Energía",
       "pubblico": [
@@ -267,31 +290,11 @@
       }
     },
     {
-      "id": "wp-es-467536",
-      "titolo": "ISO 15118-20 und AFIR: was sich 2027 ändert",
-      "testo": "Wenn du bereits eine Ladestation installiert hast, kannst du sie weiter wie gewohnt nutzen. Installierst du aber eine neue oder tauschst deine aktuelle aus, muss sie ab dem **1. Januar 2027** anders mit dem Auto sprechen: so, wie es die Norm ISO 15118-20 verlangt.\n\nDie Pflicht kommt mit der Delegierten Verordnung (EU) 2025/656, die die europäische AFIR aktualisiert, und betrifft öffentliche wie private Ladepunkte – auch deine Gemeinschaftsgarage, dein Hotel oder dein Unternehmen. Ein Kabel zu tauschen zählt nicht als Erneuerung, das verpflichtet dich zu nichts. **Trydan ISO 15118-20** erfüllt diese Norm bereits, mit Plug & Charge und bidirektionalem Laden V2H und V2G.\n\nIm Artikel findest du den vollständigen Zeitplan und was passiert, wenn du vor diesem Datum installierst oder erneuerst.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
-      "link": "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/",
-      "testo_link": "Lesen",
-      "categoria": "Normativa",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
       "id": "wp-es-319048",
       "titolo": "Verbrauchszertifikat für Ladevorgänge in V2C Cloud",
       "testo": "Wenn du dein Auto zu Hause lädst und dein Unternehmen dir den Strom erstattet, kannst du das jetzt mit einem Dokument belegen: Datum, Uhrzeit und kWh jeder Ladesitzung.\n\nDas Zertifikat lädst du in **V2C Cloud** herunter, im Bereich der Ladesitzungen deiner Ladestation, und du kannst es nach Datum filtern, um nur den benötigten Zeitraum zu erhalten. Verwaltest du die Ladevorgänge mehrerer Mitarbeiter, automatisiert **V2C Business Panel** die Berechnung und Auszahlung dieser Erstattungen und beseitigt manuelle Prozesse. Im Blog erklären wir Schritt für Schritt, wie du das Zertifikat herunterlädst und was jedes Feld im Bericht bedeutet.",
       "immagine": "https://v2charge.com/wp-content/uploads/2026/04/ev-charging-consumption-certificate-768x448.jpg",
-      "link": "https://v2charge.com/es/certificado-consumo-recargas-coche-electrico/",
+      "link": "https://v2charge.com/consumption-certificate-for-recharges-new-functionality-in-v2c-cloud/",
       "testo_link": "Lesen",
       "categoria": "Novedad V2C",
       "pubblico": [

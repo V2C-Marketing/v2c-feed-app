@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T13:17:49Z",
+  "aggiornato": "2026-12-16T14:21:33Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -288,6 +288,26 @@
         "linkedin": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und so bis zu 40 % der Stromkosten sparen.\n\nDas ermöglicht Oasys, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen. Es analysiert in Echtzeit Verbrauch, Strompreis und Solarprognose, um automatisch zu entscheiden, wann geladen oder entladen wird.\n\nEs verbindet sich mit bis zu 65 kWp Photovoltaik, unterstützt bis zu 10 Module parallel und ist in weniger als 48 Stunden einsatzbereit. Alles lässt sich über V2C Cloud steuern, mit Echtzeitdaten zu Erzeugung, Verbrauch und Speicherung.\n\nVerbunden mit den Ladestationen von V2C lässt sich das Laden gezielt auf die günstigsten Stromzeiten abstimmen.\n\nWie ein BESS-System funktioniert, im Blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #batteriespeicher #energieeffizienz #unternehmen",
         "facebook": "Deine Anlage kann bis zu 100 kWh Energie speichern und genau dann freigeben, wenn du sie brauchst – und bis zu 40 % der Stromrechnung sparen. Das schafft Oasys, das neue Batteriesystem von V2C für Unternehmen und Industrieanlagen: Es liest Verbrauch und Solarprognose und entscheidet selbst, wann geladen oder entladen wird.\n\nMehr dazu im Blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #energieeffizienz #photovoltaik"
       }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 und AFIR: was sich 2027 ändert",
+      "testo": "Wenn du bereits eine Ladestation installiert hast, kannst du sie weiter wie gewohnt nutzen. Installierst du aber eine neue oder tauschst deine aktuelle aus, muss sie ab dem **1. Januar 2027** anders mit dem Auto sprechen: so, wie es die Norm ISO 15118-20 verlangt.\n\nDie Pflicht kommt mit der Delegierten Verordnung (EU) 2025/656, die die europäische AFIR aktualisiert, und betrifft öffentliche wie private Ladepunkte – auch deine Gemeinschaftsgarage, dein Hotel oder dein Unternehmen. Ein Kabel zu tauschen zählt nicht als Erneuerung, das verpflichtet dich zu nichts. **Trydan ISO 15118-20** erfüllt diese Norm bereits, mit Plug & Charge und bidirektionalem Laden V2H und V2G.\n\nIm Artikel findest du den vollständigen Zeitplan und was passiert, wenn du vor diesem Datum installierst oder erneuerst.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/",
+      "testo_link": "Lesen",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

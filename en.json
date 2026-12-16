@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T13:17:49Z",
+  "aggiornato": "2026-12-16T14:21:33Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -288,6 +288,26 @@
         "linkedin": "Your installation can store up to 100 kWh of energy and release it exactly when you need it, cutting your electricity bill by up to 40%.\n\nThat's what Oasys does, V2C's new battery system built for businesses and industrial sites. It reads consumption, electricity prices and solar forecasts in real time to decide on its own when to charge or discharge.\n\nIt connects up to 65 kWp of solar power, supports up to 10 modules in parallel, and starts running in under 48 hours. Everything is monitored through V2C Cloud, with live data on production, consumption and storage.\n\nConnected to V2C chargers, it lets you line up charging with the cheapest energy hours.\n\nHow a BESS system works, on the blog: https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/\n\n#v2c #bess #energystorage #energyefficiency #business",
         "facebook": "Your installation can store up to 100 kWh of energy and release it exactly when you need it, cutting your electricity bill by up to 40%. That's what Oasys does, V2C's new battery system for businesses and industrial sites: it reads your consumption and solar forecasts and decides on its own when to charge or discharge.\n\nMore on the blog: https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-they-and-how-do-they-work/\n\n#v2c #bess #energysavings #solarpower"
       }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 and AFIR: what changes in 2027",
+      "testo": "If you already have a charger installed, you can keep using it exactly as before. But if you install a new one or replace yours, from **January 1, 2027** it will need to talk to the car in a different language: the one required by the ISO 15118-20 standard.\n\nThe requirement comes from Delegated Regulation (EU) 2025/656, which updates the European AFIR, and covers both public and private points: your shared garage, your hotel, or your business too. Replacing a cable doesn't count as a renewal, so it won't trigger anything. **Trydan ISO 15118-20** already meets this standard, with Plug & Charge and V2H and V2G bidirectional charging.\n\nRead the article for the full timeline and what happens if you install or renew before that date.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/iso-15118-20-afir-guide/",
+      "testo_link": "Read",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T13:17:49Z",
+  "aggiornato": "2026-12-16T14:21:33Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -288,6 +288,26 @@
         "linkedin": "A tua instalação pode armazenar até 100 kWh de energia e libertá-la exatamente quando precisas, cortando até 40% na fatura de eletricidade.\n\nÉ isto que o Oasys permite, o novo sistema de baterias da V2C pensado para empresas e instalações industriais. O sistema analisa em tempo real o consumo, o preço da eletricidade e a previsão solar para decidir sozinho quando carregar ou libertar energia.\n\nLiga-se a até 65 kWp de fotovoltaico, suporta até 10 módulos em paralelo e entra em funcionamento em menos de 48 horas. Tudo se controla a partir do V2C Cloud, com dados de produção, consumo e armazenamento em tempo real.\n\nLigado aos carregadores V2C, permite coordenar a carga com os momentos de menor custo energético.\n\nComo funciona um sistema BESS, no blog: https://v2charge.com/pt-pt/sistemas-de-armazenamento-de-energia-em-baterias-bess-o-que-s-o-e-como-funcionam/\n\n#v2c #bess #armazenamento #eficienciaenergetica #empresas",
         "facebook": "A tua instalação pode armazenar até 100 kWh de energia e libertá-la exatamente quando precisas, cortando até 40% na fatura de eletricidade. É isto que o Oasys faz, o novo sistema de baterias da V2C para empresas e instalações industriais: lê o teu consumo e a previsão solar e decide sozinho quando carregar ou libertar energia.\n\nMais detalhes no blog: https://v2charge.com/pt-pt/sistemas-de-armazenamento-de-energia-em-baterias-bess-o-que-s-o-e-como-funcionam/\n\n#v2c #bess #poupancaenergetica #fotovoltaico"
       }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 e AFIR: o que muda em 2027",
+      "testo": "Se já tens um carregador instalado, podes continuar a usá-lo normalmente. Mas se instalares um novo ou trocares o que tens, a partir de 1 de janeiro de 2027 ele terá de falar com o carro numa linguagem diferente: a exigida pela norma ISO 15118-20.\n\nA obrigação vem do Regulamento Delegado (UE) 2025/656, que atualiza o AFIR europeu, e abrange tanto os pontos públicos como os privados: também a tua garagem comunitária, o teu hotel ou a tua empresa. Trocar um cabo não conta como renovação, por isso não te obriga a nada. **Trydan ISO 15118-20** já cumpre esta norma, com Plug & Charge e carga bidirecional V2H e V2G.\n\nEntra no artigo para ver o calendário completo e o que acontece se instalares ou renovares antes dessa data.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/pt-pt/guia-iso-15118-20-afir/",
+      "testo_link": "Ler",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

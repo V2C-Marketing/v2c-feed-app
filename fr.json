@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T13:17:49Z",
+  "aggiornato": "2026-12-16T14:21:33Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -288,6 +288,26 @@
         "linkedin": "Ton installation peut stocker jusqu'à 100 kWh d'énergie et la libérer au moment où tu en as besoin, réduisant jusqu'à 40 % la facture d'électricité.\n\nC'est ce que permet Oasys, le nouveau système de batteries de V2C pensé pour les entreprises et les installations industrielles. Le système analyse en temps réel la consommation, le prix de l'électricité et les prévisions solaires pour décider seul quand charger ou libérer l'énergie.\n\nIl se connecte à jusqu'à 65 kWc de photovoltaïque, prend en charge jusqu'à 10 modules en parallèle et se met en service en moins de 48 heures. Tout se pilote depuis V2C Cloud, avec les données de production, de consommation et de stockage en temps réel.\n\nConnecté aux bornes de recharge V2C, il permet de caler la recharge sur les heures les moins coûteuses.\n\nComment fonctionne un système BESS, sur le blog : https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #stockage #efficaciteenergetique #entreprises",
         "facebook": "Ton installation peut stocker jusqu'à 100 kWh d'énergie et la libérer juste quand tu en as besoin, réduisant jusqu'à 40 % la facture d'électricité. C'est ce que fait Oasys, le nouveau système de batteries de V2C pour les entreprises et les sites industriels : il lit ta consommation et la prévision solaire et décide seul quand charger ou libérer l'énergie.\n\nPlus de détails sur le blog : https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #stockage #photovoltaique"
       }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 et AFIR: les changements dès 2027",
+      "testo": "Si tu as déjà une borne installée, tu peux continuer à l'utiliser normalement. Mais si tu en installes une nouvelle ou remplaces la tienne, à partir du **1er janvier 2027**, elle devra parler à la voiture dans un langage différent : celui qu'exige la norme ISO 15118-20.\n\nCette obligation vient du règlement délégué (UE) 2025/656, qui met à jour l'AFIR européen, et concerne aussi bien les bornes publiques que privées : ton garage collectif, ton hôtel ou ton entreprise aussi. Remplacer un câble ne compte pas comme un renouvellement, donc ça ne t'oblige à rien. **Trydan ISO 15118-20** respecte déjà cette norme, avec Plug & Charge et charge bidirectionnelle V2H et V2G.\n\nVa lire l'article pour voir le calendrier complet et ce qui se passe si tu installes ou renouvelles avant cette date.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/fr/guide-iso-15118-20-afir/",
+      "testo_link": "Lire",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

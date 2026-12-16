@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T13:17:49Z",
+  "aggiornato": "2026-12-16T14:21:33Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -288,6 +288,26 @@
         "linkedin": "Il tuo impianto può accumulare fino a 100 kWh di energia e rilasciarla quando serve, riducendo fino al 40% il costo energetico.\n\nÈ quello che fa Oasys, il nuovo sistema a batterie di V2C pensato per aziende e impianti industriali. Il sistema analizza in tempo reale consumi, prezzi dell'elettricità e previsioni solari per decidere in autonomia quando caricare o rilasciare energia.\n\nSi collega fino a 65 kWp di fotovoltaico, supporta fino a 10 moduli in parallelo e si mette in funzione in meno di 48 ore. Tutto si controlla da V2C Cloud, con dati di produzione, consumo e accumulo in tempo reale.\n\nCollegato ai caricatori V2C, permette di coordinare la ricarica con i momenti di minor costo energetico.\n\nIl funzionamento di un sistema BESS, nel blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #accumulo #efficienzaenergetica #aziende",
         "facebook": "Il tuo impianto può accumulare fino a 100 kWh di energia e usarla quando ti serve davvero, tagliando fino al 40% la bolletta. È quello che fa Oasys, il nuovo sistema a batterie di V2C per aziende e impianti industriali: analizza consumi e previsioni solari e decide da solo quando caricare o rilasciare energia.\n\nTutti i dettagli nel blog: https://v2charge.com/es/bess-sistemas-almacenamiento-energia-baterias/\n\n#v2c #bess #risparmioenergetico #fotovoltaico"
       }
+    },
+    {
+      "id": "wp-es-467536",
+      "titolo": "ISO 15118-20 e AFIR: cosa cambia dal 2027",
+      "testo": "Se hai già un caricatore installato, puoi continuare a usarlo come prima. Ma se ne installi uno nuovo o sostituisci quello che hai, dal **1° gennaio 2027** dovrà parlare con l'auto in un linguaggio diverso: quello richiesto dalla norma ISO 15118-20.\n\nL'obbligo arriva con il Regolamento Delegato (UE) 2025/656, che aggiorna l'AFIR europeo, e riguarda sia i punti pubblici sia quelli privati: anche il tuo garage condominiale, il tuo hotel o la tua azienda. Sostituire un cavo non conta come rinnovo, quindi non ti obbliga a nulla. **Trydan ISO 15118-20** rispetta già questa norma, con Plug & Charge e ricarica bidirezionale V2H e V2G.\n\nEntra nell'articolo per vedere il calendario completo e cosa succede se installi o rinnovi prima di quella data.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/guia-iso-15118-20-afir-cargador-coche-electrico-768x448.jpg",
+      "link": "https://v2charge.com/it/guida-iso-15118-20-afir/",
+      "testo_link": "Leggi",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-14",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-319048",

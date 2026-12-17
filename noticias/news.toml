@@ -12,77 +12,142 @@ platforms = ["android", "ios"]
 title = "Charge with solar surplus and a SolaX inverter"
 body = "Trydan reads your SolaX inverter every 12 seconds and adjusts charging to the sun. It connects through the Pocket WiFi V2."
 image_alt = "Trydan next to a SolaX inverter in a garage, charging a car"
+summary = """Trydan gets your solar production and home consumption from the SolaX inverter and sends the car only the energy left over. If a cloud passes or evening falls, it lowers the power or pauses charging, then resumes when the sun is back.
+
+You can choose between three modes: surplus only, surplus plus a minimum power from the grid, or grid plus solar when you need the car soon.
+
+To connect them, the inverter's Pocket WiFi V2 and Trydan must be on the same Wi-Fi network with up-to-date firmware. The home battery can't be managed from the charger. Before you start, check with V2C support that your SolaX model is compatible."""
 
 [news.text.es]
 title = "Carga con excedente solar e inversor SolaX"
 body = "Trydan lee tu inversor SolaX cada 12 segundos y ajusta la carga según el sol. Se conecta a través del Pocket WiFi V2."
 image_alt = "Trydan junto a un inversor SolaX en un garaje, cargando un coche"
+summary = """Trydan recibe de tu inversor SolaX la producción de las placas y el consumo de la casa, y envía al coche solo la energía que sobra. Si pasa una nube o cae la tarde, baja la potencia o pausa la carga, y la reanuda cuando vuelve el sol.
+
+Puedes elegir entre tres modos: solo excedente, excedente más una potencia mínima de la red, o red más solar si necesitas el coche pronto.
+
+Para conectarlos, el Pocket WiFi V2 del inversor y Trydan tienen que estar en la misma WiFi y con el firmware actualizado. La batería de casa no se gestiona desde el cargador. Antes de empezar, confirma con el soporte de V2C que tu modelo de SolaX es compatible."""
 link = "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/"
 
 [news.text.it]
 title = "Ricarica con l'eccedenza solare e l'inverter SolaX"
 body = "Trydan legge l'inverter SolaX ogni 12 secondi e regola la ricarica in base al sole. Si collega tramite il Pocket WiFi V2."
 image_alt = "Trydan accanto a un inverter SolaX in garage, mentre ricarica un'auto"
+summary = """Trydan riceve dall'inverter SolaX i dati sulla produzione dei pannelli e sui consumi di casa, e manda all'auto solo l'energia che avanza. Se passa una nuvola o cala la sera, riduce la potenza o mette in pausa la ricarica, per poi riprenderla quando torna il sole.
+
+Puoi scegliere fra tre modalità: solo eccedenza, eccedenza più una potenza minima dalla rete, oppure rete più solare quando l'auto ti serve presto.
+
+Per collegarli, il Pocket WiFi V2 dell'inverter e Trydan devono essere sulla stessa rete WiFi e avere il firmware aggiornato. La batteria di casa non si gestisce dal caricatore. Prima di iniziare, chiedi all'assistenza V2C se il tuo modello SolaX è compatibile."""
 link = "https://v2charge.com/it/cargare-auto-elettrica-inverter-solax/"
 
 [news.text.de]
 title = "Mit Solarüberschuss und SolaX-Wechselrichter laden"
 body = "Trydan liest deinen SolaX-Wechselrichter alle 12 Sekunden aus und passt das Laden an die Sonne an. Verbunden wird über den Pocket WiFi V2."
 image_alt = "Trydan lädt ein Auto in einer Garage, daneben ein SolaX-Wechselrichter"
+summary = """Trydan erhält vom SolaX-Wechselrichter die Werte zu Solarertrag und Hausverbrauch und schickt nur den übrigen Strom ins Auto. Zieht eine Wolke vorbei oder wird es Abend, senkt Trydan die Leistung oder pausiert das Laden und setzt es fort, sobald die Sonne zurück ist.
+
+Du hast drei Modi zur Wahl: nur Überschuss, Überschuss plus Mindestleistung aus dem Netz oder Netz plus Solar, wenn du das Auto bald brauchst.
+
+Für die Verbindung müssen der Pocket WiFi V2 des Wechselrichters und Trydan im selben WLAN sein und aktuelle Firmware haben. Der Heimspeicher lässt sich nicht über die Wallbox steuern. Frag vorab beim V2C-Support nach, ob dein SolaX-Modell kompatibel ist."""
 link = "https://v2charge.com/de/solax-wallbox/"
 
 [news.text.fr]
 title = "Recharge avec le surplus solaire et un onduleur SolaX"
 body = "Trydan lit ton onduleur SolaX toutes les 12 secondes et adapte la recharge au soleil. La connexion passe par le Pocket WiFi V2."
 image_alt = "Trydan à côté d'un onduleur SolaX dans un garage, en train de recharger une voiture"
+summary = """Trydan reçoit de ton onduleur SolaX la production des panneaux et la consommation de la maison, et n'envoie à la voiture que l'énergie en trop. Si un nuage passe ou que le soir tombe, la borne réduit la puissance ou met la recharge en pause, puis la reprend au retour du soleil.
+
+Tu as le choix entre trois modes : surplus seul, surplus avec une puissance minimale du réseau, ou réseau et solaire si tu as bientôt besoin de la voiture.
+
+Pour les connecter, le Pocket WiFi V2 de l'onduleur et Trydan doivent être sur le même réseau Wi-Fi, avec un firmware à jour. La batterie de la maison ne se gère pas depuis la borne. Avant de commencer, vérifie auprès du support V2C que ton modèle SolaX est compatible."""
 link = "https://v2charge.com/fr/solax-wallbox-surplus-solaire/"
 
 [news.text.pt]
 title = "Carrega com excedente solar e um inversor SolaX"
 body = "O Trydan lê o teu inversor SolaX a cada 12 segundos e ajusta o carregamento ao sol. Liga-se através do Pocket WiFi V2."
 image_alt = "Trydan junto a um inversor SolaX numa garagem, a carregar um carro"
+summary = """O Trydan recebe do inversor SolaX a produção dos painéis e o consumo da casa, e envia para o carro apenas a energia que sobra. Se passar uma nuvem ou cair a noite, reduz a potência ou põe o carregamento em pausa, e retoma-o quando o sol voltar.
+
+Podes escolher entre três modos: só excedente, excedente mais uma potência mínima da rede, ou rede mais solar quando precisas do carro em breve.
+
+Para os ligar, o Pocket WiFi V2 do inversor e o Trydan têm de estar na mesma rede Wi-Fi e com o firmware atualizado. A bateria de casa não se gere a partir do carregador. Antes de começar, confirma com o suporte da V2C se o teu modelo SolaX é compatível."""
 link = "https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/"
 
 [news.text.ca]
 title = "Carrega amb excedent solar i un inversor SolaX"
 body = "Trydan llegeix el teu inversor SolaX cada 12 segons i ajusta la càrrega segons el sol. Es connecta a través del Pocket WiFi V2."
 image_alt = "Trydan al costat d'un inversor SolaX en un garatge, carregant un cotxe"
+summary = """Trydan rep de l'inversor SolaX la producció de les plaques i el consum de casa, i envia al cotxe només l'energia que sobra. Si passa un núvol o es fa fosc, abaixa la potència o posa la càrrega en pausa, i la reprèn quan torna el sol.
+
+Pots triar entre tres modes: només excedent, excedent més una potència mínima de la xarxa, o xarxa més solar si necessites el cotxe aviat.
+
+Per connectar-los, el Pocket WiFi V2 de l'inversor i Trydan han d'estar a la mateixa xarxa WiFi i tenir el firmware actualitzat. La bateria de casa no es gestiona des del carregador. Abans de començar, confirma amb el suport de V2C que el teu model de SolaX és compatible."""
 link = "https://v2charge.com/ca/com-carregar-un-cotxe-electric-amb-l-inversor-solar-solax/"
 
 [news.text.eu]
 title = "Kargatu eguzki-soberakinarekin eta SolaX inbertsorearekin"
 body = "Trydanek zure SolaX inbertsorea 12 segundoz behin irakurtzen du eta karga eguzkira egokitzen du. Pocket WiFi V2 bidez konektatzen da."
 image_alt = "Trydan SolaX inbertsore baten ondoan garaje batean, auto bat kargatzen"
+summary = """Trydanek SolaX inbertsoretik jasotzen ditu plaken ekoizpena eta etxeko kontsumoa, eta soberan dagoen energia baino ez du bidaltzen autora. Hodei bat pasatzen bada edo iluntzen badu, potentzia jaisten du edo karga pausatzen du, eta eguzkia itzultzean berriro ekiten dio.
+
+Hiru modu dituzu aukeran: soberakina bakarrik, soberakina gehi sareko gutxieneko potentzia bat, edo sarea gehi eguzkia, autoa laster behar baduzu.
+
+Konektatzeko, inbertsorearen Pocket WiFi V2 eta Trydan WiFi sare berean egon behar dira, firmwarea eguneratuta dutela. Etxeko bateria ezin da kargagailutik kudeatu. Hasi aurretik, galdetu V2Cren laguntza-zerbitzuari zure SolaX modeloa bateragarria den."""
 link = "https://v2charge.com/es/como-cargar-coche-electrico-inversor-solar-solax/"
 
 [news.text.nl]
 title = "Laden met zonne-overschot en een SolaX-omvormer"
 body = "Trydan leest je SolaX-omvormer elke 12 seconden uit en stemt het laden af op de zon. De verbinding loopt via de Pocket WiFi V2."
 image_alt = "Trydan naast een SolaX-omvormer in een garage, terwijl hij een auto laadt"
+summary = """Trydan krijgt van je SolaX-omvormer de opbrengst van de zonnepanelen en het verbruik in huis door, en stuurt alleen de stroom die overblijft naar de auto. Schuift er een wolk voor de zon of valt de avond, dan verlaagt Trydan het vermogen of pauzeert het laden, tot de zon terug is.
+
+Je kiest uit drie standen: alleen overschot, overschot plus een minimaal vermogen van het net, of net plus zon als je de auto snel nodig hebt.
+
+Om ze te verbinden moeten de Pocket WiFi V2 van de omvormer en Trydan op hetzelfde wifinetwerk zitten en bijgewerkte firmware hebben. De thuisbatterij beheer je niet via de laadpaal. Vraag vooraf bij V2C-support na of jouw SolaX-model geschikt is."""
 link = "https://v2charge.com/nl/hoe-laad-je-een-elektrische-auto-op-met-de-solax-omvormer/"
 
 [news.text.pl]
 title = "Ładuj nadwyżką słoneczną z falownikiem SolaX"
 body = "Trydan odczytuje dane z twojego falownika SolaX co 12 sekund i dopasowuje ładowanie do słońca. Łączy się przez Pocket WiFi V2."
 image_alt = "Trydan obok falownika SolaX w garażu podczas ładowania samochodu"
+summary = """Trydan otrzymuje z falownika SolaX dane o produkcji energii z paneli i zużyciu w domu, a do auta wysyła tylko nadwyżkę energii. Gdy nadciągnie chmura albo zapadnie wieczór, zmniejsza moc lub wstrzymuje ładowanie, a potem wznawia je, kiedy wróci słońce.
+
+Masz do wyboru trzy tryby: tylko nadwyżka, nadwyżka z minimalną mocą z sieci albo sieć i słońce, gdy auto będzie ci wkrótce potrzebne.
+
+Żeby połączenie działało, Pocket WiFi V2 falownika i Trydan muszą działać w tej samej sieci Wi-Fi i mieć aktualne oprogramowanie. Domowym magazynem energii nie da się sterować z poziomu ładowarki. Zanim zaczniesz, zapytaj wsparcie V2C, czy twój model SolaX jest zgodny."""
 link = "https://v2charge.com/pl/ladowarka-solax/"
 
 [news.text.lt]
 title = "Krauk saulės energijos pertekliumi su SolaX inverteriu"
 body = "Trydan kas 12 sekundžių nuskaito tavo SolaX inverterio duomenis ir pritaiko įkrovimą pagal saulę. Jungiamasi per Pocket WiFi V2."
 image_alt = "Trydan garaže prie SolaX inverterio įkrauna automobilį"
+summary = """Trydan iš SolaX inverterio gauna duomenis apie saulės modulių pagamintą ir namuose suvartojamą energiją, o į automobilį siunčia tik likusią energiją. Užslinkus debesiui ar atėjus vakarui, jis sumažina galią arba pristabdo įkrovimą, o saulei sugrįžus jį tęsia.
+
+Gali rinktis iš trijų režimų: tik perteklius, perteklius ir minimali galia iš tinklo arba tinklas ir saulė, kai automobilio greitai prireiks.
+
+Kad juos sujungtum, inverterio Pocket WiFi V2 ir Trydan turi būti tame pačiame „Wi-Fi“ tinkle ir turėti atnaujintą programinę įrangą. Namų baterijos iš įkroviklio valdyti negalima. Prieš pradėdamas pasiteirauk V2C pagalbos tarnybos, ar tavo SolaX modelis suderinamas."""
 link = "https://v2charge.com/lt/solax-ikroviklis/"
 
 [news.text.cs]
 title = "Nabíjej ze solárních přebytků se střídačem SolaX"
 body = "Trydan každých 12 sekund čte data z tvého střídače SolaX a přizpůsobuje nabíjení podle slunce. Připojuje se přes Pocket WiFi V2."
 image_alt = "Trydan vedle střídače SolaX v garáži nabíjí auto"
+summary = """Trydan dostává ze střídače SolaX údaje o výrobě elektřiny z panelů a spotřebě domácnosti a do auta posílá jen energii, která zbývá. Když přejde mrak nebo se setmí, sníží výkon nebo nabíjení pozastaví a po návratu slunce v něm pokračuje.
+
+Vybrat si můžeš ze tří režimů: jen přebytky, přebytky s minimálním výkonem ze sítě, nebo síť a slunce, když auto brzy potřebuješ.
+
+K propojení musí být Pocket WiFi V2 střídače a Trydan ve stejné síti Wi-Fi a mít aktuální firmware. Domácí baterii z nabíječky řídit nelze. Než začneš, ověř si u podpory V2C, že je tvůj model SolaX kompatibilní."""
 link = "https://v2charge.com/cs/nabijecka-solax/"
 
 [news.text.zh]
 title = "用光伏余电和 SolaX 逆变器充电"
 body = "Trydan 每 12 秒读取一次你的 SolaX 逆变器数据，根据日照调整充电。通过 Pocket WiFi V2 连接。"
 image_alt = "车库里 SolaX 逆变器旁的 Trydan 正在为汽车充电"
+summary = """Trydan 从 SolaX 逆变器获取光伏发电量和家庭用电量，只把多余的电送给汽车。云层飘过或天色渐晚时，它会降低功率或暂停充电，等阳光恢复后再继续。
+
+你可以选择三种模式：仅用余电；余电加上由电网补充的最低功率；急需用车时，电网与光伏同时供电。
+
+连接时，逆变器的 Pocket WiFi V2 和 Trydan 必须处于同一个 Wi-Fi 网络，并且固件都已更新。充电桩无法管理家用电池。开始之前，请先向 V2C 客服确认你的 SolaX 型号是否兼容。"""
 
 [[news]]
 id = "blog-171866"
@@ -581,77 +646,142 @@ platforms = ["android", "ios"]
 title = "V2C Assistant: manage your charger by chatting"
 body = "Ask an AI to create a charging profile, set the power or schedule a time slot. It's in the V2C Cloud app and on the website."
 image_alt = "V2C Assistant chat creating a charging profile with grid and solar power"
+summary = """V2C Assistant answers your questions about the charger, such as why it isn't charging right now. You'll find it on the V2C website and in V2C Cloud, and you don't need to sign up to ask.
+
+If you link your free V2C Cloud account, it can also act on the charger. You can ask it to create a charging profile, set your contracted power or schedule charging between 11 pm and 6 am.
+
+Already using Claude, ChatGPT, Gemini or Grok? With V2C MCP you can do the same from that conversation. You authorise the access, the AI never sees your password, and you can revoke permission at any time."""
 
 [news.text.es]
 title = "V2C Assistant: gestiona tu cargador chateando"
 body = "Pide a una IA que cree un perfil de carga, ajuste la potencia o programe un horario. Está en la app V2C Cloud y en la web."
 image_alt = "Chat de V2C Assistant creando un perfil de carga con red y energía solar"
+summary = """V2C Assistant resuelve tus dudas sobre el cargador, por ejemplo por qué no está cargando en este momento. Lo tienes en la web de V2C y en V2C Cloud, y para preguntar no hace falta registrarse.
+
+Si vinculas tu cuenta gratuita de V2C Cloud, también actúa sobre el cargador. Puedes pedirle que cree un perfil de carga, que configure la potencia contratada o que programe la carga entre las 23:00 y las 06:00.
+
+¿Ya usas Claude, ChatGPT, Gemini o Grok? Con V2C MCP puedes hacer lo mismo desde esa conversación. Tú autorizas el acceso, la IA nunca ve tu contraseña y puedes revocar el permiso cuando quieras."""
 link = "https://v2charge.com/es/v2c-assistant-mcp-lanzamiento/"
 
 [news.text.it]
 title = "V2C Assistant: gestisci il caricatore in chat"
 body = "Chiedi a un'IA di creare un profilo di ricarica, regolare la potenza o programmare un orario. È nell'app V2C Cloud e sul sito."
 image_alt = "Chat di V2C Assistant che crea un profilo di ricarica con rete e fotovoltaico"
+summary = """V2C Assistant risponde alle tue domande sul caricatore, per esempio perché in questo momento non sta ricaricando. Lo trovi sul sito V2C e in V2C Cloud, e per fare domande non serve registrarsi.
+
+Se colleghi il tuo account gratuito V2C Cloud, può anche agire sul caricatore. Puoi chiedergli di creare un profilo di ricarica, di impostare la potenza contrattuale o di programmare la ricarica dalle 23:00 alle 06:00.
+
+Usi già Claude, ChatGPT, Gemini o Grok? Con V2C MCP puoi fare le stesse cose da quella conversazione. Sei tu ad autorizzare l'accesso, l'IA non vede mai la tua password e puoi revocare il permesso quando vuoi."""
 link = "https://v2charge.com/it/v2c-lancia-un-assistente-ia-e-mcp-per-gestire-il-tuo-caricatore/"
 
 [news.text.de]
 title = "V2C Assistant: Steuere deine Wallbox per Chat"
 body = "Lass eine KI ein Ladeprofil erstellen, die Leistung einstellen oder ein Zeitfenster planen. In der V2C-Cloud-App und auf der Website."
 image_alt = "Chat mit V2C Assistant, in dem ein Ladeprofil mit Netz- und Solarstrom erstellt wird"
+summary = """V2C Assistant beantwortet deine Fragen zur Wallbox, zum Beispiel warum sie gerade nicht lädt. Du findest ihn auf der V2C-Website und in V2C Cloud, und zum Fragen brauchst du keine Registrierung.
+
+Verknüpfst du dein kostenloses V2C-Cloud-Konto, kann er die Wallbox auch steuern. Bitte ihn zum Beispiel, ein Ladeprofil anzulegen, die vereinbarte Leistung einzustellen oder das Laden von 23:00 bis 06:00 Uhr zu planen.
+
+Du nutzt schon Claude, ChatGPT, Gemini oder Grok? Mit V2C MCP geht dasselbe direkt in diesem Chat. Du gibst den Zugriff frei, die KI sieht dein Passwort nie, und du kannst die Freigabe jederzeit widerrufen."""
 link = "https://v2charge.com/de/v2c-mcp-assistent/"
 
 [news.text.fr]
 title = "V2C Assistant : gère ta borne en discutant"
 body = "Demande à une IA de créer un profil de recharge, de régler la puissance ou de programmer un créneau. Dans l'app V2C Cloud et sur le site."
 image_alt = "Conversation avec V2C Assistant, qui crée un profil de recharge avec l'électricité du réseau et le solaire"
+summary = """V2C Assistant répond à tes questions sur la borne, par exemple pourquoi elle ne recharge pas en ce moment. Tu le trouves sur le site de V2C et dans V2C Cloud, et tu peux poser tes questions sans t'inscrire.
+
+Si tu associes ton compte V2C Cloud gratuit, il peut aussi agir sur la borne. Tu peux lui demander de créer un profil de recharge, de régler la puissance souscrite ou de programmer la recharge de 23 h à 6 h.
+
+Tu utilises déjà Claude, ChatGPT, Gemini ou Grok ? Avec V2C MCP, tu peux faire la même chose depuis cette conversation. C'est toi qui autorises l'accès, l'IA ne voit jamais ton mot de passe et tu peux retirer l'autorisation à tout moment."""
 link = "https://v2charge.com/fr/v2c-lance-un-assistant-ia-et-mcp-pour-gerer-votre-chargeur-2/"
 
 [news.text.pt]
 title = "V2C Assistant: gere o teu carregador numa conversa"
 body = "Pede a uma IA que crie um perfil de carregamento, ajuste a potência ou agende um horário. Está na app V2C Cloud e no site."
 image_alt = "Chat do V2C Assistant a criar um perfil de carregamento com energia da rede e solar"
+summary = """O V2C Assistant responde às tuas dúvidas sobre o carregador, por exemplo, porque é que não está a carregar neste momento. Está no site da V2C e na V2C Cloud, e não é preciso registo para fazer perguntas.
+
+Se associares a tua conta gratuita da V2C Cloud, também pode atuar no carregador. Podes pedir-lhe que crie um perfil de carregamento, que configure a potência contratada ou que programe o carregamento entre as 23:00 e as 06:00.
+
+Já usas o Claude, o ChatGPT, o Gemini ou o Grok? Com o V2C MCP podes fazer o mesmo a partir dessa conversa. És tu que autorizas o acesso, a IA nunca vê a tua palavra-passe e podes revogar a autorização quando quiseres."""
 link = "https://v2charge.com/pt-pt/v2c-lanca-um-assistente-de-ia-e-mcp-para-gerenciar-seu-carregador/"
 
 [news.text.ca]
 title = "V2C Assistant: gestiona el carregador xatejant"
 body = "Demana a una IA que creï un perfil de càrrega, ajusti la potència o programi una franja horària. És a l'app V2C Cloud i al web."
 image_alt = "Xat de V2C Assistant creant un perfil de càrrega amb xarxa i energia solar"
+summary = """V2C Assistant resol els teus dubtes sobre el carregador, per exemple per què no està carregant en aquest moment. El tens al web de V2C i a V2C Cloud, i per preguntar no cal registrar-se.
+
+Si vincules el teu compte gratuït de V2C Cloud, també actua sobre el carregador. Li pots demanar que creï un perfil de càrrega, que configuri la potència contractada o que programi la càrrega entre les 23:00 i les 06:00.
+
+Ja fas servir Claude, ChatGPT, Gemini o Grok? Amb V2C MCP pots fer el mateix des d'aquesta mateixa conversa. Tu autoritzes l'accés, la IA no veu mai la teva contrasenya i pots revocar el permís quan vulguis."""
 link = "https://v2charge.com/ca/v2c-llanca-un-assistent-d-ia-i-mcp-per-gestionar-el-teu-carregador/"
 
 [news.text.eu]
 title = "V2C Assistant: kudeatu kargagailua txateatuz"
 body = "Eskatu AA bati karga-profil bat sortzeko, potentzia doitzeko edo ordutegi bat programatzeko. V2C Cloud aplikazioan eta webgunean dago."
 image_alt = "V2C Assistant txata, sareko eta eguzkiko energiarekin karga-profil bat sortzen"
+summary = """V2C Assistantek kargagailuari buruzko zalantzak argitzen dizkizu, adibidez, une honetan zergatik ez den kargatzen ari. V2Cren webgunean eta V2C Clouden dago, eta galdetzeko ez da erregistratu behar.
+
+Zure doako V2C Cloud kontua lotzen baduzu, kargagailuan ere ekintzak egin ditzake. Eska diezaiokezu karga-profil bat sortzeko, kontratatutako potentzia konfiguratzeko edo karga 23:00etatik 06:00etara programatzeko.
+
+Claude, ChatGPT, Gemini edo Grok erabiltzen duzu dagoeneko? V2C MCPrekin gauza bera egin dezakezu elkarrizketa horretatik bertatik. Zuk baimentzen duzu sarbidea, AAk ez du inoiz zure pasahitza ikusten, eta baimena nahi duzunean ken dezakezu."""
 link = "https://v2charge.com/eu/v2c-k-ia-eta-mcp-laguntzaile-bat-aurkezten-du-zure-kargagailua-kudeatzeko/"
 
 [news.text.nl]
 title = "V2C Assistant: beheer je laadpaal via chat"
 body = "Vraag een AI om een laadprofiel te maken, het vermogen in te stellen of een tijdslot te plannen. In de V2C Cloud-app en op de website."
 image_alt = "Chat met V2C Assistant, die een laadprofiel maakt met netstroom en zonne-energie"
+summary = """V2C Assistant beantwoordt je vragen over de laadpaal, bijvoorbeeld waarom hij nu niet laadt. Je vindt hem op de website van V2C en in V2C Cloud, en je kunt vragen stellen zonder je te registreren.
+
+Koppel je je gratis V2C Cloud-account, dan kan hij de laadpaal ook bedienen. Vraag hem bijvoorbeeld om een laadprofiel te maken, je gecontracteerde vermogen in te stellen of het laden te plannen tussen 23.00 en 06.00 uur.
+
+Gebruik je al Claude, ChatGPT, Gemini of Grok? Met V2C MCP doe je hetzelfde vanuit dat gesprek. Jij geeft toegang, de AI ziet je wachtwoord nooit en je kunt de toestemming altijd intrekken."""
 link = "https://v2charge.com/nl/v2c-lanceert-een-ai-assistent-en-mcp-om-je-lader-te-beheren-2/"
 
 [news.text.pl]
 title = "V2C Assistant: zarządzaj ładowarką na czacie"
 body = "Poproś AI o utworzenie profilu ładowania, ustawienie mocy lub zaplanowanie przedziału czasowego. Działa w aplikacji V2C Cloud i na stronie."
 image_alt = "Czat V2C Assistant tworzący profil ładowania z energią z sieci i ze słońca"
+summary = """V2C Assistant odpowiada na pytania o ładowarkę, na przykład dlaczego w tej chwili nie ładuje. Znajdziesz go na stronie V2C i w V2C Cloud, a pytania możesz zadawać bez rejestracji.
+
+Jeśli połączysz swoje bezpłatne konto V2C Cloud, może też sterować ładowarką. Możesz go poprosić o utworzenie profilu ładowania, ustawienie mocy umownej albo zaplanowanie ładowania między 23:00 a 6:00.
+
+Używasz już Claude, ChatGPT, Gemini lub Grok? Dzięki V2C MCP zrobisz to samo w tej rozmowie. To ty udzielasz dostępu, AI nigdy nie widzi twojego hasła, a zgodę możesz cofnąć w każdej chwili."""
 link = "https://v2charge.com/pl/v2c-wprowadza-asystenta-ai-i-mcp-do-zarzadzania-twoja-ladowarka/"
 
 [news.text.lt]
 title = "V2C Assistant: valdyk įkroviklį pokalbiu"
 body = "Paprašyk DI sukurti įkrovimo profilį, nustatyti galią ar suplanuoti laiko intervalą. Jį rasi V2C Cloud programėlėje ir svetainėje."
 image_alt = "V2C Assistant pokalbis kuria įkrovimo profilį su tinklo ir saulės energija"
+summary = """V2C Assistant atsako į klausimus apie įkroviklį, pavyzdžiui, kodėl jis šiuo metu neįkrauna. Jį rasi V2C svetainėje ir V2C Cloud, o klausti gali neužsiregistravęs.
+
+Susiejus nemokamą V2C Cloud paskyrą, jis gali ir valdyti įkroviklį. Paprašyk sukurti įkrovimo profilį, nustatyti sutartinę galią arba suplanuoti įkrovimą nuo 23:00 iki 06:00.
+
+Jau naudojiesi Claude, ChatGPT, Gemini ar Grok? Su V2C MCP tą patį gali atlikti tame pačiame pokalbyje. Prieigą suteiki tu, DI niekada nemato tavo slaptažodžio, o leidimą gali bet kada atšaukti."""
 link = "https://v2charge.com/lt/v2c-pristato-ai-asistenta-ir-mcp-kad-valdytumete-savo-ikrovikli/"
 
 [news.text.cs]
 title = "V2C Assistant: ovládej nabíječku v chatu"
 body = "Požádej AI, ať vytvoří nabíjecí profil, nastaví výkon nebo naplánuje časové okno. Najdeš ho v aplikaci V2C Cloud a na webu."
 image_alt = "Chat V2C Assistant vytváří nabíjecí profil se sítí a solární energií"
+summary = """V2C Assistant odpovídá na dotazy k nabíječce, třeba proč právě nenabíjí. Najdeš ho na webu V2C a ve V2C Cloud a ptát se můžeš bez registrace.
+
+Když propojíš svůj bezplatný účet V2C Cloud, může nabíječku i ovládat. Požádej ho třeba, ať vytvoří nabíjecí profil, nastaví sjednaný příkon nebo naplánuje nabíjení od 23:00 do 6:00.
+
+Už používáš Claude, ChatGPT, Gemini nebo Grok? S V2C MCP zvládneš totéž přímo v této konverzaci. Přístup povoluješ ty, AI nikdy nevidí tvoje heslo a oprávnění můžeš kdykoli odvolat."""
 link = "https://v2charge.com/cs/v2c-spousti-asistenta-ai-a-mcp-pro-spravu-vasi-nabijecky/"
 
 [news.text.zh]
 title = "V2C Assistant：聊天即可管理充电桩"
 body = "让 AI 帮你创建充电方案、设置功率或安排充电时段。可在 V2C Cloud 应用和网站上使用。"
 image_alt = "V2C Assistant 对话界面正在创建使用电网和光伏电力的充电方案"
+summary = """V2C Assistant 可以解答有关充电桩的问题，例如为什么现在没有在充电。你可以在 V2C 网站和 V2C Cloud 中找到它，无需注册即可提问。
+
+关联免费的 V2C Cloud 账户后，它还能直接操作充电桩。你可以让它创建充电方案、设置合同功率，或把充电安排在 23:00 到 06:00 之间。
+
+已经在用 Claude、ChatGPT、Gemini 或 Grok？通过 V2C MCP，你可以在同一个对话里完成这些操作。访问由你授权，AI 永远看不到你的密码，你也可以随时撤销授权。"""
 
 [[news]]
 id = "wp-it-446226"
@@ -1142,3 +1272,298 @@ link = "https://v2charge.com/cs/systemy-ukladani-energie-v-bateriich-bess-co-to-
 title = "Oasys：面向企业的 V2C 电池储能"
 body = "最多可储存 100 kWh，在电价较高时使用。可接入最高 65 kWp 的光伏，并通过 V2C Cloud 监控。"
 image_alt = "工业仓库中的 Oasys 电池柜"
+
+[[news]]
+id = "wp-es-467536"
+image = "wp-es-467536.webp"
+link = "https://v2charge.com/iso-15118-20-afir-guide/"
+priority = 50
+starts_at = "2026-12-09T13:29:33Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "ISO 15118-20: what changes for chargers in 2027"
+body = "From 1 January 2027, new or replaced chargers in the EU must meet ISO 15118-20. If yours is already installed, nothing changes."
+image_alt = "Trydan charging an electric car outside a modern house at dusk"
+
+[news.text.es]
+title = "ISO 15118-20: qué cambia en los cargadores en 2027"
+body = "Desde el 1 de enero de 2027, los cargadores nuevos o sustituidos en la UE deben cumplir la ISO 15118-20. El que ya tienes sigue valiendo."
+image_alt = "Trydan cargando un coche eléctrico frente a una casa moderna al atardecer"
+link = "https://v2charge.com/es/guia-iso-15118-20-afir/"
+
+[news.text.it]
+title = "ISO 15118-20: cosa cambia per i caricatori dal 2027"
+body = "Dal 1° gennaio 2027 i caricatori nuovi o sostituiti nell'UE devono rispettare la ISO 15118-20. Quello già installato resta valido."
+image_alt = "Trydan che ricarica un'auto elettrica davanti a una casa moderna al tramonto"
+link = "https://v2charge.com/it/guida-iso-15118-20-afir/"
+
+[news.text.de]
+title = "ISO 15118-20: Was sich 2027 für Wallboxen ändert"
+body = "Ab 1. Januar 2027 müssen neue oder ersetzte Wallboxen in der EU die ISO 15118-20 erfüllen. Ist deine schon installiert, ändert sich nichts."
+image_alt = "Trydan lädt in der Abenddämmerung ein Elektroauto vor einem modernen Haus"
+link = "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/"
+
+[news.text.fr]
+title = "ISO 15118-20 : ce qui change pour les bornes en 2027"
+body = "Dès le 1er janvier 2027, les bornes neuves ou remplacées dans l'UE doivent suivre l'ISO 15118-20. Si la tienne est posée, rien ne change."
+image_alt = "Trydan rechargeant une voiture électrique devant une maison moderne au crépuscule"
+link = "https://v2charge.com/fr/guide-iso-15118-20-afir/"
+
+[news.text.pt]
+title = "ISO 15118-20: o que muda nos carregadores em 2027"
+body = "A partir de 1 de janeiro de 2027, carregadores novos ou substituídos na UE têm de cumprir a ISO 15118-20. Se o teu já existe, nada muda."
+image_alt = "Trydan a carregar um carro elétrico em frente a uma casa moderna ao entardecer"
+link = "https://v2charge.com/pt-pt/guia-iso-15118-20-afir/"
+
+[news.text.ca]
+title = "ISO 15118-20: què canvia per als carregadors el 2027"
+body = "Des de l'1 de gener de 2027, a la UE els carregadors nous o substituïts han de complir la ISO 15118-20. Si ja tens el teu, no canvia res."
+image_alt = "Trydan carregant un cotxe elèctric davant d'una casa moderna al capvespre"
+link = "https://v2charge.com/ca/guia-iso-15118-20-afir/"
+
+[news.text.eu]
+title = "ISO 15118-20: zer aldatzen da kargagailuetan 2027an"
+body = "2027ko urtarrilaren 1etik, EBn kargagailu berriek edo ordezkatuek ISO 15118-20 bete behar dute. Zurea jarrita badago, ez da ezer aldatzen."
+image_alt = "Trydan auto elektriko bat kargatzen, etxe moderno baten aurrean ilunabarrean"
+link = "https://v2charge.com/eu/iso-15118-20-afir-gida/"
+
+[news.text.nl]
+title = "ISO 15118-20: wat er in 2027 verandert voor laadpalen"
+body = "Vanaf 1 januari 2027 moeten nieuwe of vervangen laadpalen in de EU voldoen aan ISO 15118-20. Staat de jouwe er al, dan verandert er niets."
+image_alt = "Trydan laadt een elektrische auto op bij een modern huis in de schemering"
+link = "https://v2charge.com/nl/afir-iso-15118-20-laadpalen-2027/"
+
+[news.text.pl]
+title = "ISO 15118-20: co się zmieni w ładowarkach w 2027 roku"
+body = "Od 1 stycznia 2027 r. nowe lub wymieniane ładowarki w UE muszą spełniać normę ISO 15118-20. Jeśli twoja już działa, nic się nie zmienia."
+image_alt = "Trydan ładuje samochód elektryczny przed nowoczesnym domem o zmierzchu"
+link = "https://v2charge.com/pl/iso-15118-20-afir-wymagania-2027/"
+
+[news.text.lt]
+title = "ISO 15118-20: kas keičiasi įkrovikliams 2027 m."
+body = "Nuo 2027 m. sausio 1 d. nauji ar pakeisti įkrovikliai ES turi atitikti ISO 15118-20. Jei tavo įkroviklis jau įrengtas, niekas nesikeičia."
+image_alt = "Trydan įkrauna elektromobilį prie modernaus namo sutemus"
+link = "https://v2charge.com/lt/iso-15118-20-afir-reikalavimai-2027/"
+
+[news.text.cs]
+title = "ISO 15118-20: co se v roce 2027 mění u nabíječek"
+body = "Od 1. ledna 2027 musí nové nebo vyměněné nabíječky v EU splňovat ISO 15118-20. Pokud tu svou už máš nainstalovanou, nic se nemění."
+image_alt = "Trydan nabíjí elektromobil před moderním domem za soumraku"
+link = "https://v2charge.com/cs/iso-15118-20-afir-nabijecky-2027/"
+
+[news.text.zh]
+title = "ISO 15118-20：2027 年充电桩有哪些变化"
+body = "自 2027 年 1 月 1 日起，欧盟境内新装或更换的充电桩必须符合 ISO 15118-20。已安装的充电桩不受影响。"
+image_alt = "黄昏时分，Trydan 在现代住宅外为电动汽车充电"
+
+[[news]]
+id = "wp-es-477784"
+image = "wp-es-477784.webp"
+link = "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/"
+priority = 50
+starts_at = "2026-12-14T14:49:39Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "How to pick the cheapest charging tariff"
+body = "Charging 100 km at home can cost almost thirty times more at peak hours than overnight. It depends on your tariff and when you charge."
+image_alt = "A person charges a white electric car in front of some houses while looking at their phone."
+summary = """The best tariff is the one with the cheapest kWh during the hours you charge. Compare that price, the power charge, the fixed fee and any minimum contract term.
+
+In Spain, on the 2.0TD tariff, off-peak hours run from midnight to 8 am on weekdays and all day on weekends and national holidays. To drive 100 km (about 15 kWh), the regulated grid charges come to about €0.05 off-peak and €1.46 at peak. Energy, the supplier's margin and taxes are added on top.
+
+With Trydan you can schedule off-peak charging in the V2C Cloud app and turn on dynamic power control to stay within your contracted power."""
+
+[news.text.es]
+title = "Cómo elegir la tarifa más barata para cargar"
+body = "Cargar 100 km en casa puede costar casi treinta veces más en hora punta que en valle. Todo depende de la tarifa y de cuándo cargas."
+image_alt = "Una persona carga un coche eléctrico blanco delante de unas casas mientras mira el móvil."
+summary = """La mejor tarifa es la que tiene el kWh más barato en las horas en que cargas. Compara ese precio, el término de potencia, la cuota fija y la permanencia.
+
+En España, con la tarifa 2.0TD, las horas valle van de 0 a 8 h entre semana y duran todo el día los fines de semana y festivos nacionales. Para recorrer 100 km (unos 15 kWh), los peajes y cargos suman unos 0,05 € en valle y 1,46 € en punta. A eso se añaden la energía, el margen de la comercializadora y los impuestos.
+
+Con Trydan puedes programar la carga en horas valle desde la app V2C Cloud y activar el control dinámico de potencia para no superar la potencia contratada."""
+
+[news.text.it]
+title = "Come scegliere la tariffa più conveniente"
+body = "Ricaricare 100 km a casa può costare quasi trenta volte di più nelle ore di punta rispetto alla notte. Scegli bene la tariffa e l'orario."
+image_alt = "Una persona ricarica un'auto elettrica bianca davanti ad alcune case mentre guarda il telefono."
+summary = """La tariffa migliore è quella con il kWh più economico nelle ore in cui ricarichi. Confronta questo prezzo, la quota potenza, la quota fissa e gli eventuali vincoli di durata.
+
+In Spagna, con la tariffa 2.0TD, la fascia più economica va da mezzanotte alle 8 nei giorni feriali e dura tutto il giorno nei fine settimana e nelle festività nazionali. Per percorrere 100 km (circa 15 kWh), gli oneri regolati sono di circa 0,05 € in questa fascia e 1,46 € nelle ore di punta. A questi si aggiungono l'energia, il margine del fornitore e le imposte.
+
+Con Trydan puoi programmare la ricarica nelle ore più economiche dall'app V2C Cloud e attivare il controllo di potenza dinamico, così resti entro la potenza contrattuale."""
+
+[news.text.de]
+title = "Den günstigsten Stromtarif zum Laden finden"
+body = "Zu Hause 100 km zu laden kann zur Spitzenzeit fast dreißigmal so teuer sein wie nachts. Entscheidend sind Tarif und Ladezeitpunkt."
+image_alt = "Eine Person lädt ein weißes Elektroauto vor Häusern und schaut dabei auf ihr Smartphone."
+summary = """Am besten ist der Tarif mit dem günstigsten kWh-Preis in den Stunden, in denen du lädst. Vergleiche diesen Preis, den Leistungspreis, die Grundgebühr und die Vertragslaufzeit.
+
+In Spanien gilt beim Tarif 2.0TD die günstigste Zeit montags bis freitags von 0 bis 8 Uhr sowie ganztägig an Wochenenden und nationalen Feiertagen. Für 100 km (rund 15 kWh) betragen die regulierten Netzentgelte und Abgaben dann etwa 0,05 €, zur Spitzenzeit 1,46 €. Dazu kommen Energie, Marge des Anbieters und Steuern.
+
+Mit Trydan planst du das Laden in der V2C-Cloud-App für die günstigen Stunden und aktivierst die dynamische Leistungssteuerung, damit du die vereinbarte Leistung nicht überschreitest."""
+
+[news.text.fr]
+title = "Choisir le tarif le moins cher pour recharger"
+body = "Recharger 100 km chez toi peut coûter presque trente fois plus cher aux heures pleines que la nuit. Tout dépend de ton tarif et de l'heure."
+image_alt = "Une personne recharge une voiture électrique blanche devant des maisons en regardant son téléphone."
+summary = """Le meilleur tarif est celui dont le kWh est le moins cher aux heures où tu recharges. Compare ce prix, la part liée à la puissance, l'abonnement et la durée d'engagement.
+
+En Espagne, avec le tarif 2.0TD, les heures creuses vont de 0 h à 8 h en semaine et durent toute la journée les week-ends et jours fériés nationaux. Pour parcourir 100 km (environ 15 kWh), les coûts réglementés s'élèvent à environ 0,05 € en heures creuses et 1,46 € en heures de pointe. S'y ajoutent l'énergie, la marge du fournisseur et les taxes.
+
+Avec Trydan, tu peux programmer la recharge en heures creuses depuis l'app V2C Cloud et activer le contrôle dynamique de puissance pour ne pas dépasser la puissance souscrite."""
+
+[news.text.pt]
+title = "Como escolher a tarifa mais barata para carregar"
+body = "Carregar 100 km em casa pode custar quase trinta vezes mais nas horas de ponta do que de madrugada. Tudo depende da tarifa e da hora."
+image_alt = "Uma pessoa carrega um carro elétrico branco em frente a umas casas enquanto olha para o telemóvel."
+summary = """A melhor tarifa é a que tem o kWh mais barato nas horas em que carregas. Compara esse preço, o termo de potência, a quota fixa e a fidelização.
+
+Em Espanha, com a tarifa 2.0TD, as horas de vazio vão das 0h às 8h nos dias úteis e duram todo o dia aos fins de semana e feriados nacionais. Para percorrer 100 km (cerca de 15 kWh), os custos regulados somam cerca de 0,05 € em vazio e 1,46 € em ponta. A isto juntam-se a energia, a margem do comercializador e os impostos.
+
+Com o Trydan, podes programar o carregamento para as horas de vazio na app V2C Cloud e ativar o controlo dinâmico de potência para não ultrapassar a potência contratada."""
+
+[news.text.ca]
+title = "Com triar la tarifa més barata per carregar"
+body = "Carregar 100 km a casa pot costar gairebé trenta vegades més en hora punta que de nit. Tot depèn de la tarifa i de quan carregues."
+image_alt = "Una persona carrega un cotxe elèctric blanc davant d'unes cases mentre mira el mòbil."
+summary = """La millor tarifa és la que té el kWh més barat a les hores en què carregues. Compara aquest preu, el terme de potència, la quota fixa i la permanència.
+
+A Espanya, amb la tarifa 2.0TD, les hores vall van de 0 a 8 h entre setmana i duren tot el dia els caps de setmana i festius nacionals. Per recórrer 100 km (uns 15 kWh), els peatges i càrrecs sumen uns 0,05 € en hora vall i 1,46 € en hora punta. A això s'hi afegeixen l'energia, el marge de la comercialitzadora i els impostos.
+
+Amb Trydan pots programar la càrrega en hores vall des de l'app V2C Cloud i activar el control dinàmic de potència per no superar la potència contractada."""
+
+[news.text.eu]
+title = "Kargatzeko tarifarik merkeena nola aukeratu"
+body = "Etxean 100 km kargatzea puntako orduetan gauez baino ia hogeita hamar aldiz garestiagoa izan daiteke. Tarifak eta orduak egiten dute aldea."
+image_alt = "Pertsona bat auto elektriko zuri bat kargatzen ari da etxeen aurrean, mugikorrari begira."
+summary = """Tarifarik onena kargatzen duzun orduetan kWh-rik merkeena duena da. Alderatu prezio hori, potentzia-terminoa, kuota finkoa eta kontratuaren gutxieneko iraupena.
+
+Espainian, 2.0TD tarifarekin, haran-orduak 0:00etatik 8:00etara dira astegunetan, eta egun osoan asteburuetan eta jaiegun nazionaletan. 100 km egiteko (15 kWh inguru), kostu arautuak 0,05 € inguru dira haran-orduetan eta 1,46 € puntako orduetan. Horri energia, merkaturatzailearen marjina eta zergak gehitu behar zaizkio.
+
+Trydanekin karga haran-orduetarako programa dezakezu V2C Cloud aplikazioan, eta potentziaren kontrol dinamikoa aktibatu, kontratatutako potentzia ez gainditzeko."""
+
+[news.text.nl]
+title = "Het goedkoopste tarief kiezen om te laden"
+body = "Thuis 100 km laden kan in de piekuren bijna dertig keer duurder zijn dan 's nachts. Het hangt af van je tarief en je laadmoment."
+image_alt = "Iemand laadt een witte elektrische auto op voor een paar huizen en kijkt ondertussen op de telefoon."
+summary = """Het beste tarief is het tarief met de laagste kWh-prijs op de uren dat je laadt. Vergelijk die prijs, de vermogenskosten, het vaste bedrag en de looptijd van het contract.
+
+In Spanje lopen de daluren bij het tarief 2.0TD doordeweeks van 0 tot 8 uur, en gelden ze in het weekend en op nationale feestdagen de hele dag. Voor 100 km (ongeveer 15 kWh) bedragen de gereguleerde kosten zo'n € 0,05 in de daluren en € 1,46 in de piekuren. Daar komen de energie, de marge van de leverancier en belastingen bij.
+
+Met Trydan plan je het laden in de daluren via de V2C Cloud-app en zet je de dynamische vermogensregeling aan, zodat je binnen je gecontracteerde vermogen blijft."""
+
+[news.text.pl]
+title = "Jak wybrać najtańszą taryfę do ładowania"
+body = "Ładowanie 100 km w domu może w szczycie kosztować prawie trzydzieści razy więcej niż nocą. Liczy się taryfa i pora ładowania."
+image_alt = "Osoba ładuje biały samochód elektryczny przed domami i patrzy w telefon."
+summary = """Najlepsza taryfa to ta, w której kWh jest najtańsza w godzinach, gdy ładujesz. Porównaj tę cenę, opłatę za moc, opłatę stałą i okres zobowiązania.
+
+W Hiszpanii w taryfie 2.0TD najtańsze godziny trwają od 0 do 8 w dni robocze oraz całą dobę w weekendy i święta państwowe. W przeliczeniu na 100 km (około 15 kWh) opłaty regulowane wynoszą wtedy około 0,05 €, a w szczycie 1,46 €. Do tego dochodzą energia, marża sprzedawcy i podatki.
+
+Z Trydanem zaplanujesz ładowanie w tańszych godzinach w aplikacji V2C Cloud i włączysz dynamiczną kontrolę mocy, żeby nie przekroczyć mocy umownej."""
+
+[news.text.lt]
+title = "Kaip išsirinkti pigiausią elektros tarifą"
+body = "Namuose įkrauti 100 km piko metu gali kainuoti beveik trisdešimt kartų daugiau nei naktį. Viskas priklauso nuo tarifo ir įkrovimo laiko."
+image_alt = "Žmogus įkrauna baltą elektromobilį prie namų ir žiūri į telefoną."
+summary = """Geriausias tarifas yra tas, kurio kWh pigiausia tomis valandomis, kai įkrauni. Palygink šią kainą, mokestį už galią, pastovųjį mokestį ir sutarties trukmę.
+
+Ispanijoje pagal 2.0TD tarifą pigiausios valandos darbo dienomis yra nuo 0 iki 8 val., o savaitgaliais ir per nacionalines šventes – visą parą. Nuvažiavus 100 km (apie 15 kWh), reguliuojami mokesčiai tada sudaro apie 0,05 €, o piko metu – 1,46 €. Prie jų prisideda energija, tiekėjo marža ir mokesčiai valstybei.
+
+Su Trydan gali suplanuoti įkrovimą pigiausiomis valandomis V2C Cloud programėlėje ir įjungti dinaminį galios valdymą, kad neviršytum sutartinės galios."""
+
+[news.text.cs]
+title = "Jak vybrat nejlevnější tarif pro nabíjení"
+body = "Nabití 100 km doma může ve špičce stát skoro třicetkrát víc než v noci. Záleží na tarifu a na tom, kdy nabíjíš."
+image_alt = "Člověk nabíjí bílý elektromobil před domy a dívá se do telefonu."
+summary = """Nejlepší tarif je ten, který má nejlevnější kWh v hodinách, kdy nabíjíš. Porovnej tuto cenu, platbu za příkon, stálý poplatek a délku závazku.
+
+Ve Španělsku platí u tarifu 2.0TD nejlevnější hodiny v pracovní dny od 0 do 8 h a o víkendech a státních svátcích celý den. Při ujetí 100 km (asi 15 kWh) vyjdou regulované poplatky zhruba na 0,05 €, ve špičce na 1,46 €. K tomu se přičítá energie, marže dodavatele a daně.
+
+S Trydanem si v aplikaci V2C Cloud naplánuješ nabíjení na levnější hodiny a zapneš dynamické řízení výkonu, abys nepřekročil sjednaný příkon."""
+
+[news.text.zh]
+title = "如何挑选最便宜的充电电价"
+body = "在家充 100 公里的电，高峰时段可能比深夜贵近三十倍。关键在于选哪种电价、什么时候充电。"
+image_alt = "一个人在几栋房子前给白色电动汽车充电，一边看着手机。"
+summary = """最合适的电价，是在你充电的时段里每度电最便宜的那一种。请比较这个单价、容量费、固定费用和合约期限。
+
+在西班牙，采用 2.0TD 电价时，低谷时段为工作日 0 点到 8 点，周末和全国性节假日则全天适用。行驶 100 公里（约 15 kWh），受监管的电网费用在低谷时段约为 0.05 欧元，高峰时段约为 1.46 欧元。此外还要加上电能费用、售电公司的利润和税费。
+
+使用 Trydan，你可以在 V2C Cloud 应用中把充电安排在低谷时段，并开启动态功率控制，避免超出合同功率。"""
+
+[[news]]
+id = "wp-es-477754"
+image = "wp-es-477754.webp"
+link = "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/"
+priority = 50
+starts_at = "2026-12-14T14:44:15Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Deye inverter and Trydan: charge with solar surplus"
+body = "With a Deye or Turbo Energy inverter, Trydan and Trydan Pro charge your car with solar surplus without touching the home battery."
+image_alt = "Open garage with solar panels on the roof and a blue car parked inside, next to tools and potted plants."
+
+[news.text.es]
+title = "Inversor Deye y Trydan: carga con excedentes solares"
+body = "Con un inversor Deye o Turbo Energy, Trydan y Trydan Pro cargan el coche con los excedentes solares sin tocar la batería de casa."
+image_alt = "Garaje abierto con placas solares en el tejado y un coche azul aparcado dentro, junto a herramientas y plantas."
+
+[news.text.it]
+title = "Inverter Deye e Trydan: ricarica con l'energia solare"
+body = "Con un inverter Deye o Turbo Energy, Trydan e Trydan Pro ricaricano l'auto con le eccedenze solari senza intaccare la batteria di casa."
+image_alt = "Garage aperto con pannelli solari sul tetto e un'auto blu parcheggiata all'interno, accanto ad attrezzi e piante."
+
+[news.text.de]
+title = "Deye-Wechselrichter und Trydan: mit Solarstrom laden"
+body = "Mit einem Deye- oder Turbo-Energy-Wechselrichter laden Trydan und Trydan Pro dein Auto mit Solarüberschuss, ohne den Hausakku anzutasten."
+image_alt = "Offene Garage mit Solarmodulen auf dem Dach und einem blauen Auto darin, daneben Werkzeug und Topfpflanzen."
+
+[news.text.fr]
+title = "Onduleur Deye et Trydan : recharge à l'énergie solaire"
+body = "Avec un onduleur Deye ou Turbo Energy, Trydan et Trydan Pro chargent ta voiture au surplus solaire sans toucher à la batterie de la maison."
+image_alt = "Garage ouvert, panneaux solaires sur le toit et voiture bleue garée à l'intérieur, près d'outils et de plantes."
+
+[news.text.pt]
+title = "Inversor Deye e Trydan: carregar com energia solar"
+body = "Com um inversor Deye ou Turbo Energy, o Trydan e o Trydan Pro carregam o carro com os excedentes solares sem tocar na bateria de casa."
+image_alt = "Garagem aberta com painéis solares no telhado e um carro azul estacionado lá dentro, junto a ferramentas e plantas."
+
+[news.text.ca]
+title = "Inversor Deye i Trydan: carrega amb excedents solars"
+body = "Amb un inversor Deye o Turbo Energy, el Trydan i el Trydan Pro carreguen el cotxe amb els excedents solars sense tocar la bateria de casa."
+image_alt = "Garatge obert amb plaques solars a la teulada i un cotxe blau aparcat a dins, al costat d'eines i plantes."
+
+[news.text.eu]
+title = "Deye inbertsorea eta Trydan: eguzki-soberakinekin kargatu"
+body = "Deye edo Turbo Energy inbertsorea baduzu, Trydanek eta Trydan Prok eguzki-soberakinekin kargatuko dute autoa, etxeko bateria ukitu gabe."
+image_alt = "Garaje irekia, teilatuan eguzki-plakak eta barruan auto urdin bat aparkatuta, tresnen eta landareen ondoan."
+
+[news.text.nl]
+title = "Deye-omvormer en Trydan: laden op zonne-energie"
+body = "Heb je een Deye- of Turbo Energy-omvormer, dan laden Trydan en Trydan Pro je auto met zonne-overschot zonder de thuisbatterij te gebruiken."
+image_alt = "Open garage met zonnepanelen op het dak en een blauwe auto die erin geparkeerd staat, naast gereedschap en potplanten."
+
+[news.text.pl]
+title = "Falownik Deye i Trydan: ładowanie nadwyżkami solarnymi"
+body = "Jeśli masz falownik Deye lub Turbo Energy, Trydan i Trydan Pro naładują auto nadwyżkami z fotowoltaiki, nie ruszając domowej baterii."
+image_alt = "Otwarty garaż z panelami słonecznymi na dachu i niebieskim autem w środku, obok narzędzi i roślin w doniczkach."
+
+[news.text.lt]
+title = "Deye inverteris ir Trydan: krauk saulės pertekliumi"
+body = "Jei turi Deye arba Turbo Energy inverterį, Trydan ir Trydan Pro įkraus automobilį saulės pertekliumi, neliesdami namų baterijos."
+image_alt = "Atviras garažas su saulės moduliais ant stogo ir mėlynu automobiliu viduje, šalia įrankių ir gėlių vazonų."
+
+[news.text.cs]
+title = "Střídač Deye a Trydan: nabíjení ze solárních přebytků"
+body = "Pokud máš střídač Deye nebo Turbo Energy, Trydan a Trydan Pro nabijí auto solárními přebytky bez zásahu do domácí baterie."
+image_alt = "Otevřená garáž se solárními panely na střeše a modrým autem uvnitř, vedle nářadí a květin v květináčích."
+
+[news.text.zh]
+title = "Deye 逆变器与 Trydan：用光伏余电充电"
+body = "有 Deye 或 Turbo Energy 逆变器，Trydan 和 Trydan Pro 就能用光伏余电给车充电，不动家里的储能电池。"
+image_alt = "敞开式车库，屋顶装有太阳能板，里面停着一辆蓝色汽车，旁边放着工具和盆栽植物。"

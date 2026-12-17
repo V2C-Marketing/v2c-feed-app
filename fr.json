@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T08:00:20Z",
+  "aggiornato": "2026-12-17T11:09:21Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,26 @@
         "linkedin": "La nouvelle version de V2C Payments ajoute des tarifs par groupes d'utilisateurs : gratuit pour les employés, un tarif pour les visiteurs, un autre pour la famille, le tout sur la même borne.\n\nLe nouvel assistant de tarifs permet des prix différents par créneaux horaires et par jours de la semaine. Les emplacements appliquent la bonne taxe sur chaque facture, selon l'adresse de la borne.\n\n95 % de chaque recharge reviennent toujours à qui gère la borne, avec un tableau de bord des revenus et des factures mensuelles en PDF. Tu choisis aussi si chaque borne est publique ou privée.\n\nPour les copropriétés avec un seul compteur, la recharge collective arrive, avec un tarif au kWh et des copropriétaires qui gèrent leur recharge depuis l'application.\n\nGuide complet, étape par étape : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #v2cpayments #rechargeelectrique #mobiliteelectrique #copropriete",
         "facebook": "Avec la nouvelle version de V2C Payments, tu décides qui paie quoi sur ta borne : gratuit pour la famille, un tarif pour les invités. Choisis les créneaux horaires, les jours et le type de tarif en quelques étapes, et 95 % de chaque recharge te reviennent toujours.\nGuide complet sur le blog : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #rechargeelectrique #mobiliteelectrique"
       }
+    },
+    {
+      "id": "wp-es-114842",
+      "titolo": "Quelle puissance pour recharger à la maison",
+      "testo": "Pas besoin d'augmenter la puissance souscrite pour recharger chaque nuit : dès **3,45 kW**, une borne qui répartit l'énergie toute seule évite que le disjoncteur saute.\n\nL'astuce, c'est le contrôle dynamique de puissance : il mesure ce que consomme la maison et ajuste la recharge en temps réel, sans dépasser la puissance souscrite. **Trydan** démarre dès 6 A, soit environ 1,4 kW, et avec le tarif espagnol **2.0TD**, tu peux souscrire plus de puissance en heures creuses qu'en heures pleines. Sur le blog, on explique combien de temps dure la recharge selon la puissance et quand il vaut vraiment la peine de l'augmenter.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/como-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/fr/puissance-rechargervoiture-electrique-maison/",
+      "testo_link": "Lire",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-477784",

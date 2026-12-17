@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T08:00:20Z",
+  "aggiornato": "2026-12-17T11:09:21Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,26 @@
         "linkedin": "A nova versão do V2C Payments acrescenta tarifas por grupos de utilizadores: grátis para funcionários, uma tarifa para visitantes, outra para a família, tudo no mesmo carregador.\n\nO novo assistente de tarifas permite preços diferentes por horário e por dia da semana. As localizações aplicam o imposto correto em cada fatura, consoante a morada do carregador.\n\nContinuas a ficar com 95% de cada recarga, com um painel de receitas e faturas mensais em PDF. Também decides se cada carregador é público ou privado.\n\nPara condomínios com um único contador chega a recarga coletiva, com tarifa por kWh e coproprietários que gerem a sua recarga a partir da app.\n\nGuia completo, passo a passo: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #v2cpayments #mobilidadeeletrica #carregadores #condominios",
         "facebook": "Com a nova versão do V2C Payments decides quem paga o quê no teu carregador: grátis para a família, uma tarifa para visitas. Escolhes horários, dias e tipo de tarifa em poucos passos, e continuas a ficar com 95% de cada recarga.\nGuia completo no blog: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #mobilidadeeletrica #carregadores"
       }
+    },
+    {
+      "id": "wp-es-114842",
+      "titolo": "Que potência contratar para carregar em casa",
+      "testo": "Não é preciso aumentar a potência contratada para carregar todas as noites: com **3,45 kW** ou mais, um carregador que reparte a energia sozinho evita que o disjuntor dispare.\n\nO truque é o controlo dinâmico de potência: mede o que a casa consome e ajusta a carga em tempo real, sem ultrapassar o contratado. O **Trydan** arranca a partir de 6 A, cerca de 1,4 kW, e com a tarifa espanhola **2.0TD** podes contratar mais potência de madrugada do que nas horas de ponta. No blog explicamos quanto tempo demora a carga consoante a potência e quando vale mesmo a pena aumentá-la.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/como-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/pt-pt/que-potencia-precisas-para-carregar-o-teu-carro-eletrico/",
+      "testo_link": "Ler",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-477784",

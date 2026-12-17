@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T08:00:20Z",
+  "aggiornato": "2026-12-17T11:09:22Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,26 @@
         "linkedin": "Die neue Version von V2C Payments bringt Tarife nach Nutzergruppen: kostenlos für Mitarbeiter, ein Tarif für Besucher, ein anderer für die Familie – alles an derselben Ladestation.\n\nDer neue Tarif-Assistent ermöglicht unterschiedliche Preise nach Uhrzeit und Wochentag. Jeder Standort wendet auf jeder Rechnung die passende Steuer an, je nach Adresse der Ladestation.\n\n95 % jeder Ladung bleiben weiterhin bei dir, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Du entscheidest außerdem, ob jede Ladestation öffentlich oder privat ist.\n\nFür Wohnanlagen mit einem einzigen Zähler gibt es jetzt die Gemeinschaftsladung, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten.\n\nVollständige Anleitung, Schritt für Schritt: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #v2cpayments #elektromobilität #ladestation #wohnanlagen",
         "facebook": "Mit der neuen Version von V2C Payments entscheidest du, wer an deiner Ladestation was zahlt: kostenlos für die Familie, ein Tarif für Besuch. Wähle Uhrzeiten, Wochentage und Tarifart in wenigen Schritten – 95 % jeder Ladung bleiben weiterhin bei dir.\nAnleitung im Blog: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #elektromobilität #ladestation"
       }
+    },
+    {
+      "id": "wp-es-114842",
+      "titolo": "Welche Leistung für das Laden zu Hause nötig ist",
+      "testo": "Du musst deine vertraglich vereinbarte Leistung nicht erhöhen, um nachts zu laden: Schon mit **3,45 kW** reicht eine Ladestation, die die Energie selbst verteilt, ohne dass die Sicherung fliegt.\n\nDer Trick ist die dynamische Leistungssteuerung: Sie misst den Hausverbrauch und passt die Ladeleistung laufend an, ohne den Vertrag zu überschreiten. **Trydan** startet schon ab 6 A, also rund 1,4 kW, und mit dem spanischen Tarif **2.0TD** kannst du in den Nachtstunden mehr Leistung vereinbaren als tagsüber. Im Blog erklären wir, wie lange das Laden je nach Leistung dauert und wann sich eine Erhöhung wirklich lohnt.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/como-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/what-power-do-you-need-to-charge-your-electric-car/",
+      "testo_link": "Lesen",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-477784",

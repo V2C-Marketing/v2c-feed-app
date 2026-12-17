@@ -1228,6 +1228,86 @@ body = "自 2027 年 1 月 1 日起，欧盟境内新装或更换的充电桩必
 image_alt = "黄昏时分，Trydan 在现代住宅外为电动汽车充电"
 
 [[news]]
+id = "wp-es-114842"
+image = "wp-es-114842.webp"
+link = "https://v2charge.com/what-power-do-you-need-to-charge-your-electric-car/"
+priority = 50
+starts_at = "2026-12-14T14:51:36Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "What power you need to charge at home"
+body = "With 3,45 kW or more, a charger that shares out the energy on its own keeps the breaker from tripping."
+image_alt = "A person holding a charging connector with a blue cable walks to a white electric car by a house with solar panels."
+
+[news.text.es]
+title = "Qué potencia contratar para cargar en casa"
+body = "Con 3,45 kW o más, un cargador que reparte la energía por su cuenta evita que salte la luz."
+image_alt = "Una persona con un cable de carga azul camina hacia un coche eléctrico blanco junto a una casa con placas solares."
+link = "https://v2charge.com/es/potencia-necesaria-cargar-coche-electrico/"
+
+[news.text.it]
+title = "Quale potenza serve per ricaricare a casa"
+body = "Con 3,45 kW o più, un caricatore che gestisce da solo l'energia evita che salti la corrente. Merito del controllo di potenza dinamico."
+image_alt = "Una persona con un cavo di ricarica blu cammina verso un'auto elettrica bianca accanto a una casa con pannelli solari."
+
+[news.text.de]
+title = "Welche Leistung du fürs Laden zu Hause brauchst"
+body = "Schon mit 3,45 kW reicht eine Wallbox, die die Energie selbst verteilt, ohne dass die Sicherung fliegt."
+image_alt = "Eine Person mit einem Ladestecker und blauem Kabel geht zu einem weißen E-Auto neben einem Haus mit Solaranlage."
+
+[news.text.fr]
+title = "Quelle puissance pour recharger à la maison"
+body = "Dès 3,45 kW, une borne de recharge qui répartit l'énergie toute seule évite que le disjoncteur saute."
+image_alt = "Une personne tient un câble de recharge bleu près d'une voiture électrique blanche et d'une maison à panneaux solaires."
+link = "https://v2charge.com/fr/puissance-rechargervoiture-electrique-maison/"
+
+[news.text.pt]
+title = "Que potência contratar para carregar em casa"
+body = "Com 3,45 kW ou mais, um carregador que reparte a energia sozinho evita que o disjuntor dispare."
+image_alt = "Uma pessoa com um cabo de carregamento azul caminha para um carro elétrico branco junto a uma casa com painéis solares."
+link = "https://v2charge.com/pt-pt/que-potencia-precisas-para-carregar-o-teu-carro-eletrico/"
+
+[news.text.ca]
+title = "Quina potència contractar per carregar a casa"
+body = "Amb 3,45 kW o més, un carregador que reparteix l'energia tot sol evita que salti la llum."
+image_alt = "Una persona amb un cable de càrrega blau camina cap a un cotxe elèctric blanc vora una casa amb plaques solars."
+link = "https://v2charge.com/ca/quina-potencia-necessites-per-carregar-el-teu-cotxe-electric/"
+
+[news.text.eu]
+title = "Zenbat potentzia behar da etxean kargatzeko"
+body = "3,45 kW-ekin nahikoa da: energia bere kabuz banatzen duen kargagailuari esker, ez zaizu argia joango."
+image_alt = "Pertsona bat, karga-kable urdina eskuan, auto elektriko zuri batera doa, eguzki-plakak dituen etxe baten ondoan."
+link = "https://v2charge.com/es/potencia-necesaria-cargar-coche-electrico/"
+
+[news.text.nl]
+title = "Welk vermogen je nodig hebt om thuis te laden"
+body = "Met 3,45 kW of meer voorkomt een laadpaal die de energie zelf verdeelt dat de stoppen doorslaan."
+image_alt = "Iemand met een blauwe laadkabel loopt naar een witte elektrische auto bij een huis met zonnepanelen."
+link = "https://v2charge.com/nl/welke-kracht-heb-je-nodig-om-je-elektrische-auto-op-te-laden/"
+
+[news.text.pl]
+title = "Jaka moc wystarczy do ładowania w domu"
+body = "Przy 3,45 kW ładowarka, która sama rozdziela energię, nie dopuści do wybicia bezpiecznika."
+image_alt = "Osoba z niebieskim kablem do ładowania idzie do białego auta elektrycznego przy domu z panelami słonecznymi."
+
+[news.text.lt]
+title = "Kokios galios reikia automobiliui įkrauti namuose"
+body = "Nuo 3,45 kW pakanka įkroviklio, kuris pats paskirsto energiją, kad nesuveiktų saugiklis."
+image_alt = "Žmogus su mėlynu įkrovimo kabeliu eina prie balto elektromobilio šalia namo su saulės moduliais."
+link = "https://v2charge.com/lt/kiek-galios-reikia-tavo-elektriniam-automobiliui-krauti/"
+
+[news.text.cs]
+title = "Jaký příkon potřebuješ k nabíjení doma"
+body = "Od 3,45 kW stačí nabíječka, která si energii rozdělí sama, a jistič nevypadne."
+image_alt = "Člověk s modrým nabíjecím kabelem jde k bílému elektromobilu u domu se solárními panely."
+
+[news.text.zh]
+title = "在家充电需要多大功率"
+body = "只要 3.45 kW 或以上，充电桩就能自行分配电力，避免跳闸。"
+image_alt = "一个人手持蓝色充电线，走向白色电动汽车，旁边是装有太阳能板的房子。"
+
+[[news]]
 id = "wp-es-477784"
 image = "wp-es-477784.webp"
 link = "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/"

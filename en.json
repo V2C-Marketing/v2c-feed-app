@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T08:00:20Z",
+  "aggiornato": "2026-12-17T11:09:21Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,26 @@
         "linkedin": "The new version of V2C Payments adds tariffs by user group: free for employees, one rate for visitors, another for family, all on the same charger.\n\nThe new tariff wizard lets you set different prices by time slot and by day of the week. Locations apply the correct tax on every invoice, based on the charger's address.\n\nYou still keep 95% of every charge, with a revenue dashboard and monthly PDF invoices. You also decide whether each charger is public or private.\n\nBuildings with a single shared meter now get collective charging, with a per-kWh rate and co-owners who manage their own charging from the app.\n\nFull step-by-step guide: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #v2cpayments #evcharging #emobility #propertymanagement",
         "facebook": "With the new version of V2C Payments, you decide who pays what on your charger: free for family, one rate for guests. Pick time slots, days and tariff type in a few steps, and you still keep 95% of every charge.\nFull guide on the blog: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #evcharging #emobility"
       }
+    },
+    {
+      "id": "wp-es-114842",
+      "titolo": "What power you need to charge your EV at home",
+      "testo": "You don't need to raise your contracted power to charge every night: with **3,45 kW** or more, a charger that shares out the energy on its own stops the breaker from tripping.\n\nThe trick is dynamic power control: it measures what the house is using and adjusts the charge in real time, without exceeding what's contracted. **Trydan** starts from 6 A, around 1,4 kW, and with Spain's **2.0TD** tariff you can contract more power overnight than during peak hours. The blog explains how long charging takes at each power level and when raising it is actually worth it.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/como-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/what-power-do-you-need-to-charge-your-electric-car/",
+      "testo_link": "Read",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-477784",

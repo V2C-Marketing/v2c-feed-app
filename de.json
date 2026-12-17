@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T11:09:22Z",
+  "aggiornato": "2026-12-17T11:37:52Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -63,6 +63,7 @@
       "testo_link": "Lesen",
       "categoria": "Guida",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],
@@ -196,6 +197,7 @@
       "testo_link": "Lesen",
       "categoria": "Novedad V2C",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],
@@ -335,6 +337,7 @@
       "testo_link": "Lesen",
       "categoria": "Energía",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],

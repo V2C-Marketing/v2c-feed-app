@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T11:09:21Z",
+  "aggiornato": "2026-12-17T11:37:52Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -63,6 +63,7 @@
       "testo_link": "Lire",
       "categoria": "Guida",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],
@@ -196,6 +197,7 @@
       "testo_link": "Lire",
       "categoria": "Novedad V2C",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],
@@ -335,6 +337,7 @@
       "testo_link": "Lire",
       "categoria": "Energía",
       "pubblico": [
+        "utente",
         "installatore",
         "azienda"
       ],

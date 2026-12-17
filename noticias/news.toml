@@ -92,7 +92,6 @@ priority = 50
 starts_at = "2026-12-07T08:00:07Z"
 platforms = ["android", "ios"]
 countries = ["IT"]
-audiences = ["business", "installer"]
 
 [news.text.en]
 title = "Installing a home charger: who does it and how long"
@@ -249,7 +248,6 @@ link = "https://v2charge.com/nexo-payment-terminal-installation/"
 priority = 50
 starts_at = "2026-10-28T10:00:23Z"
 platforms = ["android", "ios"]
-audiences = ["business", "installer"]
 
 [news.text.en]
 title = "Nexo: one payment terminal for all your chargers"
@@ -1069,7 +1067,6 @@ link = "https://v2charge.com/energy-storage-systems-in-batteries-bess-what-are-t
 priority = 50
 starts_at = "2026-01-30T14:33:43Z"
 platforms = ["android", "ios"]
-audiences = ["business", "installer"]
 
 [news.text.en]
 title = "Oasys: V2C battery storage for businesses"

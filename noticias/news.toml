@@ -1,6 +1,304 @@
 # Noticias de la App V2C. Generado por genera.py desde la redacción: no editar a mano.
 
 [[news]]
+id = "blog-458483"
+image = "blog-458483.webp"
+link = "https://v2charge.com/new-denka-matelec-2026/"
+priority = 50
+starts_at = "2026-12-07T08:00:03Z"
+platforms = ["android", "ios"]
+audiences = ["business"]
+
+[news.text.en]
+title = "New Denka: the fast charger is 26% more compact"
+body = "It fits in underground car parks and tight spaces. Same power, 20 or 40 kW, with a CCS Combo connector."
+image_alt = "A white rectangular V2C charger on a grey wall, with a blue light strip across it, a red button and a black cable."
+summary = """The new Denka charges in direct current at 20 or 40 kW through a CCS Combo connector, the same power levels as before, in a unit that is 26% more compact.
+
+Because it takes up less room, it fits in underground car parks, narrow parking bays and façades where fast charging was hard to place before. It is mounted on the wall or on a pedestal, indoors or outdoors, and is always fitted by an authorised professional. Its smart control shares the power between several V2C chargers so the building supply is not overloaded.
+
+It keeps the RFID reader, the interactive lighting, the built-in cooling and the low-noise power module. V2C presented it at MATELEC 2026, at IFEMA Madrid, from 24 to 26 November 2026."""
+
+[news.text.es]
+title = "Nuevo Denka: el cargador rápido es un 26% más compacto"
+body = "Cabe en aparcamientos subterráneos y plazas estrechas. Misma potencia, 20 o 40 kW, con conector CCS Combo."
+image_alt = "Cargador V2C blanco y rectangular en una pared gris, con una franja de luz azul, un botón rojo y un cable negro."
+summary = """El nuevo Denka carga en corriente continua a 20 o 40 kW con conector CCS Combo, las mismas potencias de antes, en un equipo un 26% más compacto.
+
+Al ocupar menos, cabe en aparcamientos subterráneos, plazas estrechas y fachadas donde antes era difícil poner carga rápida. Se monta en pared o sobre pedestal, en interior o exterior, y lo instala siempre un profesional autorizado. Su control inteligente reparte la energía entre varios cargadores V2C para no sobrecargar la red del edificio.
+
+Mantiene el lector RFID, la iluminación interactiva, la refrigeración integrada y el módulo de potencia de bajo ruido. V2C lo presentó en MATELEC 2026, en IFEMA Madrid, del 24 al 26 de noviembre de 2026."""
+link = "https://v2charge.com/es/nuevo-denka-matelec-2026/"
+
+[news.text.it]
+title = "Nuovo Denka: il caricatore rapido è più compatto del 26%"
+body = "Entra nei garage interrati e nei posti auto stretti. Stessa potenza, 20 o 40 kW, con connettore CCS Combo."
+image_alt = "Caricatore V2C bianco su una parete grigia, con una striscia di luce azzurra, un pulsante rosso e un cavo nero."
+summary = """Il nuovo Denka ricarica in corrente continua a 20 o 40 kW con connettore CCS Combo, le stesse potenze di prima, in un apparecchio più compatto del 26%.
+
+Occupando meno spazio, trova posto in parcheggi interrati, posti auto stretti e facciate dove prima era difficile installare la ricarica rapida. Si monta a parete o su colonnina, all'interno o all'esterno, e l'installazione spetta sempre a un professionista autorizzato. Il controllo di potenza dinamico distribuisce l'energia fra più caricatori V2C senza sovraccaricare l'impianto dell'edificio.
+
+Restano il lettore RFID, l'illuminazione interattiva, il raffreddamento integrato e il modulo di potenza silenzioso. V2C lo ha presentato a MATELEC 2026, a IFEMA Madrid, dal 24 al 26 novembre 2026."""
+link = "https://v2charge.com/it/nuovo-denka-matelec-2026/"
+
+[news.text.de]
+title = "Denka: Die neue Schnelllade-Wallbox ist 26 % kompakter"
+body = "Sie passt in Tiefgaragen und enge Stellplätze. Gleiche Leistung, 20 oder 40 kW, mit CCS-Combo-Stecker."
+image_alt = "Weiße V2C-Wallbox an einer grauen Wand, mit blauem Leuchtstreifen, rotem Knopf und schwarzem Kabel."
+summary = """Die neue Denka lädt mit Gleichstrom und 20 oder 40 kW über einen CCS-Combo-Stecker, also mit den gleichen Leistungen wie bisher, in einem um 26 % kompakteren Gehäuse.
+
+Weil sie weniger Platz braucht, passt sie auch in Tiefgaragen, auf enge Stellplätze und an Fassaden, wo bisher kaum Raum dafür war. Montiert wird sie an der Wand oder auf einem Standfuß, innen wie außen, immer von einem autorisierten Fachbetrieb. Die intelligente Steuerung verteilt die Leistung auf mehrere V2C Wallboxen, damit das Gebäudenetz nicht überlastet wird.
+
+RFID-Leser, interaktive Beleuchtung, integrierte Kühlung und das leise Leistungsmodul bleiben erhalten. Vorgestellt hat V2C sie auf der MATELEC 2026 in IFEMA Madrid, vom 24. bis 26. November 2026."""
+link = "https://v2charge.com/de/neuer-denka-matelec-2026/"
+
+[news.text.fr]
+title = "Denka : la nouvelle borne rapide est 26 % plus compacte"
+body = "Elle se loge dans les parkings souterrains et les places étroites. Même puissance, 20 ou 40 kW, connecteur CCS Combo."
+image_alt = "Borne de recharge V2C blanche sur un mur gris, avec un bandeau lumineux bleu, un bouton rouge et un câble noir."
+summary = """La nouvelle Denka recharge en courant continu à 20 ou 40 kW avec un connecteur CCS Combo, les mêmes puissances qu'avant, dans un boîtier 26 % plus compact.
+
+Comme elle est plus compacte, elle trouve sa place dans les parkings souterrains, sur des emplacements étroits ou en façade, là où la recharge rapide passait difficilement. Elle se fixe au mur ou sur pied, en intérieur comme en extérieur, et l'installation revient toujours à un professionnel agréé. Sa gestion intelligente répartit la puissance entre plusieurs bornes V2C pour ne pas surcharger le réseau du bâtiment.
+
+Elle conserve le lecteur RFID, l'éclairage interactif, le refroidissement intégré et le module de puissance silencieux. V2C l'a présentée à MATELEC 2026, à IFEMA Madrid, du 24 au 26 novembre 2026."""
+link = "https://v2charge.com/fr/nouveau-denka-matelec-2026/"
+
+[news.text.pt]
+title = "Novo Denka: o carregador rápido é 26% mais compacto"
+body = "Cabe em estacionamentos subterrâneos e lugares estreitos. Mesma potência, 20 ou 40 kW, com conector CCS Combo."
+image_alt = "Carregador V2C branco numa parede cinzenta, com uma faixa de luz azul, um botão vermelho e um cabo preto."
+summary = """O novo Denka carrega em corrente contínua a 20 ou 40 kW com ficha CCS Combo, as mesmas potências de antes, num equipamento 26% mais compacto.
+
+Como ocupa menos espaço, cabe em garagens subterrâneas, lugares estreitos e fachadas onde antes era difícil pôr carregamento rápido. Monta-se na parede ou sobre um pedestal, no interior ou no exterior, e a instalação fica sempre a cargo de um profissional autorizado. O controlo inteligente distribui a energia por vários carregadores V2C para não sobrecarregar a rede do edifício.
+
+Mantém o leitor RFID, a iluminação interativa, a refrigeração integrada e o módulo de potência silencioso. A V2C apresentou-o na MATELEC 2026, no IFEMA Madrid, de 24 a 26 de novembro de 2026."""
+link = "https://v2charge.com/pt-pt/novo-denka-matelec-2026/"
+
+[news.text.ca]
+title = "Nou Denka: el carregador ràpid és un 26% més compacte"
+body = "Cap en aparcaments subterranis i places estretes. Mateixa potència, 20 o 40 kW, amb connector CCS Combo."
+image_alt = "Carregador V2C blanc en una paret grisa, amb una franja de llum blava, un botó vermell i un cable negre."
+summary = """El nou Denka carrega en corrent continu a 20 o 40 kW amb connector CCS Combo, les mateixes potències d'abans, en un equip un 26% més compacte.
+
+Com que ocupa menys, cap en aparcaments subterranis, places estretes i façanes on abans era difícil posar càrrega ràpida. Es munta a la paret o sobre un pedestal, a l'interior o a l'exterior, i sempre l'instal·la un professional autoritzat. El control intel·ligent reparteix l'energia entre diversos carregadors V2C per no sobrecarregar la xarxa de l'edifici.
+
+Manté el lector RFID, la il·luminació interactiva, la refrigeració integrada i el mòdul de potència silenciós. V2C el va presentar a MATELEC 2026, a IFEMA Madrid, del 24 al 26 de novembre de 2026."""
+link = "https://v2charge.com/ca/nou-denka-matelec-2026/"
+
+[news.text.eu]
+title = "Denka berria: kargagailu azkarra, % 26 konpaktuagoa"
+body = "Lurpeko garajeetan eta aparkaleku estuetan sartzen da. Potentzia bera, 20 edo 40 kW, CCS Combo konektorearekin."
+image_alt = "V2C kargagailu zuria horma gris batean. Argi urdineko marra, botoi gorria eta kable beltza ditu."
+summary = """Denka berriak korronte zuzenean kargatzen du, lehen bezala 20 edo 40 kW-ko potentziarekin eta CCS Combo konektorearekin, baina % 26 trinkoagoa den ekipo batean.
+
+Leku gutxiago hartzen duenez, lurpeko aparkalekuetan, plaza estuetan eta fatxadetan ere jar daiteke, lehen karga azkarra ezartzea zaila zen tokietan. Horman edo euskarri baten gainean muntatzen da, barrualdean nahiz kanpoaldean, eta beti profesional baimendu batek instalatzen du. Kontrol adimendunak hainbat V2C kargagailuren artean banatzen du potentzia, eraikineko sarea ez gainkargatzeko.
+
+RFID irakurgailua, argiztapen interaktiboa, hozte integratua eta zarata gutxiko potentzia modulua mantentzen ditu. V2C-k MATELEC 2026 azokan aurkeztu zuen, IFEMA Madrilen, 2026ko azaroaren 24tik 26ra."""
+link = "https://v2charge.com/eu/denka-berria-matelec-2026/"
+
+[news.text.nl]
+title = "Nieuwe Denka: de snellader is 26% compacter"
+body = "Hij past in ondergrondse parkeergarages en op smalle parkeerplekken. Zelfde vermogen, 20 of 40 kW, met CCS Combo-stekker."
+image_alt = "Witte V2C-snellader aan een grijze muur, met een blauwe lichtstrip, een rode knop en een zwarte kabel."
+summary = """De nieuwe Denka laadt met gelijkstroom op 20 of 40 kW via een CCS Combo-stekker, dezelfde vermogens als voorheen, in een 26% compactere behuizing.
+
+Omdat hij minder ruimte inneemt, past hij ook in parkeergarages, in smalle vakken en tegen gevels waar snelladen eerder lastig was. Hij wordt aan de wand of op een sokkel gemonteerd, binnen of buiten, altijd door een erkende installateur. De slimme sturing verdeelt het vermogen over meerdere V2C laadpalen, zodat het net van het gebouw niet overbelast raakt.
+
+De RFID-lezer, de interactieve verlichting, de ingebouwde koeling en de stille vermogensmodule blijven behouden. V2C toonde hem op MATELEC 2026 in IFEMA Madrid, van 24 tot en met 26 november 2026."""
+link = "https://v2charge.com/nl/nieuwe-denka-matelec-2026/"
+
+[news.text.pl]
+title = "Nowa Denka: szybka ładowarka o 26% bardziej kompaktowa"
+body = "Zmieści się w garażach podziemnych i ciasnych miejscach. Ta sama moc, 20 lub 40 kW, złącze CCS Combo."
+image_alt = "Biała ładowarka V2C na szarej ścianie, z niebieskim paskiem światła, czerwonym przyciskiem i czarnym kablem."
+summary = """Nowa Denka ładuje prądem stałym mocą 20 lub 40 kW przez złącze CCS Combo, czyli tak samo jak wcześniej, ale w obudowie mniejszej o 26%.
+
+Zajmuje mniej miejsca, więc zmieści się w garażach podziemnych, na wąskich stanowiskach i na elewacjach, gdzie wcześniej trudno było ustawić szybkie ładowanie. Montuje się ją na ścianie lub na stojaku, wewnątrz i na zewnątrz, a instalację zawsze wykonuje uprawniony instalator. Inteligentne sterowanie rozdziela moc między kilka ładowarek V2C, żeby nie przeciążyć instalacji budynku.
+
+Pozostają czytnik RFID, interaktywne podświetlenie, wbudowane chłodzenie i cichy moduł mocy. V2C pokazało ją na targach MATELEC 2026 w IFEMA Madrid, od 24 do 26 listopada 2026 roku."""
+link = "https://v2charge.com/pl/nowa-denka-matelec-2026/"
+
+[news.text.lt]
+title = "Naujasis Denka: greitasis įkroviklis 26 % mažesnis"
+body = "Telpa požeminiuose garažuose ir siaurose vietose. Ta pati galia, 20 arba 40 kW, CCS Combo jungtis."
+image_alt = "Baltas V2C įkroviklis ant pilkos sienos, su mėlyna šviesos juosta, raudonu mygtuku ir juodu kabeliu."
+summary = """Naujasis Denka įkrauna nuolatine srove 20 arba 40 kW galia su CCS Combo jungtimi, kaip ir anksčiau, tik korpusas yra 26 % kompaktiškesnis.
+
+Užima mažiau vietos, todėl telpa požeminėse aikštelėse, siaurose stovėjimo vietose ir ant fasadų, kur anksčiau greitojo įkrovimo stotelę įrengti buvo sunku. Tvirtinamas prie sienos arba ant stovo, patalpose ir lauke, o įrengia jį visada įgaliotas specialistas. Išmanusis valdymas paskirsto galią tarp kelių V2C įkroviklių, kad nebūtų perkrautas pastato tinklas.
+
+Lieka RFID skaitytuvas, interaktyvus apšvietimas, integruotas aušinimas ir tylus galios modulis. V2C jį pristatė MATELEC 2026 parodoje IFEMA Madrid, 2026 m. lapkričio 24-26 d."""
+link = "https://v2charge.com/lt/naujoji-denka-matelec-2026/"
+
+[news.text.cs]
+title = "Nová Denka: rychlá nabíječka o 26 % kompaktnější"
+body = "Vejde se do podzemních garáží i na úzká stání. Stejný výkon, 20 nebo 40 kW, konektor CCS Combo."
+image_alt = "Bílá nabíječka V2C na šedé stěně, s modrým světelným pruhem, červeným tlačítkem a černým kabelem."
+summary = """Nová Denka nabíjí stejnosměrným proudem výkonem 20 nebo 40 kW přes konektor CCS Combo, tedy stejně jako dosud, jen je o 26 % kompaktnější.
+
+Zabere méně místa, a tak se vejde i do podzemních garáží, na úzká stání a na fasády, kam se rychlé nabíjení dřív umístit nedalo. Montuje se na stěnu nebo na stojan, uvnitř i venku, a instalaci vždy provádí autorizovaný odborník. Chytré řízení rozděluje výkon mezi několik nabíječek V2C, aby se nepřetížila elektrická síť budovy.
+
+Zůstává čtečka RFID, interaktivní osvětlení, integrované chlazení i tichý výkonový modul. V2C ji představila na veletrhu MATELEC 2026 v IFEMA Madrid, od 24. do 26. listopadu 2026."""
+link = "https://v2charge.com/cs/nova-denka-matelec-2026/"
+
+[news.text.zh]
+title = "全新 Denka 快速充电桩，体积缩小 26%"
+body = "可安装在地下停车场和狭窄车位。功率不变，20 或 40 kW，配 CCS Combo 接口。"
+image_alt = "白色 V2C 充电桩安装在灰色墙面上，带有一条蓝色灯带、一个红色按钮和一根黑色线缆。"
+summary = """新款 Denka 直流快充保持 20 kW 和 40 kW 两种功率，采用 CCS Combo 接口，机身比上一代缩小 26%。
+
+体积更小，地下车库、狭窄车位和外墙都能放得下。可壁挂安装，也可立柱安装，室内室外均可，安装须由具备资质的专业人员完成。智能控制会在多台 V2C 充电桩之间分配功率，避免建筑电网过载。
+
+RFID 读卡器、交互式灯光、内置散热和低噪音功率模块全部保留。V2C 于 2026 年 11 月 24 日至 26 日在马德里 IFEMA 的 MATELEC 2026 展会上发布。"""
+
+[[news]]
+id = "blog-176820"
+image = "blog-176820.webp"
+link = "https://v2charge.com/enphase-microinverter-direct-connection-trydan/"
+priority = 50
+starts_at = "2026-12-07T08:00:04Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Solar: Trydan connects to Enphase microinverters"
+body = "A wireless link lets Trydan adjust charging in real time, based on solar production and home use."
+image_alt = "A man and a woman talk by an open garage; a black V2C charger on the wall charges a grey SUV."
+summary = """If your solar panels run on Enphase microinverters, you can link them to Trydan over WiFi. The Envoy-S gateway passes on your solar production and your home consumption in real time, and the charger raises or lowers the charging power to use every watt your panels produce.
+
+To set it up, sign in to the Enphase Enlighten platform, open System Board and copy the Gateway serial number. Enphase creates an access token from that number. Send it along with your charger ID to support@v2charge.com, and the V2C team finishes the setup.
+
+Trydan charges electric cars of every brand, and in Enlighten you can still track what your home produces and uses."""
+
+[news.text.es]
+title = "Sol directo: Trydan se conecta a Enphase"
+body = "Una conexión inalámbrica ajusta la carga del coche en tiempo real, según la producción solar y el consumo de la casa."
+image_alt = "Un hombre y una mujer charlan junto a un garaje abierto; un cargador V2C negro en la pared carga un SUV gris."
+summary = """Si tienes placas con microinversores Enphase, puedes conectarlas a Trydan sin cables: el gateway Envoy-S le pasa en tiempo real la producción solar y el consumo de casa, y el cargador ajusta la potencia para aprovechar cada vatio generado.
+
+Para activarlo, entra en la plataforma Enlighten de Enphase, abre System Board y copia el número de serie del Gateway. Con ese número, Enphase genera un token de acceso. Envíalo junto con el ID de tu cargador a support@v2charge.com y el equipo de V2C termina la configuración.
+
+Trydan carga coches eléctricos de cualquier marca, y desde Enlighten sigues viendo la producción y el consumo de tu casa."""
+link = "https://v2charge.com/es/conexion-directa-microinversor-enphase-trydan/"
+
+[news.text.it]
+title = "Sole diretto: Trydan si collega a Enphase"
+body = "Un collegamento wireless regola la ricarica in tempo reale, in base alla produzione solare e ai consumi di casa."
+image_alt = "Un uomo e una donna parlano davanti a un garage aperto; un caricatore V2C nero a parete ricarica un SUV grigio."
+summary = """Se il tuo impianto fotovoltaico usa i microinverter Enphase, puoi collegarlo a Trydan senza cavi: il gateway Envoy-S gli invia in tempo reale la produzione solare e i consumi di casa, e il caricatore alza o abbassa la potenza per sfruttare ogni watt prodotto.
+
+Per attivarlo, entra nella piattaforma Enlighten di Enphase, apri System Board e copia il numero di serie del Gateway. Con quel numero Enphase genera un token di accesso. Invialo insieme all'ID del tuo caricatore a support@v2charge.com e il team V2C completa la configurazione.
+
+Trydan ricarica auto elettriche di qualsiasi marca e da Enlighten continui a seguire produzione e consumi di casa."""
+link = "https://v2charge.com/it/microinverter-enphase-connessione-diretta-trydan/"
+
+[news.text.de]
+title = "Solarstrom: Trydan koppelt mit Enphase"
+body = "Eine drahtlose Verbindung passt das Laden in Echtzeit an den Sonnenertrag und den Hausverbrauch an."
+image_alt = "Ein Mann und eine Frau reden vor einer offenen Garage; eine schwarze V2C-Wallbox an der Wand lädt einen grauen SUV."
+summary = """Wenn deine Solaranlage mit Enphase-Mikrowechselrichtern arbeitet, kannst du sie per WLAN mit Trydan verbinden. Das Envoy-S-Gateway meldet laufend, wie viel Strom das Dach erzeugt und wie viel das Haus verbraucht, und die Wallbox passt die Ladeleistung daran an.
+
+Zum Einrichten meldest du dich in der Enphase-Plattform Enlighten an, öffnest System Board und kopierst die Seriennummer des Gateways. Daraus erzeugt Enphase einen Zugangstoken. Schick ihn zusammen mit der ID deiner Wallbox an support@v2charge.com, den Rest erledigt das Team von V2C.
+
+Trydan lädt Autos aller Marken, und in Enlighten siehst du weiterhin Erzeugung und Verbrauch."""
+link = "https://v2charge.com/de/enphase-wallbox-ueberschussladen-envoy/"
+
+[news.text.fr]
+title = "Solaire : Trydan se connecte à Enphase"
+body = "Une liaison sans fil ajuste la recharge en temps réel, selon la production solaire et la consommation de la maison."
+image_alt = "Un homme et une femme discutent devant un garage ouvert ; une borne de recharge V2C noire charge un SUV gris."
+summary = """Si ton installation solaire fonctionne avec des micro-onduleurs Enphase, tu peux la relier à Trydan en WiFi. La passerelle Envoy-S transmet en temps réel la production des panneaux et la consommation de la maison, et la borne de recharge ajuste sa puissance pour utiliser chaque watt produit.
+
+Pour l'activer, connecte-toi à la plateforme Enlighten d'Enphase, ouvre System Board et copie le numéro de série de la passerelle. Enphase génère ensuite un jeton d'accès. Envoie-le avec l'identifiant de ta borne à support@v2charge.com et l'équipe V2C termine la configuration.
+
+Trydan recharge les voitures électriques de toutes les marques, et dans Enlighten tu continues de suivre la production et la consommation de ta maison."""
+link = "https://v2charge.com/fr/microonduleur-enphase-connexion-directe-trydan/"
+
+[news.text.pt]
+title = "Sol direto: Trydan liga-se aos microinversores Enphase"
+body = "Uma ligação sem fios ajusta a carga em tempo real, conforme a produção solar e o consumo da casa."
+image_alt = "Um homem e uma mulher conversam junto a uma garagem aberta; um carregador V2C preto carrega um SUV cinzento."
+summary = """Se o teu sistema solar usa micro-inversores Enphase, podes ligá-lo ao Trydan por WiFi. O gateway Envoy-S envia em tempo real a produção dos painéis e o consumo da casa, e o carregador ajusta a potência para aproveitar cada watt produzido.
+
+Para ativar, entra na plataforma Enlighten da Enphase, abre o System Board e copia o número de série do gateway. Com esse número, a Enphase gera um token de acesso. Envia-o, com o ID do teu carregador, para support@v2charge.com e a equipa da V2C trata da configuração.
+
+O Trydan carrega carros elétricos de qualquer marca e no Enlighten continuas a ver a produção e o consumo de casa."""
+link = "https://v2charge.com/pt-pt/microinversor-enphase-integracao-trydan/"
+
+[news.text.ca]
+title = "Sol directe: Trydan es connecta a Enphase"
+body = "Una connexió sense fils ajusta la càrrega en temps real, segons la producció solar i el consum de la casa."
+image_alt = "Un home i una dona parlen davant d'un garatge obert; un carregador V2C negre carrega un SUV gris."
+summary = """Si la teva instal·lació solar funciona amb microinversors Enphase, la pots connectar al Trydan per WiFi. La passarel·la Envoy-S li envia en temps real la producció de les plaques i el consum de casa, i el carregador ajusta la potència per aprofitar cada watt generat.
+
+Per activar-ho, entra a la plataforma Enlighten d'Enphase, obre System Board i copia el número de sèrie de la passarel·la. Enphase genera un token d'accés a partir d'aquest número. Envia'l amb l'ID del teu carregador a support@v2charge.com i l'equip de V2C acaba la configuració.
+
+El Trydan carrega cotxes elèctrics de qualsevol marca i des d'Enlighten segueixes la producció i el consum de casa."""
+link = "https://v2charge.com/ca/conexion-directa-microinversor-enphase-trydan-cat/"
+
+[news.text.eu]
+title = "Eguzkia: Trydan, Enphase mikroinbertsoreekin lotuta"
+body = "Haririk gabeko konexioak autoaren karga denbora errealean doitzen du, eguzkiaren ekoizpenaren eta etxeko kontsumoaren arabera."
+image_alt = "Gizon bat eta emakume bat garaje ireki baten aurrean hizketan; V2C kargagailu beltz batek SUV gris bat kargatzen du."
+summary = """Zure eguzki-instalazioak Enphase mikroinbertsoreak baditu, WiFi bidez lotu dezakezu Trydanekin. Envoy-S atebideak une oro bidaltzen dizkio plaken ekoizpena eta etxeko kontsumoa, eta kargagailuak potentzia doitzen du sortutako watt bakoitza aprobetxatzeko.
+
+Aktibatzeko, sartu Enphaseren Enlighten plataforman, ireki System Board eta kopiatu atebidearen serie-zenbakia. Zenbaki horrekin Enphasek sarbide-token bat sortzen du. Bidali token hori zure kargagailuaren ID-arekin batera support@v2charge.com helbidera, eta V2C-ko taldeak amaituko du konfigurazioa.
+
+Trydanek edozein markatako auto elektrikoak kargatzen ditu, eta Enlightenen ekoizpena eta kontsumoa ikusten jarraituko duzu."""
+link = "https://v2charge.com/es/conexion-directa-microinversor-enphase-trydan/"
+
+[news.text.nl]
+title = "Zonnestroom: Trydan koppelt aan Enphase"
+body = "Een draadloze verbinding stemt het laden in realtime af op de zonneopbrengst en het verbruik van je huis."
+image_alt = "Een man en een vrouw praten bij een open garage; een zwart V2C-laadstation aan de muur laadt een grijze SUV."
+summary = """Werkt je zonne-installatie met micro-omvormers van Enphase, dan kun je die via WiFi koppelen aan Trydan. De Envoy-S-gateway stuurt doorlopend de opbrengst van de panelen en het verbruik van je huis door, en de laadpaal past het laadvermogen daarop aan.
+
+Om dit aan te zetten log je in op het Enlighten-platform van Enphase, open je System Board en kopieer je het serienummer van de gateway. Daarmee maakt Enphase een toegangstoken aan. Stuur dat token samen met het ID van je laadpaal naar support@v2charge.com, dan rondt het team van V2C de instelling af.
+
+Trydan laadt elektrische auto's van elk merk, en in Enlighten blijf je opbrengst en verbruik volgen."""
+link = "https://v2charge.com/nl/enphase-laadpaal/"
+
+[news.text.pl]
+title = "Słońce: Trydan łączy się z Enphase"
+body = "Bezprzewodowe połączenie dostosowuje ładowanie w czasie rzeczywistym do produkcji słonecznej i zużycia w domu."
+image_alt = "Mężczyzna i kobieta rozmawiają przy otwartym garażu; czarna ładowarka V2C ładuje szarego SUV-a."
+summary = """Jeśli twoja instalacja fotowoltaiczna działa na mikroinwerterach Enphase, możesz połączyć ją z Trydanem przez WiFi. Bramka Envoy-S przekazuje na bieżąco produkcję paneli i zużycie domu, a ładowarka dopasowuje do nich moc ładowania, żeby wykorzystać każdy wyprodukowany wat.
+
+Aby to uruchomić, zaloguj się na platformie Enlighten firmy Enphase, otwórz System Board i skopiuj numer seryjny bramki. Na jego podstawie Enphase generuje token dostępu. Wyślij go razem z numerem ID swojej ładowarki na support@v2charge.com, a zespół V2C dokończy konfigurację.
+
+Trydan ładuje samochody elektryczne każdej marki, a w Enlighten dalej śledzisz produkcję i zużycie."""
+
+[news.text.lt]
+title = "Saulė: Trydan jungiasi prie Enphase"
+body = "Belaidis ryšys realiuoju laiku pritaiko įkrovimą pagal saulės gamybą ir namų suvartojimą."
+image_alt = "Vyras ir moteris kalbasi prie atviro garažo; juodas V2C įkroviklis krauna pilką visureigį."
+summary = """Jei tavo saulės elektrinė veikia su Enphase mikroinverteriais, per WiFi gali ją sujungti su Trydan įkrovikliu. Envoy-S šliuzas realiu laiku perduoda saulės gamybą ir namų suvartojimą, o įkroviklis pagal tai keičia įkrovimo galią, kad būtų panaudotas kiekvienas pagamintas vatas.
+
+Kad įjungtum, prisijunk prie Enphase platformos Enlighten, atidaryk System Board ir nukopijuok šliuzo serijos numerį. Iš jo Enphase sugeneruoja prieigos raktą. Nusiųsk jį kartu su savo įkroviklio ID numeriu adresu support@v2charge.com, o V2C komanda užbaigs konfigūraciją.
+
+Trydan įkrauna bet kurio prekių ženklo elektromobilius, o Enlighten ir toliau rodo gamybą bei suvartojimą."""
+link = "https://v2charge.com/lt/conexion-directa-microinversor-enphase-trydan-lt/"
+
+[news.text.cs]
+title = "Slunce: Trydan se propojí s Enphase"
+body = "Bezdrátové spojení upravuje nabíjení v reálném čase podle výroby ze slunce a spotřeby domácnosti."
+image_alt = "Muž a žena si povídají u otevřené garáže; černá nabíječka V2C nabíjí šedé SUV."
+summary = """Pokud tvoje fotovoltaika běží na mikroměničích Enphase, můžeš ji přes WiFi propojit s Trydanem. Brána Envoy-S průběžně posílá údaje o výrobě panelů a spotřebě domu a nabíječka podle toho upravuje nabíjecí výkon, aby se využil každý vyrobený watt.
+
+Pro aktivaci se přihlas na platformu Enlighten od Enphase, otevři System Board a zkopíruj sériové číslo brány. Enphase z něj vytvoří přístupový token. Pošli ho spolu s ID své nabíječky na support@v2charge.com a tým V2C nastavení dokončí.
+
+Trydan nabíjí elektromobily všech značek a v Enlighten dál sleduješ výrobu i spotřebu."""
+link = "https://v2charge.com/cs/mikroinvertor-enphase-a-jeho-p-ime-p-ipojeni-k-trydan-optimalizujte-nabijeni-solarni-energii/"
+
+[news.text.zh]
+title = "太阳能充电：Trydan 连接 Enphase 微型逆变器"
+body = "无线连接可根据太阳能发电量和家庭用电量，实时调整汽车充电。"
+image_alt = "一男一女在敞开的车库前交谈，墙上的黑色 V2C 充电桩正在为一辆灰色 SUV 充电。"
+summary = """如果你家的光伏用的是 Enphase 微型逆变器，可以通过 WiFi 与 Trydan 连接。Envoy-S 网关实时传送光伏发电量和家庭用电量，充电桩据此调整充电功率，尽量把自家发的电都用上。
+
+开启方法：登录 Enphase 的 Enlighten 平台，打开 System Board，复制网关的序列号，Enphase 会据此生成访问令牌。把令牌和充电桩的 ID 一起发到 support@v2charge.com，V2C 团队会完成配置。
+
+Trydan 支持所有品牌的电动汽车，在 Enlighten 上也能继续查看发电和用电情况。"""
+
+[[news]]
 id = "blog-121552"
 image = "blog-121552.webp"
 link = "https://v2charge.com/charge-electric-car-solax-solar-inverter/"
@@ -435,6 +733,155 @@ summary = """如果你每年行驶约 10,000 公里，通常四到五块 430 Wp 
 Trydan 会实时读取家中剩余的电量，并据此调整充电功率。你可以在应用中选择：仅用光伏；光伏加电网最低功率；或电网与光伏同时供电。
 
 单相安装需要约 1.4 kW 的余电才能启动光伏充电，三相安装约需 4.1 kW。如果家中有储能电池，你还可以决定先充汽车还是先充电池。"""
+
+[[news]]
+id = "wp-es-300639"
+image = "wp-es-300639.webp"
+link = "https://v2charge.com/byd-etp3-electric-van-urban-logistics/"
+priority = 50
+starts_at = "2026-11-12T09:00:00Z"
+platforms = ["android", "ios"]
+audiences = ["business"]
+
+[news.text.en]
+title = "BYD ETP3: the electric van for urban delivery fleets"
+body = "A 44.9 kWh Blade LFP battery, 233 km WLTP and 3.5 m³ of cargo space. Full charge overnight on AC at 6.6 kW."
+image_alt = "Silver van parked by a lake, with the rear door and the side door open, showing the empty cargo area."
+summary = """Ask a few BYD dealers in Spain about stock or nearly new units: Motor.es and Coches.com now list this compact van as no longer available new. It launched there from 34,001 euros (Movilidad Eléctrica, April 2024).
+
+It is made for city delivery: a 44.9 kWh Blade LFP battery, 233 km WLTP and up to 275 km in town, 3.5 m³ of load space and up to 805 kg payload. It charges at 6.6 kW on AC in 7 to 8 hours, or at 50 kW on DC, 20 to 80 per cent in about 24 minutes.
+
+Spain's Programa Auto+ gives up to 5,000 euros for electric N1 vans and 7,500 for the self-employed and micro firms, with applications open until 31 December 2026. Dynamic power control on your charger lets you charge overnight without raising your contracted power."""
+
+[news.text.es]
+title = "BYD ETP3: la furgoneta eléctrica para flotas"
+body = "Batería Blade LFP de 44,9 kWh, 233 km WLTP y 3,5 m³ de carga. Carga completa de noche en alterna a 6,6 kW."
+image_alt = "Furgoneta plateada junto a un lago, con el portón trasero y la puerta lateral abiertos y la zona de carga vacía."
+summary = """Pregunta en varios concesionarios BYD por unidades en stock o de km 0: Motor.es y Coches.com la dan hoy como no disponible nueva. Se presentó en España desde 34.001 euros (Movilidad Eléctrica, abril de 2024).
+
+Furgoneta compacta de reparto urbano: 44,9 kWh de batería Blade LFP, 233 km WLTP y hasta 275 km en ciudad, 3,5 m³ y hasta 805 kg de carga útil. Carga a 6,6 kW en alterna, de 7 a 8 horas, o a 50 kW en continua, del 20 al 80 % en unos 24 minutos.
+
+El Programa Auto+ da hasta 5.000 euros para furgonetas N1 eléctricas y 7.500 para autónomos y microempresas, con plazo hasta el 31 de diciembre de 2026. El control dinámico de potencia del cargador permite cargar de noche sin subir la potencia contratada."""
+link = "https://v2charge.com/es/byd-etp3-furgoneta-electrica/"
+
+[news.text.it]
+title = "BYD ETP3: il furgone elettrico per le flotte"
+body = "Batteria Blade LFP da 44,9 kWh, 233 km WLTP e 3,5 m³ di carico. Ricarica completa di notte in corrente alternata a 6,6 kW."
+image_alt = "Furgone argentato vicino a un lago, con il portellone posteriore e la porta laterale aperti e il vano di carico vuoto."
+summary = """Chiedi a più concessionari BYD in Spagna se hanno unità in stock o a km 0: oggi Motor.es e Coches.com lo danno come non più disponibile nuovo. È arrivato da 34.001 euro (Movilidad Eléctrica, aprile 2024).
+
+Furgone compatto per le consegne in città: batteria Blade LFP da 44,9 kWh, 233 km WLTP e fino a 275 km nel ciclo urbano, 3,5 m³ di carico e fino a 805 kg di portata. Ricarica a 6,6 kW in alternata, da 7 a 8 ore, o a 50 kW in continua, dal 20 all'80 per cento in circa 24 minuti.
+
+Il Programa Auto+ spagnolo prevede fino a 5.000 euro per i furgoni elettrici N1 e 7.500 per lavoratori autonomi e microimprese, con domande entro il 31 dicembre 2026. Con il controllo di potenza dinamico del caricatore ricarichi di notte senza alzare la potenza impegnata."""
+link = "https://v2charge.com/it/byd-etp3-furgone-elettrico/"
+
+[news.text.de]
+title = "BYD ETP3: der E-Transporter für Flotten"
+body = "Blade-LFP-Batterie mit 44,9 kWh, 233 km WLTP und 3,5 m³ Laderaum. Über Nacht per Wechselstrom mit 6,6 kW voll geladen."
+image_alt = "Silberner Transporter an einem See, Heckklappe und Schiebetür geöffnet, der Laderaum ist leer."
+summary = """Frag bei mehreren BYD-Händlern in Spanien nach Lagerwagen oder Tageszulassungen: Motor.es und Coches.com listen den Transporter inzwischen als nicht mehr neu verfügbar. Start war dort ab 34.001 Euro (Movilidad Eléctrica, April 2024).
+
+Für die Stadtlogistik gebaut: Blade-LFP-Akku mit 44,9 kWh, 233 km WLTP, 3,5 m³ Laderaum und bis zu 805 kg Nutzlast. Er lädt mit 6,6 kW Wechselstrom in 7 bis 8 Stunden oder mit 50 kW Gleichstrom von 20 auf 80 Prozent in rund 24 Minuten.
+
+Das spanische Programa Auto+ sieht bis zu 5.000 Euro für elektrische N1-Transporter vor, 7.500 Euro für Selbstständige und Kleinstunternehmen, Antrag bis 31. Dezember 2026. Dank dynamischem Lastmanagement lädt deine Wallbox nachts im Depot, ohne die Anschlussleistung zu erhöhen."""
+link = "https://v2charge.com/de/byd-etp3-elektrotransporter/"
+
+[news.text.fr]
+title = "BYD ETP3 : le fourgon électrique pour les flottes"
+body = "Batterie Blade LFP de 44,9 kWh, 233 km WLTP et 3,5 m³ de volume utile. Recharge complète la nuit en courant alternatif à 6,6 kW."
+image_alt = "Fourgon argenté au bord d'un lac, hayon arrière et porte latérale ouverts, espace de chargement vide."
+summary = """Contacte plusieurs concessionnaires BYD en Espagne pour des véhicules en stock ou 0 km : Motor.es et Coches.com donnent ce fourgon comme indisponible en neuf. Lancé à partir de 34 001 euros (Movilidad Eléctrica, avril 2024).
+
+Pour la livraison urbaine : batterie Blade LFP de 44,9 kWh, 233 km WLTP, 3,5 m³ et jusqu'à 805 kg de charge utile. Recharge à 6,6 kW en courant alternatif en 7 à 8 heures, ou en courant continu à 50 kW, de 20 à 80 pour cent en 24 minutes environ.
+
+Le Programa Auto+ espagnol prévoit jusqu'à 5 000 euros pour les fourgons électriques N1 et 7 500 pour les indépendants et microentreprises, jusqu'au 31 décembre 2026. Avec une borne de recharge à gestion dynamique de la puissance, tu recharges la nuit sans augmenter la puissance souscrite."""
+link = "https://v2charge.com/fr/byd-etp3-fourgon-electrique/"
+
+[news.text.pt]
+title = "BYD ETP3: a carrinha elétrica para frotas"
+body = "Bateria Blade LFP de 44,9 kWh, 233 km WLTP e 3,5 m³ de carga. Carrega totalmente durante a noite em corrente alterna a 6,6 kW."
+image_alt = "Carrinha prateada junto a um lago, com a porta traseira e a porta lateral abertas e a zona de carga vazia."
+summary = """Pergunta em vários concessionários BYD em Espanha por unidades em stock ou de quilómetro zero: hoje o Motor.es e o Coches.com dão esta carrinha como indisponível em novo. Lançada a partir de 34 001 euros (Movilidad Eléctrica, abril de 2024).
+
+É feita para a distribuição urbana: bateria Blade LFP de 44,9 kWh, 233 km WLTP, 3,5 m³ de volume e até 805 kg de carga útil. Carrega a 6,6 kW em corrente alternada, 7 a 8 horas, ou a 50 kW em contínua, dos 20 aos 80 por cento em cerca de 24 minutos.
+
+O Programa Auto+ espanhol prevê até 5 000 euros para carrinhas elétricas N1 e 7 500 para trabalhadores independentes e microempresas, até 31 de dezembro de 2026. Com controlo dinâmico de potência, o carregador trabalha de noite sem aumentar a potência contratada."""
+link = "https://v2charge.com/pt-pt/byd-etp3-a-furgoneta-eletrica-profissional-que-redefine-a-logistica-urbana-em-espanha/"
+
+[news.text.ca]
+title = "BYD ETP3: la furgoneta elèctrica per a flotes"
+body = "Bateria Blade LFP de 44,9 kWh, 233 km WLTP i 3,5 m³ de càrrega. Es carrega del tot a la nit en corrent altern a 6,6 kW."
+image_alt = "Furgoneta platejada a la vora d'un llac, amb el portó posterior i la porta lateral oberts i la zona de càrrega buida."
+summary = """Pregunta a diversos concessionaris BYD a Espanya per unitats en estoc o de km 0: avui Motor.es i Coches.com la donen com a no disponible nova. Es va presentar des de 34.001 euros (Movilidad Eléctrica, abril del 2024).
+
+És una furgoneta compacta de repartiment urbà: bateria Blade LFP de 44,9 kWh, 233 km WLTP i fins a 275 km en ciutat, 3,5 m³ i fins a 805 kg de càrrega útil. Carrega a 6,6 kW en alterna, de 7 a 8 hores, o a 50 kW en contínua, del 20 al 80 per cent en uns 24 minuts.
+
+El Programa Auto+ preveu fins a 5.000 euros per a furgonetes elèctriques N1 i 7.500 per a autònoms i microempreses, amb termini fins al 31 de desembre del 2026. El control dinàmic de potència del carregador permet carregar de nit sense apujar la potència contractada."""
+link = "https://v2charge.com/ca/byd-etp3-furgoneta-electrica-cat/"
+
+[news.text.eu]
+title = "BYD ETP3: flotetarako furgoneta elektrikoa"
+body = "44,9 kWh-ko Blade LFP bateria, 233 km WLTP eta 3,5 m³-ko karga-lekua. Gauean guztiz kargatzen da korronte alternoan, 6,6 kW-rekin."
+image_alt = "Furgoneta zilarkara aintzira baten ondoan, atzeko atea eta alboko atea zabalik, karga-gunea hutsik."
+summary = """Galdetu Espainiako hainbat BYD kontzesionariotan ea stockeko edo km 0 unitaterik duten: Motor.es eta Coches.com atariek diotenez, dagoeneko ez dago berririk salgai. 34.001 eurotik aurrera aurkeztu zen (Movilidad Eléctrica, 2024ko apirila).
+
+Hiriko banaketarako furgoneta trinkoa da: 44,9 kWh-ko Blade LFP bateria, 233 km WLTP, 3,5 m³ eta 805 kg arteko karga erabilgarria. 6,6 kW-ko korronte alternoan 7 edo 8 ordutan kargatzen da, eta 50 kW-ko korronte zuzenean, ehuneko 20tik 80ra 24 minutu inguruan.
+
+Programa Auto+ programak 5.000 euro arte ematen ditu N1 furgoneta elektrikoentzat eta 7.500 euro autonomo eta mikroenpresentzat, 2026ko abenduaren 31ra arte. Potentziaren kontrol dinamikoari esker, kargagailuak gauez karga dezake kontratatutako potentzia igo gabe."""
+link = "https://v2charge.com/es/byd-etp3-furgoneta-electrica/"
+
+[news.text.nl]
+title = "BYD ETP3: de elektrische bestelbus voor wagenparken"
+body = "Blade LFP-accu van 44,9 kWh, 233 km WLTP en 3,5 m³ laadruimte. Laadt 's nachts volledig op met 6,6 kW wisselstroom."
+image_alt = "Zilverkleurige bestelbus aan een meer, met de achterklep en de schuifdeur open en een lege laadruimte."
+summary = """Vraag bij een paar BYD-dealers in Spanje naar voorraadwagens of nulkilometerwagens: Motor.es en Coches.com geven deze compacte bestelwagen nu op als niet meer nieuw leverbaar. Hij kwam daar op de markt vanaf 34.001 euro (Movilidad Eléctrica, april 2024).
+
+Hij is gemaakt voor stadsdistributie: Blade LFP-accu van 44,9 kWh, 233 km WLTP, 3,5 m³ laadruimte en tot 805 kg laadvermogen. Laden gaat met 6,6 kW wisselstroom in 7 tot 8 uur, of met 50 kW gelijkstroom van 20 naar 80 procent in ongeveer 24 minuten.
+
+Het Spaanse Programa Auto+ geeft tot 5.000 euro voor elektrische N1-bestelwagens en 7.500 euro voor zzp'ers en microbedrijven, aanvragen kan tot 31 december 2026. Met dynamisch vermogensbeheer laadt je laadpaal 's nachts zonder je aansluitwaarde te verhogen."""
+link = "https://v2charge.com/nl/byd-etp3-de-professionele-elektrische-bestelwagen-die-de-stedelijke-logistiek-in-spanje-herdefinieert/"
+
+[news.text.pl]
+title = "BYD ETP3: elektryczny furgon dla flot"
+body = "Akumulator Blade LFP 44,9 kWh, 233 km WLTP i 3,5 m³ przestrzeni ładunkowej. W nocy ładuje się do pełna prądem zmiennym 6,6 kW."
+image_alt = "Srebrny furgon nad jeziorem, z otwartą tylną klapą i drzwiami bocznymi oraz pustą przestrzenią ładunkową."
+summary = """Zapytaj w kilku salonach BYD w Hiszpanii o egzemplarze z magazynu lub z zerowym przebiegiem: Motor.es i Coches.com podają dziś, że tego kompaktowego furgona nie kupisz już jako nowego. Debiutował tam od 34 001 euro (Movilidad Eléctrica, kwiecień 2024).
+
+Powstał do dostaw w mieście: akumulator Blade LFP o pojemności 44,9 kWh, 233 km WLTP, 3,5 m³ przestrzeni ładunkowej i do 805 kg ładowności. Ładuje się prądem przemiennym 6,6 kW przez 7 do 8 godzin albo prądem stałym 50 kW od 20 do 80 procent w około 24 minuty.
+
+Hiszpański Programa Auto+ daje do 5000 euro na elektryczne furgony N1 i 7500 euro dla samozatrudnionych i mikrofirm, wnioski do 31 grudnia 2026 roku. Dynamiczne zarządzanie mocą pozwala ładowarce pracować nocą bez zwiększania mocy umownej."""
+
+[news.text.lt]
+title = "BYD ETP3: elektrinis furgonas transporto parkams"
+body = "44,9 kWh Blade LFP baterija, 233 km WLTP ir 3,5 m³ krovinių erdvės. Per naktį visiškai įkraunamas 6,6 kW kintamąja srove."
+image_alt = "Sidabrinis furgonas prie ežero, atidarytos galinės ir šoninės durys, tuščia krovinių erdvė."
+summary = """Pasiteirauk keliuose BYD salonuose Ispanijoje dėl sandėlyje likusių ar nulinės ridos automobilių: Motor.es ir Coches.com nurodo, kad naujų šių furgonų jau nebeparduoda. Pristatytas nuo 34 001 euro (Movilidad Eléctrica, 2024 m. balandis).
+
+Jis skirtas pristatymams mieste: 44,9 kWh Blade LFP baterija, 233 km WLTP, 3,5 m³ krovinių erdvės ir iki 805 kg naudingosios apkrovos. Kintamąja 6,6 kW srove įkraunamas per 7 ar 8 valandas, o nuolatine 50 kW srove nuo 20 iki 80 procentų maždaug per 24 minutes.
+
+Ispanijos Programa Auto+ numato iki 5 000 eurų elektriniams N1 furgonams ir 7 500 eurų savarankiškai dirbantiems bei labai mažoms įmonėms, paraiškos iki 2026 m. gruodžio 31 d. Dinaminis galios valdymas leidžia įkrovikliui dirbti naktį nedidinant leistinosios galios."""
+link = "https://v2charge.com/lt/byd-etp3-furgoneta-electrica-lt/"
+
+[news.text.cs]
+title = "BYD ETP3: elektrická dodávka pro flotily"
+body = "Baterie Blade LFP 44,9 kWh, 233 km WLTP a 3,5 m³ nákladového prostoru. Přes noc se nabije naplno střídavým proudem 6,6 kW."
+image_alt = "Stříbrná dodávka u jezera, otevřené zadní dveře i boční posuvné dveře, prázdný nákladový prostor."
+summary = """Zeptej se u několika prodejců BYD ve Španělsku na vozy skladem nebo předváděcí: Motor.es a Coches.com dnes uvádějí, že tahle kompaktní dodávka už není k dispozici jako nová. Představila se tam od 34 001 eur (Movilidad Eléctrica, duben 2024).
+
+Je stavěná na rozvoz ve městě: baterie Blade LFP s kapacitou 44,9 kWh, 233 km WLTP, 3,5 m³ nákladového prostoru a až 805 kg užitečného zatížení. Střídavým proudem se nabije výkonem 6,6 kW za 7 až 8 hodin, stejnosměrným 50 kW z 20 na 80 procent za zhruba 24 minut.
+
+Španělský Programa Auto+ dává až 5 000 eur na elektrické dodávky N1 a 7 500 eur pro živnostníky a mikropodniky, žádosti do 31. prosince 2026. Díky dynamickému řízení výkonu nabíječka pracuje v noci, aniž by bylo nutné zvyšovat rezervovaný příkon."""
+link = "https://v2charge.com/cs/byd-etp3-profesionalni-elektricka-dodavka-ktera-p-edefinuje-m-stskou-logistiku-ve-pan-lsku/"
+
+[news.text.zh]
+title = "BYD ETP3：面向车队的电动厢式货车"
+body = "Blade LFP 电池 44.9 kWh，WLTP 续航 233 km，货厢 3.5 m³。夜间用 6.6 kW 交流电即可充满。"
+image_alt = "银色厢式货车停在湖边，尾门和侧滑门敞开，货厢内部空着。"
+summary = """先联系西班牙的几家比亚迪经销商，问问现车或零公里车：Motor.es 和 Coches.com 目前都显示新车已停售。上市价为 34001 欧元（Movilidad Eléctrica，2024 年 4 月）。
+
+车身专为城市配送设计：44.9 kWh 刀片磷酸铁锂电池，WLTP 续航 233 公里，市区最高 275 公里，货舱 3.5 立方米，载重最高 805 公斤。交流 6.6 kW 充满需 7 到 8 小时，直流 50 kW 从 20% 充到 80% 约 24 分钟。
+
+西班牙 Programa Auto+ 补贴最高 5000 欧元，自雇者和微型企业最高 7500 欧元，申请截止到 2026 年 12 月 31 日。充电桩的动态功率控制可以让车辆在夜间充电，而不必提高合同功率。"""
 
 [[news]]
 id = "wp-es-444848"
@@ -1460,6 +1907,148 @@ summary = """停电时，Trydan V2L 可以用汽车电池为家里供电。在 V
 你需要 Trydan V2L 版本，以及支持 V2L 的汽车。如果不确定自己的车型是否支持，请在安装前咨询 V2C。"""
 
 [[news]]
+id = "wp-it-181199"
+image = "wp-it-181199.webp"
+link = "https://v2charge.com/it/quanto-costa-ricarica-auto-elettrica-casa/"
+priority = 50
+starts_at = "2026-11-02T10:35:49Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Home charging costs 40 to 60% less"
+body = "Charging at home costs €7.7 per 100 km in 2026, compared with €13.1 on petrol. Over 12,000 km a year you save up to €940."
+image_alt = "A woman in a white blouse checks her phone in a garden while her white electric car charges, cable plugged in."
+summary = """Charging at home in Italy costs between 5.3 and 7.7 euros per 100 km in 2026, against 13.1 euros for a petrol car. Since 1 October 2026 the ARERA price for vulnerable customers is 0.4343 euros per kWh, while a fixed-price offer on the free market works out at about 0.30 euros (V2C estimate).
+
+The cheapest band is F3: from 23:00 to 7:00 and all day Sunday. Set the charge to start at 23:00 in V2C Cloud and enter your tariff price to see what each session costs.
+
+With a 3 kW meter, dynamic power control matches the charge to what the house is using so the meter does not trip. Public points average 0.63 euros per kWh on AC and 0.74 on DC."""
+
+[news.text.es]
+title = "Cargar en casa cuesta hasta un 60 % menos"
+body = "Recargar en casa cuesta 7,7 € cada 100 km, frente a los 13,1 € de la gasolina. En 12.000 km al año ahorras hasta 940 €."
+image_alt = "Una mujer con blusa blanca mira el móvil en un jardín mientras su coche eléctrico blanco se recarga, cable enchufado."
+summary = """Cargar en casa en Italia cuesta entre 5,3 y 7,7 euros cada 100 km en 2026, frente a 13,1 euros en gasolina. Desde el 1 de octubre de 2026 el precio ARERA para clientes vulnerables es de 0,4343 euros por kWh; con una oferta fija del mercado libre ronda los 0,30 euros (estimación de V2C).
+
+La franja más barata es la F3: de 23:00 a 7:00 y todo el domingo. Programa el inicio de la carga a las 23:00 desde V2C Cloud e indica el precio de tu tarifa para ver lo que cuesta cada carga.
+
+Con 3 kW contratados, el cargador adapta la carga al consumo de la casa con el control dinámico de potencia y evita que salte el contador. Los puntos públicos cuestan de media 0,63 euros por kWh en alterna y 0,74 en continua."""
+
+[news.text.it]
+title = "Ricaricare a casa costa fino al 60 % in meno"
+body = "A casa la ricarica costa 7,7 € ogni 100 km, contro 13,1 € di benzina. Su 12.000 km all'anno risparmi fino a 940 €."
+image_alt = "Una donna in camicia bianca guarda lo smartphone in giardino mentre la sua auto elettrica si ricarica, cavo collegato."
+summary = """Ricaricare a casa costa tra 5,3 e 7,7 euro ogni 100 km nel 2026, contro i 13,1 euro di un'auto a benzina. Dal 1° ottobre 2026 il prezzo ARERA per i clienti vulnerabili è di 0,4343 euro al kWh; con un'offerta a prezzo fisso del mercato libero si scende a circa 0,30 euro (stima V2C).
+
+La fascia che costa meno è la F3: dalle 23 alle 7 e tutta la domenica. Programma l'inizio della ricarica alle 23 da V2C Cloud e inserisci il prezzo della tua tariffa per vedere quanto costa ogni ricarica.
+
+Con un contatore da 3 kW, il controllo di potenza dinamico adatta la ricarica ai consumi di casa ed evita che il contatore scatti. Alle colonnine pubbliche il kWh costa in media 0,63 euro in alternata e 0,74 in continua."""
+
+[news.text.de]
+title = "Laden zu Hause kostet bis zu 60 % weniger"
+body = "Zu Hause lädst du für 7,7 € pro 100 km, mit Benzin sind es 13,1 €. Bei 12.000 km im Jahr sparst du bis zu 940 €."
+image_alt = "Eine Frau in weißer Bluse schaut im Garten aufs Handy, während ihr weißes Elektroauto mit eingestecktem Kabel lädt."
+summary = """Zu Hause laden kostet in Italien 2026 zwischen 5,3 und 7,7 Euro pro 100 km, gegenüber 13,1 Euro bei einem Benziner. Seit dem 1. Oktober 2026 liegt der ARERA-Preis für schutzbedürftige Kunden bei 0,4343 Euro pro kWh, mit einem Festpreisangebot am freien Markt sind es rund 0,30 Euro (Schätzung von V2C).
+
+Am günstigsten ist das Zeitfenster F3: von 23 bis 7 Uhr und sonntags ganztägig. Stell den Ladestart in V2C Cloud auf 23 Uhr und trag deinen Tarifpreis ein, dann siehst du die Kosten jeder Ladung.
+
+Bei 3 kW Anschlussleistung passt die Wallbox die Ladung über die dynamische Leistungsregelung an den Hausverbrauch an, damit der Zähler nicht auslöst. An öffentlichen Säulen kostet die kWh im Schnitt 0,63 Euro bei AC und 0,74 Euro bei DC."""
+
+[news.text.fr]
+title = "Recharger chez soi coûte jusqu'à 60 % de moins"
+body = "Recharger chez toi coûte 7,7 € les 100 km, contre 13,1 € en essence. Sur 12 000 km par an, jusqu'à 940 € d'économies."
+image_alt = "Une femme en chemisier blanc regarde son téléphone dans un jardin pendant que sa voiture électrique se recharge."
+summary = """Recharger à la maison coûte en Italie entre 5,3 et 7,7 euros aux 100 km en 2026, contre 13,1 euros pour une voiture à essence. Depuis le 1er octobre 2026, le prix ARERA pour les clients vulnérables est de 0,4343 euro par kWh ; avec une offre à prix fixe du marché libre, il tombe à environ 0,30 euro (estimation V2C).
+
+La plage la moins chère est la F3 : de 23 h à 7 h et tout le dimanche. Programme le début de la recharge à 23 h dans V2C Cloud et saisis le prix de ton tarif pour voir le coût de chaque recharge.
+
+Avec un compteur de 3 kW, le contrôle dynamique de puissance ajuste la recharge à la consommation du logement pour que le compteur ne disjoncte pas. Sur les bornes de recharge publiques, le kWh coûte en moyenne 0,63 euro en alternatif et 0,74 en continu."""
+
+[news.text.pt]
+title = "Carregar em casa custa até 60 % menos"
+body = "Carregar em casa custa 7,7 € a cada 100 km, contra 13,1 € de gasolina. Em 12.000 km por ano, poupas até 940 €."
+image_alt = "Uma mulher de blusa branca olha para o telemóvel num jardim enquanto o seu carro elétrico carrega com o cabo ligado."
+summary = """Carregar em casa custa em Itália entre 5,3 e 7,7 euros por cada 100 km em 2026, contra 13,1 euros de um carro a gasolina. Desde 1 de outubro de 2026, o preço ARERA para clientes vulneráveis é de 0,4343 euros por kWh; com uma oferta de preço fixo do mercado livre fica em cerca de 0,30 euros (estimativa da V2C).
+
+O período mais barato é o F3: das 23h às 7h e todo o domingo. Programa o início do carregamento para as 23h na V2C Cloud e introduz o preço da tua tarifa para veres quanto custa cada carregamento.
+
+Com um contador de 3 kW, o carregador ajusta a potência ao consumo da casa através do controlo dinâmico de potência, para o contador não disparar. Nos postos públicos, o kWh custa em média 0,63 euros em corrente alternada e 0,74 em contínua."""
+link = "https://v2charge.com/pt-pt/quanto-custa-uma-carga-de-carro-eletrico-em-casa-em-2024/"
+
+[news.text.ca]
+title = "Carregar a casa costa fins a un 60 % menys"
+body = "Carregar a casa costa 7,7 € cada 100 km, davant dels 13,1 € de la gasolina. En 12.000 km l'any estalvies fins a 940 €."
+image_alt = "Una dona amb brusa blanca mira el mòbil en un jardí mentre el seu cotxe elèctric es carrega amb el cable connectat."
+summary = """Carregar a casa costa a Itàlia entre 5,3 i 7,7 euros cada 100 km el 2026, davant dels 13,1 euros d'un cotxe de gasolina. Des de l'1 d'octubre de 2026 el preu ARERA per als clients vulnerables és de 0,4343 euros per kWh; amb una oferta de preu fix del mercat lliure se situa al voltant de 0,30 euros (estimació de V2C).
+
+La franja més barata és la F3: de les 23.00 a les 7.00 i tot el diumenge. Programa l'inici de la càrrega a les 23.00 des de V2C Cloud i introdueix el preu de la teva tarifa per veure què costa cada càrrega.
+
+Amb un comptador de 3 kW, el carregador adapta la càrrega al consum de la casa amb el control dinàmic de potència i evita que el comptador salti. Als punts públics, el kWh costa de mitjana 0,63 euros en corrent altern i 0,74 en continu."""
+link = "https://v2charge.com/ca/quant-costa-una-recarrega-d-auto-electrica-a-casa-el-2024/"
+
+[news.text.eu]
+title = "Etxean kargatzea % 40-60 merkeagoa da"
+body = "Etxean kargatzeak 7,7 € balio du 100 km-ko; gasolinarekin, 13,1 €. Urtean 12.000 km eginda, 940 € arte aurrez dezakezu."
+image_alt = "Blusa zuriko emakume bat mugikorrari begira lorategian, bere auto elektriko zuria kargatzen ari den bitartean."
+summary = """2026an Italian etxean kargatzeak 5,3 eta 7,7 euro artean balio du 100 kilometroko, gasolinazko auto batek 13,1 euro gastatzen dituen bitartean. 2026ko urriaren 1etik, bezero zaurgarrientzako ARERA prezioa 0,4343 eurokoa da kWh bakoitzeko; merkatu libreko prezio finkoko eskaintza batekin, 0,30 euro ingurukoa (V2C-ren estimazioa).
+
+Merkeena F3 tartea da: 23:00etatik 7:00etara eta igande osoan. Programatu V2C Cloud-en karga 23:00etan hastea eta sartu zure tarifaren prezioa, karga bakoitzak zenbat balio duen ikusteko.
+
+3 kW-ko kontagailua baduzu, kargagailuak potentzia-kontrol dinamikoari esker etxeko kontsumora egokitzen du karga, kontagailua salta ez dadin. Puntu publikoetan kWh-ak 0,63 euro balio du batez beste korronte alternoan eta 0,74 euro korronte zuzenean."""
+
+[news.text.nl]
+title = "Thuis laden kost tot 60% minder"
+body = "Thuis laden kost 7,7 € per 100 km, benzine 13,1 €. Bij 12.000 km per jaar bespaar je tot 940 €."
+image_alt = "Een vrouw in een witte blouse kijkt in de tuin op haar telefoon terwijl haar witte elektrische auto aan de kabel laadt."
+summary = """Thuis laden kost in Italië in 2026 tussen 5,3 en 7,7 euro per 100 km, tegenover 13,1 euro voor een benzineauto. Sinds 1 oktober 2026 is de ARERA-prijs voor kwetsbare klanten 0,4343 euro per kWh; met een vastprijscontract op de vrije markt kom je rond 0,30 euro uit (schatting van V2C).
+
+Het goedkoopste tijdvak is F3: van 23.00 tot 7.00 uur en de hele zondag. Zet in V2C Cloud de start van het laden op 23.00 uur en vul je tariefprijs in, dan zie je wat elke laadbeurt kost.
+
+Bij een aansluiting van 3 kW past de laadpaal het vermogen via dynamische vermogensregeling aan op het verbruik in huis, zodat de meter niet afslaat. Bij openbare laadpunten kost een kWh gemiddeld 0,63 euro bij wisselstroom en 0,74 euro bij gelijkstroom."""
+link = "https://v2charge.com/nl/wat-kost-het-om-een-elektrische-auto-thuis-op-te-laden-in-2024/"
+
+[news.text.pl]
+title = "Ładowanie w domu kosztuje do 60% mniej"
+body = "Ładowanie w domu kosztuje 7,7 € na 100 km, benzyna 13,1 €. Przy 12 000 km rocznie oszczędzasz do 940 €."
+image_alt = "Kobieta w białej bluzce patrzy na telefon w ogrodzie, a jej biały samochód elektryczny ładuje się z podłączonym kablem."
+summary = """W 2026 roku ładowanie w domu kosztuje we Włoszech od 5,3 do 7,7 euro na 100 km, wobec 13,1 euro w aucie benzynowym. Od 1 października 2026 cena ARERA dla odbiorców wrażliwych wynosi 0,4343 euro za kWh, a przy ofercie ze stałą ceną na wolnym rynku wychodzi około 0,30 euro (szacunek V2C).
+
+Najtańsza jest strefa F3: od 23.00 do 7.00 oraz cała niedziela. Ustaw w V2C Cloud start ładowania na 23.00 i wpisz cenę swojej taryfy, żeby widzieć koszt każdego ładowania.
+
+Przy liczniku 3 kW ładowarka dzięki dynamicznej kontroli mocy dopasowuje moc do zużycia w domu, żeby licznik nie odciął zasilania. W punktach publicznych kWh kosztuje średnio 0,63 euro przy prądzie przemiennym i 0,74 euro przy stałym."""
+
+[news.text.lt]
+title = "Įkrovimas namuose kainuoja iki 60 % mažiau"
+body = "Namuose 100 km kainuoja 7,7 €, o su benzinu 13,1 €. Per metus nuvažiavus 12 000 km, sutaupai iki 940 €."
+image_alt = "Moteris su balta palaidine sode žiūri į telefoną, o jos baltas elektromobilis kraunasi prijungtu kabeliu."
+summary = """2026 metais Italijoje įkrauti namuose kainuoja nuo 5,3 iki 7,7 euro 100 kilometrų, o benzininiu automobiliu tiek nuvažiuoti kainuoja 13,1 euro. Nuo 2026 m. spalio 1 d. ARERA kaina pažeidžiamiems vartotojams yra 0,4343 euro už kWh, o pasirinkus fiksuotos kainos pasiūlymą laisvojoje rinkoje išeina apie 0,30 euro (V2C vertinimas).
+
+Pigiausia yra F3 zona: nuo 23 iki 7 valandos ir visą sekmadienį. V2C Cloud programėlėje nustatyk įkrovimo pradžią 23 valandą ir įvesk savo tarifo kainą, kad matytum, kiek kainuoja kiekvienas įkrovimas.
+
+Jei skaitiklis 3 kW, įkroviklis dinaminio galios valdymo dėka pritaiko galią prie namų suvartojimo, kad skaitiklis neišsijungtų. Viešose stotelėse kWh vidutiniškai kainuoja 0,63 euro kintamąja srove ir 0,74 euro nuolatine."""
+
+[news.text.cs]
+title = "Nabíjení doma vyjde až o 60 % levněji"
+body = "Doma zaplatíš za 100 km 7,7 €, s benzinem 13,1 €. Při 12 000 km ročně ušetříš až 940 €."
+image_alt = "Žena v bílé halence se v zahradě dívá do telefonu, zatímco její bílé elektrické auto se nabíjí připojeným kabelem."
+summary = """V roce 2026 stojí nabíjení doma v Itálii od 5,3 do 7,7 eura na 100 km, zatímco benzinové auto vyjde na 13,1 eura. Od 1. října 2026 je cena ARERA pro zranitelné zákazníky 0,4343 eura za kWh, s nabídkou s pevnou cenou na volném trhu vyjde kWh asi na 0,30 eura (odhad V2C).
+
+Nejlevnější je pásmo F3: od 23.00 do 7.00 a celou neděli. Ve V2C Cloud nastav začátek nabíjení na 23.00 a zadej cenu svého tarifu, uvidíš, kolik každé nabíjení stojí.
+
+Při sjednaných 3 kW nabíječka díky dynamickému řízení výkonu přizpůsobí nabíjení spotřebě domácnosti, aby nevypadl jistič. U veřejných stanic stojí kWh v průměru 0,63 eura u střídavého proudu a 0,74 eura u stejnosměrného."""
+link = "https://v2charge.com/cs/kolik-stoji-nabijeni-elektrickeho-auta-doma-v-roce-2024/"
+
+[news.text.zh]
+title = "在家充电比加油便宜40%至60%"
+body = "2026年在家充电每100公里7.7欧元，汽油车需13.1欧元。一年行驶12000公里，最多可省940欧元。"
+image_alt = "一位身穿白色衬衫的女士在花园里看手机，身旁的白色电动汽车正插着充电线充电。"
+summary = """2026年在意大利，家里充电每100公里约5.3到7.7欧元，燃油车同样里程要13.1欧元。2026年10月1日起，ARERA为脆弱客户定的电价为每度0.4343欧元；自由市场的固定价套餐约为每度0.30欧元（V2C估算）。
+
+最便宜的是F3时段：23点到次日7点，以及整个周日。在V2C Cloud里把充电开始时间设为23点，并填入你的电价，就能看到每次充电的花费。
+
+如果电表容量为3千瓦，充电桩会通过动态功率控制把充电功率调整到适合家里的用电情况，避免跳闸。公共充电点每度平均0.63欧元（交流）和0.74欧元（直流）。"""
+
+[[news]]
 id = "wp-es-321167"
 image = "wp-es-321167.webp"
 link = "https://v2charge.com/new-feature-in-the-v2c-app-target-energy-charging/"
@@ -1607,6 +2196,152 @@ summary = """选择你想充的电量，例如 30 kWh，达到后 Trydan 就会�
 它还能帮助你接近某个电量百分比。如果汽车电池为 60 kWh，当前为 50%，充到 80% 大约需要 18 kWh。由于充电过程中会损失一部分电能，结果可能略有出入。
 
 开启方法：在应用中打开充电桩设置，进入特殊选项，启用充电目标，然后在主界面输入 kWh 数。请先确认你的 Trydan 或 Trydan Pro 固件为 2.4.3 或更高版本。"""
+
+[[news]]
+id = "wp-es-295819"
+image = "wp-es-295819.webp"
+link = "https://v2charge.com/ocpi-the-key-protocol-to-connect-your-electric-vehicle-charger/"
+priority = 50
+starts_at = "2026-01-19T11:35:20Z"
+platforms = ["android", "ios"]
+audiences = ["business"]
+
+[news.text.en]
+title = "OCPI: the protocol that connects chargers"
+body = "Connect your charging point to networks that speak the same language as drivers' apps, and it gets used more."
+image_alt = "Three black wall chargers outside a building, a white car plugged into one and two more cars parked alongside."
+summary = """When you charge away from home, OCPI is what lets a single app start a session at public charge points on different networks and in different countries. The protocol links the company that runs the physical point, the CPO, with the one that gives you the app or the RFID card, the e-MSP. Between them they share location, availability, prices and sessions.
+
+Worth knowing before you plug in: starting a charge on someone else's network can come with a different tariff or an extra fee, because several parties are involved in the chain.
+
+At V2C we adapt our technology to fit the platforms that use OCPI, so that a point running V2C technology is visible to as many European drivers as possible."""
+
+[news.text.es]
+title = "OCPI: el protocolo que conecta los cargadores"
+body = "Conecta tu punto de recarga a redes que hablan el mismo idioma que las apps de los conductores y lo usará más gente."
+image_alt = "Tres cargadores negros en la pared de un edificio, un coche blanco enchufado a uno y dos coches aparcados al lado."
+summary = """Si viajas fuera de casa, OCPI es el motivo por el que una sola app te sirve para iniciar una carga en puntos públicos de varias redes y países. El protocolo conecta a quien opera el punto físico, el CPO, con quien te da la app o la tarjeta RFID, el e-MSP: entre ellos intercambian ubicación, disponibilidad, precios y sesiones.
+
+Antes de enchufar, ten en cuenta algo: activar un punto de una red ajena puede tener una tarifa distinta o una comisión añadida, porque intervienen varios actores en la cadena.
+
+En V2C adaptamos nuestra tecnología para encajar en las plataformas que usan OCPI, de modo que un punto con tecnología V2C sea visible para el mayor número posible de conductores europeos."""
+link = "https://v2charge.com/es/ocpi-oicp-protocolo-conectar-cargador-coche-electrico/"
+
+[news.text.it]
+title = "OCPI: il protocollo che collega i caricatori"
+body = "Collega il tuo punto di ricarica a reti che parlano la stessa lingua delle app dei conducenti e lo useranno più persone."
+image_alt = "Tre caricatori neri sulla parete di un edificio, un'auto bianca collegata a uno e due auto parcheggiate accanto."
+summary = """Quando ricarichi fuori casa, è OCPI che permette a una sola app di avviare la sessione su punti pubblici di reti e paesi diversi. Il protocollo collega chi gestisce la stazione di ricarica, il CPO, e chi ti fornisce l'app o la tessera RFID, l'e-MSP: tra loro si scambiano posizione, disponibilità, prezzi e sessioni.
+
+Una cosa da sapere prima di collegare l'auto: avviare la ricarica su una rete altrui può avere una tariffa diversa o una commissione in più, perché nella catena intervengono più soggetti.
+
+Noi di V2C adattiamo la nostra tecnologia alle piattaforme che usano OCPI, così un punto con tecnologia V2C può essere visibile al maggior numero possibile di automobilisti europei."""
+
+[news.text.de]
+title = "OCPI: das Protokoll, das Wallboxen verbindet"
+body = "Verbinde deine Wallbox mit Netzwerken, die dieselbe Sprache sprechen wie die Apps der Fahrer, und mehr Leute nutzen sie."
+image_alt = "Drei schwarze Wallboxen an einer Gebäudewand, ein weißes Auto ist angeschlossen, zwei weitere Autos stehen daneben."
+summary = """Wenn du unterwegs lädst, sorgt OCPI dafür, dass eine einzige App Ladevorgänge an öffentlichen Ladepunkten verschiedener Netze und Länder starten kann. Das Protokoll verbindet den Betreiber des Ladepunkts, den CPO, mit dem Anbieter deiner App oder RFID-Karte, dem e-MSP. Beide tauschen Standort, Verfügbarkeit, Preise und Ladevorgänge aus.
+
+Gut zu wissen, bevor du ansteckst: In einem fremden Netz kann ein anderer Tarif oder eine zusätzliche Gebühr anfallen, weil mehrere Beteiligte in der Kette mitwirken.
+
+Bei V2C passen wir unsere Technik an Plattformen an, die OCPI nutzen, damit ein Ladepunkt mit V2C-Technik für möglichst viele europäische Fahrerinnen und Fahrer sichtbar ist."""
+
+[news.text.fr]
+title = "OCPI : le protocole qui connecte les bornes"
+body = "Connecte ta borne à des réseaux qui parlent la même langue que les applications des conducteurs : plus de monde l'utilise."
+image_alt = "Trois bornes noires sur la façade d'un bâtiment, une voiture blanche branchée et deux voitures garées à côté."
+summary = """Quand tu recharges en déplacement, c'est OCPI qui permet à une seule application de lancer une session sur des bornes de recharge publiques de plusieurs réseaux et pays. Le protocole relie l'exploitant de la borne, le CPO, et celui qui te fournit l'application ou le badge RFID, l'e-MSP : ils échangent la localisation, la disponibilité, les prix et les sessions.
+
+À savoir avant de brancher : sur un réseau tiers, le tarif peut être différent ou s'accompagner d'une commission, car plusieurs acteurs interviennent.
+
+Chez V2C, nous adaptons notre technologie aux plateformes qui utilisent OCPI, pour qu'une borne équipée de technologie V2C soit visible par un maximum de conducteurs européens."""
+
+[news.text.pt]
+title = "OCPI: o protocolo que liga os carregadores"
+body = "Liga o teu ponto de carregamento a redes que falam a mesma língua das apps dos condutores e passa a ser usado por mais gente."
+image_alt = "Três carregadores pretos na parede de um edifício, um carro branco ligado a um e dois carros estacionados ao lado."
+summary = """Quando carregas fora de casa, é o OCPI que permite usar uma única aplicação para iniciar o carregamento em pontos públicos de várias redes e países. O protocolo liga quem opera o ponto físico, o CPO, a quem te dá a aplicação ou o cartão RFID, o e-MSP. Entre eles trocam localização, disponibilidade, preços e sessões.
+
+Antes de ligares o carro, convém saberes que iniciar um carregamento numa rede alheia pode ter uma tarifa diferente ou uma comissão adicional, porque há vários intervenientes na cadeia.
+
+Na V2C adaptamos a nossa tecnologia às plataformas que usam OCPI, para que um ponto com tecnologia V2C seja visível para o maior número possível de condutores europeus."""
+link = "https://v2charge.com/pt-pt/ocpi-o-protocolo-chave-para-conectar-o-seu-carregador-de-carro-eletrico/"
+
+[news.text.ca]
+title = "OCPI: el protocol que connecta els carregadors"
+body = "Connecta el teu punt de recàrrega a xarxes que parlen la mateixa llengua que les apps dels conductors i el farà servir més gent."
+image_alt = "Tres carregadors negres a la paret d'un edifici, un cotxe blanc endollat a un i dos cotxes aparcats al costat."
+summary = """Quan carregues fora de casa, l'OCPI és el que fa que una sola aplicació et serveixi per iniciar una càrrega en punts públics de xarxes i països diferents. El protocol connecta qui opera el punt físic, el CPO, amb qui et dona l'aplicació o la targeta RFID, l'e-MSP. Entre ells intercanvien ubicació, disponibilitat, preus i sessions.
+
+Abans d'endollar, tingues en compte una cosa: activar un punt d'una xarxa aliena pot tenir una tarifa diferent o una comissió afegida, perquè hi intervenen diversos actors.
+
+A V2C adaptem la nostra tecnologia a les plataformes que fan servir OCPI, de manera que un punt amb tecnologia V2C sigui visible per al màxim nombre de conductors europeus."""
+link = "https://v2charge.com/ca/ocpi-el-protocol-clau-per-connectar-el-teu-carregador-de-cotxe-electric/"
+
+[news.text.eu]
+title = "OCPI: kargagailuak lotzen dituen protokoloa"
+body = "Lotu zure karga-puntua gidarien aplikazioen hizkuntza bera darabilten sareetara, eta jende gehiagok erabiliko du."
+image_alt = "Hiru kargagailu beltz eraikin baten horman, auto zuri bat konektatuta eta beste bi auto ondoan aparkatuta."
+summary = """Etxetik kanpo kargatzen duzunean, OCPI protokoloari esker aplikazio bakar batekin has dezakezu karga sare eta herrialde desberdinetako puntu publikoetan. Protokoloak puntua ustiatzen duena, CPOa, eta aplikazioa edo RFID txartela ematen dizuna, e-MSPa, lotzen ditu: kokapena, erabilgarritasuna, prezioak eta saioak trukatzen dituzte.
+
+Entxufatu aurretik, jakin ezazu beste sare bateko puntu bat abiarazteak tarifa desberdina edo komisio gehigarria izan dezakeela, katean hainbat eragilek parte hartzen dutelako.
+
+V2C-n gure teknologia OCPI erabiltzen duten plataformetara egokitzen dugu, V2C teknologia duen puntu bat ahalik eta gidari europar gehienentzat ikusgai egon dadin."""
+link = "https://v2charge.com/es/ocpi-oicp-protocolo-conectar-cargador-coche-electrico/"
+
+[news.text.nl]
+title = "OCPI: het protocol dat laadpalen verbindt"
+body = "Verbind je laadpaal met netwerken die dezelfde taal spreken als de apps van bestuurders, en meer mensen gebruiken hem."
+image_alt = "Drie zwarte laadpalen aan de gevel van een gebouw, een witte auto staat aangesloten en twee auto's staan ernaast."
+summary = """Als je onderweg laadt, zorgt OCPI ervoor dat je met één app een sessie kunt starten bij openbare laadpunten van verschillende netwerken en landen. Het protocol verbindt de partij die het laadpunt beheert, de CPO, met de partij die jou de app of de RFID-pas geeft, de e-MSP. Samen wisselen ze locatie, beschikbaarheid, prijzen en sessies uit.
+
+Handig om te weten voordat je de stekker erin steekt: laden op een vreemd netwerk kan een ander tarief of extra kosten met zich meebrengen, omdat er meerdere partijen bij betrokken zijn.
+
+Bij V2C stemmen we onze technologie af op platforms die OCPI gebruiken, zodat een laadpunt met V2C-technologie zichtbaar is voor zo veel mogelijk Europese rijders."""
+link = "https://v2charge.com/nl/ocpi-het-sleutelprotocol-om-je-elektrische-auto-oplader-aan-te-sluiten/"
+
+[news.text.pl]
+title = "OCPI: protokół, który łączy ładowarki"
+body = "Podłącz swój punkt ładowania do sieci, które mówią tym samym językiem co aplikacje kierowców, a korzystać z niego będzie więcej osób."
+image_alt = "Trzy czarne ładowarki na ścianie budynku, białe auto podłączone do jednej z nich oraz dwa inne auta zaparkowane obok."
+summary = """Kiedy ładujesz poza domem, to właśnie OCPI sprawia, że jedną aplikacją uruchomisz sesję w publicznych punktach różnych sieci i krajów. Protokół łączy firmę, która obsługuje punkt, czyli CPO, z dostawcą twojej aplikacji lub karty RFID, czyli e-MSP. Wymieniają między sobą lokalizację, dostępność, ceny i dane o sesjach.
+
+Zanim podłączysz auto, pamiętaj: uruchomienie ładowania w obcej sieci może wiązać się z inną taryfą lub dodatkową prowizją, bo w łańcuchu bierze udział kilka podmiotów.
+
+W V2C dostosowujemy naszą technologię do platform korzystających z OCPI, żeby punkt z technologią V2C był widoczny dla jak największej liczby kierowców w Europie."""
+
+[news.text.lt]
+title = "OCPI: protokolas, jungiantis įkroviklius"
+body = "Prijunk savo įkrovimo tašką prie tinklų, kurie kalba ta pačia kalba kaip vairuotojų programėlės, ir juo naudosis daugiau žmonių."
+image_alt = "Trys juodi įkrovikliai ant pastato sienos, prie vieno prijungtas baltas automobilis, šalia stovi dar du automobiliai."
+summary = """Kai įkrauni ne namuose, būtent OCPI leidžia viena programėle pradėti įkrovimą viešose stotelėse skirtinguose tinkluose ir šalyse. Protokolas sujungia stotelę valdančią įmonę, CPO, su ta, kuri tau duoda programėlę ar RFID kortelę, e-MSP. Jos tarpusavyje keičiasi informacija apie vietą, užimtumą, kainas ir įkrovimo seansus.
+
+Prieš prijungiant automobilį verta žinoti: pradėjus įkrovimą svetimame tinkle gali galioti kitas tarifas arba papildomas mokestis, nes grandinėje dalyvauja kelios įmonės.
+
+V2C pritaiko savo technologiją platformoms, kurios naudoja OCPI, kad stotelė su V2C technologija būtų matoma kuo didesniam Europos vairuotojų skaičiui."""
+link = "https://v2charge.com/lt/ocpi-oicp-protocolo-conectar-cargador-coche-electrico-lt/"
+
+[news.text.cs]
+title = "OCPI: protokol, který propojuje nabíječky"
+body = "Připoj své nabíjecí místo k sítím, které mluví stejným jazykem jako aplikace řidičů, a začne ho využívat víc lidí."
+image_alt = "Tři černé nabíječky na stěně budovy, bílé auto připojené k jedné z nich a vedle dvě zaparkovaná auta."
+summary = """Když nabíjíš mimo domov, díky OCPI ti jedna aplikace stačí ke spuštění nabíjení na veřejných stanicích různých sítí a zemí. Protokol propojuje provozovatele stanice, tedy CPO, s poskytovatelem tvé aplikace nebo RFID karty, tedy e-MSP. Vyměňují si polohu, dostupnost, ceny a údaje o nabíjení.
+
+Než auto připojíš, počítej s tím, že nabíjení v cizí síti může mít jiný tarif nebo příplatek, protože v řetězci vystupuje několik stran.
+
+Ve V2C přizpůsobujeme svou technologii platformám, které OCPI využívají, aby byla stanice s technologií V2C viditelná pro co nejvíce evropských řidičů."""
+link = "https://v2charge.com/cs/ocpi-kli-ov-protokol-pro-p-ipojeni-va-i-nabije-ky-elektrickeho-vozidla/"
+
+[news.text.zh]
+title = "OCPI：连接充电桩的协议"
+body = "把你的充电桩接入与车主手机应用使用同一种语言的网络，就会有更多人使用。"
+image_alt = "建筑外墙上装有三台黑色充电桩，一辆白色汽车正连接其中一台，旁边还停着两辆汽车。"
+summary = """在外充电时，OCPI 协议让你用一个 App 就能在不同运营商、不同国家的公共充电桩上启动充电。它连接管理充电桩的 CPO 和为你提供 App 或 RFID 卡的 e-MSP，双方交换位置、可用状态、价格和充电记录。
+
+插枪前要注意：在其他网络的充电桩上启动充电，可能适用不同费率或额外手续费，因为链条中涉及多方。
+
+在 V2C，我们让自己的技术适配使用 OCPI 的平台，让搭载 V2C 技术的充电桩被尽可能多的欧洲车主看到。"""
 
 [[news]]
 id = "wp-es-293768"
@@ -2051,6 +2786,150 @@ summary = """Oasys 是 V2C 面向企业的电池储能系统。它在电价较�
 在用电高峰时它也能提供帮助，例如多辆汽车同时充电时，部分功率由电池提供。你可以在 V2C Cloud 中远程查看发电、用电和储能情况。"""
 
 [[news]]
+id = "wp-es-7048"
+image = "wp-es-7048.webp"
+link = "https://v2charge.com/modes-types-charging-electric-car/"
+priority = 50
+starts_at = "2026-12-09T14:13:29Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Charger types: connectors and power for home"
+body = "The converter sits in the car, not in the wall unit. See which charger fits at home: 7.4 kW single-phase or 22 kW three-phase, type 2."
+image_alt = "Grey electric SUV parked outside a house at dusk, plugged into a black V2C wall charger, with solar panels on the roof."
+summary = """At home, the right equipment is a wall charger in mode 3 with a Type 2 connector: 7.4 kW if your supply is single-phase, and 22 kW only with a three-phase supply and a car that accepts that power in AC. Charging 50 kWh takes about 7 hours at 7.4 kW and about 2.5 hours at 22 kW.
+
+The work is always done by a qualified installation company. In Spain a dedicated circuit and a class A residual current device of 30 mA at most are required (ITC-BT-52), and in October 2026 the cost ran from 800 to 1,600 euros in a detached house and from 1,200 to 2,200 euros in a shared garage.
+
+Also in Spain, the 15 percent income tax deduction covers installations finished before 31 December 2026."""
+
+[news.text.es]
+title = "Tipos de cargadores: conectores y potencia"
+body = "El convertidor está en el coche, no en la pared. En casa: 7,4 kW en monofásica o 22 kW en trifásica, con conector tipo 2."
+image_alt = "SUV eléctrico gris junto a una casa al atardecer, enchufado a un cargador V2C negro, con placas solares en el tejado."
+summary = """En casa el equipo adecuado es un cargador de pared en modo 3 con conector tipo 2: 7,4 kW si tu vivienda es monofásica y 22 kW solo con suministro trifásico y un coche que admita esa potencia en alterna. Cargar 50 kWh lleva unas 7 horas a 7,4 kW y unas 2 horas y media a 22 kW.
+
+La instalación la hace siempre una empresa instaladora habilitada, con circuito exclusivo y diferencial de clase A de 30 mA como máximo, según la ITC-BT-52. A octubre de 2026 cuesta entre 800 y 1.600 euros en vivienda unifamiliar y entre 1.200 y 2.200 euros en garaje comunitario.
+
+La deducción del 15 % en el IRPF cubre instalaciones terminadas antes del 31 de diciembre de 2026."""
+link = "https://v2charge.com/es/modos-y-tipos-de-recarga-en-el-mercado-de-los-coches-electricos/"
+
+[news.text.it]
+title = "Tipi di caricatori: connettori e potenza"
+body = "Il convertitore è nell'auto, non nel punto a parete. A casa: 7,4 kW in monofase o 22 kW in trifase, con connettore tipo 2."
+image_alt = "SUV elettrico grigio accanto a una casa al tramonto, collegato a un caricatore V2C nero, con pannelli solari sul tetto."
+summary = """A casa serve una stazione di ricarica a parete in modo 3 con connettore Tipo 2: 7,4 kW se la tua fornitura è monofase, 22 kW solo con fornitura trifase e un'auto che accetti quella potenza in corrente alternata. Caricare 50 kWh richiede circa 7 ore a 7,4 kW e circa 2 ore e mezza a 22 kW.
+
+L'impianto lo realizza sempre un'impresa installatrice abilitata. In Spagna servono un circuito dedicato e un differenziale di classe A da massimo 30 mA (ITC-BT-52), e a ottobre 2026 la spesa andava da 800 a 1.600 euro in una casa unifamiliare e da 1.200 a 2.200 euro in un garage condominiale.
+
+Sempre in Spagna, la detrazione fiscale del 15% vale per gli impianti terminati entro il 31 dicembre 2026."""
+link = "https://v2charge.com/it/modalita-tipi-ricarica-auto-elettriche/"
+
+[news.text.de]
+title = "Ladestations-Typen: Stecker und Leistung"
+body = "Der Gleichrichter sitzt im Auto, nicht in der Wallbox. Zu Hause: 7,4 kW einphasig oder 22 kW dreiphasig, Typ-2-Stecker."
+image_alt = "Grauer Elektro-SUV vor einem Haus am Abend, angeschlossen an eine schwarze V2C-Wallbox, Solarmodule auf dem Dach."
+summary = """Zu Hause ist eine Wallbox im Lademodus 3 mit Typ-2-Stecker das Richtige: 7,4 kW bei einphasigem Anschluss, 22 kW nur bei Drehstrom und wenn dein Auto diese Leistung bei Wechselstrom aufnimmt. Das Laden von 50 kWh dauert rund 7 Stunden bei 7,4 kW und rund 2,5 Stunden bei 22 kW.
+
+Die Installation übernimmt immer ein zugelassener Fachbetrieb. In Spanien sind ein eigener Stromkreis und ein FI-Schutzschalter Typ A mit höchstens 30 mA vorgeschrieben (ITC-BT-52). Im Oktober 2026 kostete es 800 bis 1.600 Euro im Einfamilienhaus und 1.200 bis 2.200 Euro in einer Gemeinschaftsgarage.
+
+Ebenfalls in Spanien gilt die Steuerermäßigung von 15 Prozent für Anlagen, die vor dem 31. Dezember 2026 fertig sind."""
+
+[news.text.fr]
+title = "Types de bornes : connecteurs et puissance"
+body = "Le convertisseur est dans la voiture, pas dans la borne. À la maison : 7,4 kW en monophasé ou 22 kW en triphasé, type 2."
+image_alt = "SUV électrique gris devant une maison le soir, branché sur une borne V2C noire, panneaux solaires sur le toit."
+summary = """Chez toi, l'équipement adapté est une borne de recharge murale en mode 3 avec connecteur Type 2 : 7,4 kW en monophasé, 22 kW seulement en triphasé et avec une voiture qui accepte cette puissance en courant alternatif. Recharger 50 kWh prend environ 7 heures à 7,4 kW et environ 2 heures et demie à 22 kW.
+
+La pose est toujours réalisée par une entreprise d'installation habilitée. En Espagne, il faut un circuit dédié et un différentiel de classe A de 30 mA maximum (ITC-BT-52), et en octobre 2026 il fallait compter de 800 à 1 600 euros en maison individuelle et de 1 200 à 2 200 euros en garage collectif.
+
+La déduction d'impôt espagnole de 15 % concerne les installations terminées avant le 31 décembre 2026."""
+link = "https://v2charge.com/fr/modes-types-recharge-voitures-electriques/"
+
+[news.text.pt]
+title = "Tipos de carregadores: conectores e potência"
+body = "O conversor está no carro, não na parede. Em casa: 7,4 kW em monofásico ou 22 kW em trifásico, com conector tipo 2."
+image_alt = "SUV elétrico cinzento junto a uma casa ao anoitecer, ligado a um carregador V2C preto, com painéis solares no telhado."
+summary = """Em casa, o equipamento certo é um carregador de parede no modo 3 com ficha Tipo 2: 7,4 kW se a tua instalação for monofásica e 22 kW só com trifásica e um carro que aceite essa potência em corrente alternada. Carregar 50 kWh demora cerca de 7 horas a 7,4 kW e cerca de 2 horas e meia a 22 kW.
+
+A instalação é sempre feita por uma empresa instaladora habilitada. Em Espanha exige-se um circuito exclusivo e um diferencial de classe A de 30 mA no máximo (ITC-BT-52), e em outubro de 2026 o custo ia de 800 a 1.600 euros numa moradia e de 1.200 a 2.200 euros numa garagem partilhada.
+
+Também em Espanha, a dedução de 15% no IRPF abrange instalações concluídas antes de 31 de dezembro de 2026."""
+link = "https://v2charge.com/pt-pt/modos-e-tipos-de-recarga-no-mercado-de-carros-eletricos/"
+
+[news.text.ca]
+title = "Tipus de carregadors: connectors i potència"
+body = "El convertidor és al cotxe, no a la paret. A casa: 7,4 kW en monofàsica o 22 kW en trifàsica, amb connector tipus 2."
+image_alt = "SUV elèctric gris davant d'una casa al capvespre, connectat a un carregador V2C negre, amb plaques solars a la teulada."
+summary = """A casa, l'equip adequat és un carregador de paret en mode 3 amb connector Tipus 2: 7,4 kW si el teu subministrament és monofàsic i 22 kW només amb trifàsic i un cotxe que admeti aquesta potència en corrent altern. Carregar 50 kWh triga unes 7 hores a 7,4 kW i unes 2 hores i mitja a 22 kW.
+
+La instal·lació sempre la fa una empresa instal·ladora habilitada, amb circuit exclusiu i diferencial de classe A de 30 mA com a màxim, segons la ITC-BT-52. A l'octubre de 2026 costava entre 800 i 1.600 euros en un habitatge unifamiliar i entre 1.200 i 2.200 euros en un garatge comunitari.
+
+La deducció del 15% a l'IRPF cobreix les instal·lacions acabades abans del 31 de desembre de 2026."""
+link = "https://v2charge.com/ca/modes-i-tipus-de-recarrega-al-mercat-dels-cotxes-electrics/"
+
+[news.text.eu]
+title = "Kargagailu motak: konektoreak eta potentzia"
+body = "Korrontea bihurtzen duena autoan dago, ez hormako kargagailuan. Etxean: 7,4 kW monofasikoa edo 22 kW trifasikoa, 2 motako konektorea."
+image_alt = "SUV elektriko grisa etxe baten aurrean ilunabarrean, V2C kargagailu beltz batera konektatuta, teilatuan eguzki-plakak."
+summary = """Etxean egokiena hormako kargagailua da, 3 moduan eta Tipo 2 konektorearekin: 7,4 kW zure hornidura monofasikoa bada, eta 22 kW hiru faseko hornidurarekin bakarrik, autoak potentzia hori korronte alternoan onartzen badu. 50 kWh kargatzeko 7 ordu inguru behar dira 7,4 kW-rekin eta 2 ordu eta erdi 22 kW-rekin.
+
+Instalazioa beti enpresa instalatzaile baimendu batek egiten du. Espainian zirkuitu esklusiboa eta gehienez 30 mA-ko A klaseko diferentziala eskatzen dira (ITC-BT-52), eta 2026ko urrian 800 eta 1.600 euro artean kostatzen zen etxe unifamiliarrean, eta 1.200 eta 2.200 euro artean garaje komunitarioan.
+
+Espainian ere, PFEZaren % 15eko kenkaria 2026ko abenduaren 31 baino lehen amaitutako instalazioei dagokie."""
+link = "https://v2charge.com/eu/elektriko-ibilgailuen-merkatuan-kargatzeko-moduak-eta-motak/"
+
+[news.text.nl]
+title = "Soorten laadpalen: stekkers en vermogen"
+body = "De boordlader zit in de auto, niet in de laadpaal. Thuis: 7,4 kW eenfasig of 22 kW driefasig, met type 2-stekker."
+image_alt = "Grijze elektrische SUV voor een huis in de schemering, aangesloten op een zwarte V2C-laadpaal, zonnepanelen op het dak."
+summary = """Thuis heb je een laadpaal aan de muur in laadmodus 3 met type 2-connector nodig: 7,4 kW bij een eenfaseaansluiting en 22 kW alleen bij een driefasige aansluiting en als je auto dat vermogen op wisselstroom aankan. 50 kWh laden duurt ongeveer 7 uur bij 7,4 kW en ongeveer 2,5 uur bij 22 kW.
+
+De installatie doet altijd een erkend installatiebedrijf. In Spanje zijn een eigen groep en een aardlekschakelaar type A van maximaal 30 mA verplicht (ITC-BT-52), en in oktober 2026 lag de prijs tussen 800 en 1.600 euro bij een vrijstaande woning en tussen 1.200 en 2.200 euro in een gedeelde garage.
+
+Ook in Spanje geldt de belastingaftrek van 15 procent voor installaties die voor 31 december 2026 klaar zijn."""
+
+[news.text.pl]
+title = "Rodzaje ładowarek: złącza i moc w domu"
+body = "Prąd zmienny na stały zamienia układ w samochodzie, a nie ładowarka. W domu: 7,4 kW jednofazowo lub 22 kW trójfazowo, złącze typu 2."
+image_alt = "Szary elektryczny SUV przed domem o zmierzchu, podłączony do czarnej ładowarki V2C, panele słoneczne na dachu."
+summary = """W domu właściwym rozwiązaniem jest ładowarka ścienna w trybie 3 ze złączem Typu 2: 7,4 kW przy zasilaniu jednofazowym i 22 kW tylko przy trójfazowym, jeśli twój samochód przyjmuje taką moc w prądzie przemiennym. Naładowanie 50 kWh zajmuje około 7 godzin przy 7,4 kW i około 2,5 godziny przy 22 kW.
+
+Instalację zawsze wykonuje uprawniona firma instalacyjna. W Hiszpanii wymagany jest osobny obwód i wyłącznik różnicowoprądowy klasy A o czułości maksymalnie 30 mA (ITC-BT-52), a w październiku 2026 koszt wynosił od 800 do 1600 euro w domu jednorodzinnym i od 1200 do 2200 euro we wspólnym garażu.
+
+Również w Hiszpanii ulga podatkowa w wysokości 15 procent obejmuje instalacje zakończone przed 31 grudnia 2026."""
+
+[news.text.lt]
+title = "Įkroviklių tipai: jungtys ir galia namams"
+body = "Kintamąją srovę į nuolatinę keičia įrenginys automobilyje, o ne įkroviklyje. Namams: 7,4 kW vienfazis arba 22 kW trifazis, 2 tipo jungtis."
+image_alt = "Pilkas elektrinis visureigis šalia namo sutemus, prijungtas prie juodo V2C įkroviklio, ant stogo saulės moduliai."
+summary = """Namuose tinka sieninis įkroviklis, veikiantis 3 režimu su 2 tipo jungtimi: 7,4 kW, jei turi vienfazį tinklą, ir 22 kW tik esant trifaziam tinklui ir jei automobilis priima tokią galią kintamąja srove. 50 kWh įkrauti užtrunka apie 7 valandas su 7,4 kW ir apie 2,5 valandos su 22 kW.
+
+Įrengimo darbus visada atlieka tik įgaliota montavimo įmonė. Ispanijoje privaloma atskira grandinė ir ne didesnė kaip 30 mA A klasės nuotėkio srovės apsauga (ITC-BT-52), o 2026 m. spalį kaina siekė nuo 800 iki 1600 eurų individualiame name ir nuo 1200 iki 2200 eurų bendrame garaže.
+
+Taip pat Ispanijoje 15 procentų pajamų mokesčio lengvata taikoma iki 2026 m. gruodžio 31 d. baigtiems darbams."""
+
+[news.text.cs]
+title = "Typy nabíječek: konektory a výkon pro domácnost"
+body = "Střídavý proud na stejnosměrný mění součástka v autě, ne nabíječka na zdi. Doma: 7,4 kW jednofázově nebo 22 kW třífázově, konektor typu 2."
+image_alt = "Šedé elektrické SUV před domem za soumraku, připojené k černé nabíječce V2C, na střeše solární panely."
+summary = """Doma je správným řešením nástěnná nabíječka v režimu 3 s konektorem typu 2: 7,4 kW při jednofázové přípojce a 22 kW jen u třífázové a pokud tvoje auto takový střídavý výkon přijme. Nabití 50 kWh trvá zhruba 7 hodin při 7,4 kW a zhruba 2,5 hodiny při 22 kW.
+
+Instalaci vždy provádí oprávněná montážní firma. Ve Španělsku je nutný samostatný obvod a proudový chránič typu A s hodnotou nejvýše 30 mA (ITC-BT-52). V říjnu 2026 vyšla celá instalace na 800 až 1 600 eur v rodinném domě a na 1 200 až 2 200 eur ve společné garáži.
+
+Rovněž ve Španělsku se sleva na dani 15 procent vztahuje na instalace dokončené před 31. prosincem 2026."""
+
+[news.text.zh]
+title = "充电桩类型：家用接口与功率"
+body = "把交流电转换成直流电的部件在车上，不在墙上的充电桩里。家用：单相7.4 kW或三相22 kW，采用2型接口。"
+image_alt = "傍晚时分，一辆灰色电动SUV停在住宅前，连接着墙上的黑色V2C充电桩，屋顶装有太阳能板。"
+summary = """家用最合适的是壁挂式充电桩,采用模式3和Type 2接口:单相电7.4千瓦,三相电才能达到22千瓦,还要车辆本身支持这么大的交流功率。充入50千瓦时,7.4千瓦约需7小时,22千瓦约需2.5小时。
+
+安装必须由有资质的安装公司完成。在西班牙,需要独立回路和不超过30毫安的A型漏电保护器(ITC-BT-52);2026年10月,独栋住宅的费用为800到1600欧元,共用车库为1200到2200欧元。
+
+同样在西班牙,15%的个人所得税抵扣适用于2026年12月31日前完工的安装。"""
+
+[[news]]
 id = "wp-es-467536"
 image = "wp-es-467536.webp"
 link = "https://v2charge.com/iso-15118-20-afir-guide/"
@@ -2198,6 +3077,144 @@ summary = """如果你的充电桩是在 2027 年之前安装的，可以像现�
 ISO 15118-20 规定了汽车与充电桩之间的通信方式。对于兼容车型，插上充电枪即可开始充电，无需刷卡或使用应用，电能还可以双向流动。通信始终加密。
 
 Trydan ISO 15118-20 将于 2027 年上市。如果你打算在此之后安装充电桩，请查看厂商文件，确认该型号已支持这一标准。"""
+
+[[news]]
+id = "wp-es-477814"
+image = "wp-es-477814.webp"
+link = "https://v2charge.com/es/diferencial-tipo-b-cargador-coche-electrico/"
+priority = 50
+starts_at = "2026-12-14T14:52:45Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Type B RCD for EV charging: do you need it?"
+body = "Two valid options: a type B RCD, or a 30 mA type A with a 6 mA DC leakage detector, an accessory at €96.80 VAT included."
+image_alt = "A dark electric car charging outside a modern house at dusk, cable plugged in, with two people walking nearby."
+summary = """Ask your electrician how your charge point is protected against DC leakage. There are two valid solutions: a type B RCD, or a 30 mA type A RCD together with a 6 mA DC leakage detector. In Spain, the ITC-BT-52 standard requires an individual RCD of no more than 30 mA per connection point, class A as a minimum.
+
+In Spain, Trydan and Trydan Pro do not include 6 mA DC detection as standard. It is added with the V2C DC leakage detector, an accessory fitted by your electrician: 96.80 euros including VAT in December 2026, plus labour.
+
+The charger's software leakage detector resets itself after 60 seconds, up to 10 times a day, but it does not replace protection against direct current."""
+
+[news.text.es]
+title = "Diferencial tipo B para cargar: ¿hace falta?"
+body = "Dos soluciones válidas: diferencial tipo B, o tipo A de 30 mA con detector DC de 6 mA. El detector cuesta 96,80 € IVA incluido."
+image_alt = "Coche eléctrico oscuro cargando frente a una casa moderna, con el cable conectado y dos personas al lado."
+summary = """Pregunta a tu electricista cómo queda cubierta la fuga de corriente continua en tu punto de recarga. La ITC-BT-52 pide un diferencial individual de 30 mA como máximo por punto de conexión, de clase A como mínimo. Hay dos soluciones válidas: un diferencial tipo B, o un tipo A de 30 mA con un detector de fugas DC de 6 mA.
+
+En España, Trydan y Trydan Pro no llevan de serie esa detección de continua. Se añade con el detector de fugas DC de V2C, un accesorio que monta el electricista: 96,80 € IVA incluido a diciembre de 2026, más la mano de obra.
+
+El detector de fugas por software del cargador se rearma solo a los 60 segundos, hasta 10 veces al día, pero no sustituye a esa protección."""
+
+[news.text.it]
+title = "Differenziale tipo B per la ricarica: serve?"
+body = "Due soluzioni valide: differenziale tipo B, oppure tipo A da 30 mA con rilevatore DC da 6 mA, accessorio a 96,80 € IVA inclusa."
+image_alt = "Auto elettrica scura in ricarica davanti a una casa moderna al tramonto, cavo collegato e due persone che passano."
+summary = """Chiedi al tuo elettricista come è protetto il tuo punto di ricarica dalle dispersioni in corrente continua. Le soluzioni valide sono due: un differenziale di tipo B oppure un tipo A da 30 mA con un rilevatore di dispersioni DC da 6 mA. In Spagna la norma ITC-BT-52 chiede un differenziale individuale di 30 mA al massimo per punto di connessione, almeno di classe A.
+
+In Spagna, Trydan e Trydan Pro non hanno di serie il rilevamento della continua da 6 mA. Si aggiunge con il rilevatore di dispersioni DC di V2C, un accessorio montato dall'elettricista: 96,80 € IVA inclusa a dicembre 2026, più la manodopera.
+
+Il rilevatore software del caricatore si riarma da solo dopo 60 secondi, fino a 10 volte al giorno, ma non sostituisce questa protezione."""
+
+[news.text.de]
+title = "FI-Schutzschalter Typ B: brauchst du ihn?"
+body = "Zwei gültige Lösungen: Typ B oder Typ A mit 30 mA plus DC-Fehlerstromsensor mit 6 mA, Zubehör für 96,80 € inkl. MwSt."
+image_alt = "Dunkles Elektroauto lädt in der Dämmerung vor einem modernen Haus, Kabel eingesteckt, zwei Personen gehen vorbei."
+summary = """Frag deinen Elektriker, wie deine Wallbox gegen Gleichstrom-Fehlerströme geschützt ist. Zwei Lösungen sind zulässig: ein Fehlerstromschutzschalter vom Typ B oder ein Typ A mit 30 mA plus ein DC-Fehlerstromsensor mit 6 mA. In Spanien verlangt die Norm ITC-BT-52 pro Anschlusspunkt einen eigenen Schutzschalter mit höchstens 30 mA, mindestens Typ A.
+
+In Spanien haben Trydan und Trydan Pro die 6-mA-Gleichstromerkennung nicht serienmäßig an Bord. Sie lässt sich mit dem DC-Fehlerstromsensor von V2C nachrüsten, den der Elektriker montiert: 96,80 Euro inklusive MwSt. im Dezember 2026, plus Arbeitszeit.
+
+Die Software-Fehlerstromerkennung der Wallbox schaltet nach 60 Sekunden von selbst wieder ein, bis zu zehnmal am Tag, ersetzt aber den Gleichstromschutz nicht."""
+
+[news.text.fr]
+title = "Différentiel type B pour la recharge : nécessaire ?"
+body = "Deux solutions valables : un différentiel type B ou un type A de 30 mA avec un détecteur DC de 6 mA, accessoire à 96,80 € TTC."
+image_alt = "Voiture électrique sombre en charge devant une maison moderne au crépuscule, câble branché, deux personnes à côté."
+summary = """Demande à ton électricien comment ta borne de recharge est protégée contre les fuites en courant continu. Deux solutions sont valables : un différentiel de type B, ou un type A de 30 mA associé à un détecteur de fuites DC de 6 mA. En Espagne, la norme ITC-BT-52 impose un différentiel individuel de 30 mA maximum par point de connexion, de classe A au minimum.
+
+En Espagne, Trydan et Trydan Pro n'intègrent pas de série la détection des fuites de 6 mA en courant continu. Elle s'ajoute avec le détecteur de fuites DC de V2C, un accessoire posé par l'électricien : 96,80 € TTC en décembre 2026, plus la main-d'œuvre.
+
+Le détecteur logiciel de la borne se réarme seul au bout de 60 secondes, jusqu'à 10 fois par jour, mais il ne remplace pas cette protection."""
+
+[news.text.pt]
+title = "Diferencial tipo B no carregamento: é preciso?"
+body = "Duas soluções válidas: diferencial tipo B ou tipo A de 30 mA com detetor DC de 6 mA, acessório a 96,80 € com IVA."
+image_alt = "Carro elétrico escuro a carregar em frente a uma casa moderna ao anoitecer, cabo ligado e duas pessoas a passar."
+summary = """Pergunta ao teu eletricista como é que o teu ponto de carregamento está protegido contra fugas em corrente contínua. Há duas soluções válidas: um diferencial do tipo B, ou um tipo A de 30 mA com um detetor de fugas DC de 6 mA. Em Espanha, a norma ITC-BT-52 exige um diferencial individual de 30 mA no máximo por ponto de ligação, de classe A no mínimo.
+
+Em Espanha, o Trydan e o Trydan Pro não trazem de série essa deteção de 6 mA em corrente contínua. Acrescenta-se com o detetor de fugas DC da V2C, um acessório montado pelo eletricista: 96,80 € com IVA em dezembro de 2026, mais a mão de obra.
+
+O detetor de fugas por software do carregador rearma-se sozinho ao fim de 60 segundos, até 10 vezes por dia, mas não substitui essa proteção."""
+
+[news.text.ca]
+title = "Diferencial tipus B per carregar: cal?"
+body = "Dues solucions vàlides: diferencial tipus B o tipus A de 30 mA amb detector DC de 6 mA, accessori de 96,80 € IVA inclòs."
+image_alt = "Cotxe elèctric fosc carregant-se davant d'una casa moderna al capvespre, amb el cable connectat i dues persones a prop."
+summary = """Pregunta al teu electricista com està protegit el teu punt de recàrrega davant les fuites de corrent continu. Hi ha dues solucions vàlides: un diferencial de tipus B, o un tipus A de 30 mA amb un detector de fuites DC de 6 mA. A Espanya, la ITC-BT-52 demana un diferencial individual de 30 mA com a màxim per punt de connexió, de classe A com a mínim.
+
+A Espanya, el Trydan i el Trydan Pro no porten de sèrie aquesta detecció de corrent continu. S'afegeix amb el detector de fuites DC de V2C, un accessori que munta l'electricista: 96,80 € IVA inclòs el desembre de 2026, més la mà d'obra.
+
+El detector de fuites per programari del carregador es rearma sol al cap de 60 segons, fins a 10 vegades al dia, però no substitueix aquesta protecció."""
+
+[news.text.eu]
+title = "B motako diferentziala: beharrezkoa da?"
+body = "Bi aukera daude: B motako diferentziala edo 30 mA-ko A motakoa 6 mA-ko DC ihes-detektagailuarekin; osagarria, 96,80 € BEZ barne."
+image_alt = "Auto elektriko iluna ilunabarrean etxe moderno baten aurrean kargatzen, kablea konektatuta eta bi pertsona inguruan."
+summary = """Galdetu zure elektrikariari nola dagoen babestuta zure karga-puntua korronte zuzeneko ihesen aurrean. Bi irtenbide dira baliozkoak: B motako diferentziala, edo 30 mA-ko A motakoa 6 mA-ko DC ihes-detektagailu batekin. Espainian, ITC-BT-52 arauak konexio-puntu bakoitzeko gehienez 30 mA-ko diferentzial indibidual bat eskatzen du, gutxienez A klasekoa.
+
+Espainian, Trydan eta Trydan Prok ez dakarte berez 6 mA-ko korronte zuzeneko detekzioa. V2C-ren DC ihes-detektagailuarekin gehitzen da; elektrikariak muntatzen duen osagarri bat da: 96,80 €, BEZ barne, 2026ko abenduan, eskulana aparte.
+
+Kargagailuaren softwarezko ihes-detektagailua 60 segundoren buruan bere kabuz berrabiatzen da, egunean 10 aldiz gehienez, baina ez du babes hori ordezkatzen."""
+
+[news.text.nl]
+title = "Aardlekschakelaar type B: heb je die nodig?"
+body = "Twee geldige opties: type B of type A van 30 mA met een DC-lekdetector van 6 mA, een accessoire van € 96,80 incl. btw."
+image_alt = "Donkere elektrische auto laadt op bij schemering voor een modern huis, kabel aangesloten, twee mensen lopen voorbij."
+summary = """Vraag je elektricien hoe je laadpaal beveiligd is tegen gelijkstroomlekken. Er zijn twee geldige oplossingen: een aardlekschakelaar type B, of een type A van 30 mA met een DC-lekstroomdetector van 6 mA. In Spanje schrijft de norm ITC-BT-52 per aansluitpunt een eigen aardlekschakelaar van maximaal 30 mA voor, minimaal type A.
+
+In Spanje hebben Trydan en Trydan Pro die detectie van 6 mA gelijkstroom niet standaard aan boord. Die voeg je toe met de DC-lekstroomdetector van V2C, een accessoire dat de elektricien monteert: 96,80 euro inclusief btw in december 2026, plus arbeidsloon.
+
+De softwarematige lekdetectie van de laadpaal schakelt na 60 seconden vanzelf weer in, tot 10 keer per dag, maar vervangt die beveiliging niet."""
+
+[news.text.pl]
+title = "Wyłącznik RCD typu B: czy jest potrzebny?"
+body = "Dwa prawidłowe rozwiązania: RCD typu B albo typu A 30 mA z detektorem upływu DC 6 mA, akcesorium za 96,80 € z VAT."
+image_alt = "Ciemny samochód elektryczny ładuje się o zmierzchu przed nowoczesnym domem, kabel podłączony, obok dwie osoby."
+summary = """Zapytaj swojego elektryka, jak twój punkt ładowania jest zabezpieczony przed upływem prądu stałego. Dopuszczalne są dwa rozwiązania: wyłącznik różnicowoprądowy typu B albo typu A 30 mA wraz z detektorem upływu DC 6 mA. W Hiszpanii norma ITC-BT-52 wymaga dla każdego punktu przyłączenia osobnego wyłącznika o czułości maksymalnie 30 mA, co najmniej typu A.
+
+W Hiszpanii ładowarki Trydan i Trydan Pro nie mają w standardzie wykrywania upływu 6 mA prądu stałego. Dodaje się je detektorem upływu DC od V2C, akcesorium montowanym przez elektryka: 96,80 euro z VAT w grudniu 2026, plus robocizna.
+
+Programowy detektor upływu w ładowarce sam wraca do pracy po 60 sekundach, do 10 razy dziennie, ale nie zastępuje tej ochrony."""
+
+[news.text.lt]
+title = "B tipo RCD elektromobiliui įkrauti: ar reikia?"
+body = "Du tinkami sprendimai: B tipo RCD arba A tipo 30 mA su 6 mA nuolatinės srovės nuotėkio detektoriumi; priedas kainuoja 96,80 € su PVM."
+image_alt = "Tamsus elektromobilis kraunamas prie modernaus namo sutemus, kabelis prijungtas, netoliese eina du žmonės."
+summary = """Paklausk savo elektriko, kaip tavo įkrovimo taškas apsaugotas nuo nuolatinės srovės nuotėkio. Tinka du sprendimai: B tipo nuotėkio srovės jungiklis arba 30 mA A tipo jungiklis kartu su 6 mA nuolatinės srovės nuotėkio detektoriumi. Ispanijoje ITC-BT-52 reikalauja kiekvienam prijungimo taškui atskiro ne didesnio kaip 30 mA jungiklio, bent A klasės.
+
+Ispanijoje Trydan ir Trydan Pro įkrovikliai standartiškai neturi 6 mA nuolatinės srovės aptikimo. Jis pridedamas su V2C nuolatinės srovės nuotėkio detektoriumi, kurį sumontuoja elektrikas: 96,80 euro su PVM 2026 m. gruodį, plius elektriko darbas.
+
+Programinis įkroviklio nuotėkio detektorius po 60 sekundžių įsijungia pats, iki 10 kartų per dieną, bet šios apsaugos nepakeičia."""
+
+[news.text.cs]
+title = "Proudový chránič typu B: je potřeba?"
+body = "Dvě platná řešení: chránič typu B nebo typu A s 30 mA a detektorem stejnosměrného svodu 6 mA, příslušenství za 96,80 € včetně DPH."
+image_alt = "Tmavé elektrické auto se nabíjí za soumraku před moderním domem, kabel zapojený, kolem jdou dva lidé."
+summary = """Zeptej se svého elektrikáře, jak je tvoje nabíjecí místo chráněno před únikem stejnosměrného proudu. Platná řešení jsou dvě: proudový chránič typu B, nebo chránič typu A s 30 mA spolu s detektorem úniku DC 6 mA. Ve Španělsku norma ITC-BT-52 vyžaduje pro každý přípojný bod samostatný chránič s nejvýše 30 mA, minimálně typu A.
+
+Nabíječky Trydan a Trydan Pro nemají ve Španělsku detekci 6 mA stejnosměrného proudu v základní výbavě. Doplní se detektorem úniku DC od V2C, příslušenstvím, které montuje elektrikář: 96,80 eura včetně DPH v prosinci 2026, plus práce.
+
+Softwarový detektor úniku v nabíječce se po 60 sekundách sám znovu zapne, až desetkrát denně, ale tuto ochranu nenahrazuje."""
+
+[news.text.zh]
+title = "充电需要 B 型漏电保护器吗？"
+body = "两种有效方案：B 型漏电保护器，或 30 mA 的 A 型搭配 6 mA 直流漏电检测器，该配件价格 96.80 €（含税）。"
+image_alt = "黄昏时分，一辆深色电动汽车停在现代住宅前充电，充电线已连接，旁边有两个人走过。"
+summary = """请向电工确认你的充电点如何防护直流漏电。符合规范的方案有两种:B型漏电保护器,或30 mA的A型漏电保护器加6 mA直流漏电检测器。在西班牙,ITC-BT-52规定每个连接点须单独配置不超过30 mA的漏电保护器,且至少为A型。
+
+西班牙销售的Trydan和Trydan Pro充电桩未标配6 mA直流漏电检测。该功能由V2C的直流漏电检测器实现,这是由电工安装的配件,2026年12月含税价为96.80欧元,另加人工费。
+
+充电桩的软件漏电检测在60秒后自动复位,每天最多10次,但不能替代直流漏电防护。"""
 
 [[news]]
 id = "wp-es-114842"

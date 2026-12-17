@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T11:37:52Z",
+  "aggiornato": "2026-12-17T14:32:53Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -104,6 +104,147 @@
         "linkedin": "The new version of V2C Payments adds tariffs by user group: free for employees, one rate for visitors, another for family, all on the same charger.\n\nThe new tariff wizard lets you set different prices by time slot and by day of the week. Locations apply the correct tax on every invoice, based on the charger's address.\n\nYou still keep 95% of every charge, with a revenue dashboard and monthly PDF invoices. You also decide whether each charger is public or private.\n\nBuildings with a single shared meter now get collective charging, with a per-kWh rate and co-owners who manage their own charging from the app.\n\nFull step-by-step guide: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #v2cpayments #evcharging #emobility #propertymanagement",
         "facebook": "With the new version of V2C Payments, you decide who pays what on your charger: free for family, one rate for guests. Pick time slots, days and tariff type in a few steps, and you still keep 95% of every charge.\nFull guide on the blog: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #evcharging #emobility"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "New Denka: the fast charger is now 26% more compact",
+      "testo": "The new **Denka** is 26% more compact and now fits where there wasn't room before: underground car parks, tight spaces or facades with little clearance. Power stays the same, 20 or 40 kW, with a CCS Combo connector.\n\nV2C unveiled it at **MATELEC 2026** in IFEMA Madrid, keeping everything it already offered: an RFID reader for multiple users, lighting that shows charging status, built-in cooling and a white design that stays out of the way. It mounts on a wall or pedestal, indoors or out, and splits power across several chargers so the building's wiring isn't overloaded. On the blog you'll find the full spec sheet and where it fits best for your business.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/new-denka-matelec-2026/",
+      "testo_link": "Discover",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Underground car park, tight space, facade with no room.\nThe fast charger fits there now.\nThe new Denka is 26% more compact, same power: 20 or 40 kW with CCS Combo connector.\nUnveiled at MATELEC 2026 in Madrid.\nLink in bio ⚡\n\n#v2c #denka #fastcharging #matelec2026 #ccscombo #evcharging #electricvehicles",
+        "linkedin": "The new Denka is now 26% more compact than the previous version: V2C's DC fast charger keeps the same power ratings of 20 or 40 kW with a CCS Combo connector.\n\nThe smaller footprint opens up new installation options: underground car parks, tight parking spaces or facades with little clearance, where fitting a fast charger used to be difficult.\n\nThe features that make it suitable for hotels, restaurants, supermarkets and company fleets remain unchanged: an RFID reader for multiple users, lighting that shows charging status, and a control system that splits power across several chargers without overloading the building's electrical installation.\n\nUnveiled at MATELEC 2026, IFEMA Madrid.\n\nFull details here: https://v2charge.com/new-denka-matelec-2026/\n\n#v2c #denka #fastcharging #matelec2026 #evcharging",
+        "facebook": "The new Denka is now 26% more compact: V2C's fast charger fits where there wasn't room before, underground car parks, tight spaces, facades with little clearance. Same power as always, 20 or 40 kW. Full details here: https://v2charge.com/new-denka-matelec-2026/\n\n#v2c #denka #fastcharging #evcharging"
+      }
+    },
+    {
+      "id": "blog-176820",
+      "titolo": "Solar charging: Trydan connects to Enphase microinverters",
+      "testo": "Trydan can now talk directly to the Enphase microinverters in your system, with no extra cables. This wireless link adjusts the car's charging in real time, based on what the sun is producing and what the house is using at any given moment.\n\nThe **Envoy-S** device collects solar production and home consumption data and sends it to Trydan through the **Enlighten** platform. The charger works with any car brand, so adaptive charging runs regardless of the vehicle you drive. Turning on the connection just takes a code from the Enphase website, sent to V2C support. The blog has the full step-by-step guide to set it up from your Enphase account.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/wallbox-enphase-trydan-768x448.webp",
+      "link": "https://v2charge.com/enphase-microinverter-direct-connection-trydan/",
+      "testo_link": "Read",
+      "categoria": "Energia",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-01-05",
+      "fissata": false,
+      "social": {
+        "instagram": "Your charger now talks directly to your solar panels ☀️\nTrydan connects to Enphase microinverters, no extra cables needed.\nCharging adjusts in real time based on solar output and home usage.\nWorks with any car brand.\nLink in bio.\n\n#v2c #trydan #evcharging #solarenergy #enphase #solarpower #electricvehicle #sustainability",
+        "linkedin": "The Trydan charger now talks directly to Enphase microinverters, through the Envoy-S device and the Enlighten platform.\n\nThis wireless connection, with no extra cabling, enables adaptive charging: power output adjusts in real time based on what the solar system is producing and what the home is using at that moment.\n\nTrydan works with any car brand, so the optimization runs regardless of the vehicle. Turning it on just takes a code from the Enphase account, sent to V2C support.\n\nThe blog has the full step-by-step guide.\nhttps://v2charge.com/enphase-microinverter-direct-connection-trydan/\n\n#v2c #trydan #enphase #solarenergy #evcharging",
+        "facebook": "The sun produces, Trydan charges accordingly. Your charger now connects to Enphase microinverters with no extra cables, adjusting charging in real time based on solar output and home usage. Works with any car brand. Here's how to set it up: https://v2charge.com/enphase-microinverter-direct-connection-trydan/\n\n#v2c #solarenergy #evcharging"
+      }
+    },
+    {
+      "id": "wp-es-300639",
+      "titolo": "BYD ETP3: the new electric van for fleets",
+      "testo": "If you manage an urban delivery fleet, this van charges fully overnight and sets off in the morning with 233 km WLTP range ready for the route. The BYD ETP3 launched in Spain from **€34,001** in 2024, though it's worth asking the dealer about stock units today, since it no longer appears as a new model.\n\nIt runs a Blade LFP battery of **44.9 kWh**, charges on AC at 6.6 kW overnight or on DC at 50 kW from 20 to 80% in 24 minutes, and its 3.5 m³ cargo volume with up to 805 kg payload suits urban delivery. The **Auto+** program covers up to €7,500 for self-employed buyers, with a deadline of December 31st. The blog has the details on the incentives and how to pair them with overnight or solar charging.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/02/byd-etp3-furgoneta-byd-electrica-interior-768x448.jpg",
+      "link": "https://v2charge.com/byd-etp3-electric-van-urban-logistics/",
+      "testo_link": "Read",
+      "categoria": "Historias",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-it-181199",
+      "titolo": "How much home EV charging costs in 2026",
+      "testo": "Charging at home costs you **40 to 60%** less than a tank of petrol, even after October's electricity price hike.\n\nAt the ARERA rate of **43.43 cents** per kWh, 100 km cost 7.7 €, dropping to 5.3 € with a fixed-price deal on the free market. Petrol, at 2.022 €/litre, costs 13.1 €. Timing matters too: the overnight **F3** slot, from 11pm to 7am, is the cheapest. On the blog you'll find the calculator for your car's exact cost and a comparison of every rate.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2024/09/quanto-costa-ricarica-auto-elettrica-domestiche-768x448.jpg",
+      "link": "https://v2charge.com/it/quanto-costa-ricarica-auto-elettrica-casa/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-295819",
+      "titolo": "OCPI: the protocol connecting charging points",
+      "testo": "If you manage a charging point, there's a way to get more people using it without changing anything at home: connect it to networks that speak the same language as drivers' apps.\n\nThat language is called **OCPI**, the protocol that links whoever runs the point (you) with the platforms drivers carry on their phone. Thanks to it, a driver in Spain can activate a charger in Germany or France without switching apps, and your point shows up on more platforms, which means more use and a better return on investment. V2C adapts its technology so every charger is compatible with this standard. The blog explains what role each player — **CPO**, **e-MSP** and manufacturer — takes on, and how to make the most of it if you already own a V2C charger.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/protocolo-ocpi-oicp-768x448.jpg",
+      "link": "https://v2charge.com/ocpi-the-key-protocol-to-connect-your-electric-vehicle-charger/",
+      "testo_link": "Read",
+      "categoria": "Guía",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-7048",
+      "titolo": "Charger types: connectors and power for home",
+      "testo": "The part that turns alternating current into direct current for the battery sits inside the car, not the wall unit. That's why, even with a **22 kW** charger, real charging speed also depends on your vehicle.\n\nThe blog walks through the three types of chargers that exist and which one fits home use: 7.4 kW single-phase or 22 kW three-phase, with a type 2 connector and mode 3 charging. It also explains that in Spain, installing before **December 31, 2026** qualifies for a 15% tax deduction, and how **Trydan** combines dynamic power control with solar charging.\n\nRead the article for rough prices and what the installer checks before quoting a price.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/punto-recarga-pared-vivienda-tipos-cargadores-1-768x448.webp",
+      "link": "https://v2charge.com/modes-types-charging-electric-car/",
+      "testo_link": "Read",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477814",
+      "titolo": "Type B RCD for EV charging: do you need it?",
+      "testo": "Charging an electric car can create a DC leakage current that a normal type A RCD can't detect — and that can even blind it to AC faults too. Protecting the charging point only takes two valid solutions: a type B RCD, or a type A 30 mA one paired with a 6 mA DC leakage detector.\n\nNeither Trydan nor Trydan Pro ships with the DC detector built in: it's an accessory, priced at **€96.80** VAT included, that the electrician fits alongside the dedicated line. The **ITC-BT-52** standard requires an individual 30 mA RCD per charging point, class A at minimum. The blog compares both solutions, breaks down the costs, and explains how the software leakage detection built into both chargers works.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/07/hyundai-ioniq-6-cargador-coche-electrico-casa-1-768x448.jpg",
+      "link": "https://v2charge.com/es/diferencial-tipo-b-cargador-coche-electrico/",
+      "testo_link": "Read",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-114842",

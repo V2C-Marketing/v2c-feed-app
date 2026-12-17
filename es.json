@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T11:37:52Z",
+  "aggiornato": "2026-12-17T14:32:53Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -104,6 +104,147 @@
         "linkedin": "La nueva versión de V2C Payments añade tarifas por grupos de usuarios: gratis para empleados, una tarifa para visitantes, otra para familiares, todo en el mismo cargador.\n\nEl nuevo asistente de tarifas permite precios distintos por franjas horarias y por días de la semana. Las ubicaciones aplican el impuesto correcto en cada factura, según la dirección del cargador.\n\nEl 95% de cada recarga sigue siendo para quien gestiona el cargador, con un panel de ingresos y facturas mensuales en PDF. También decides si cada cargador es público o privado.\n\nPara comunidades con un único contador llega la recarga colectiva, con tarifa por kWh y copropietarios que gestionan su carga desde la app.\n\nGuía completa, paso a paso: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #v2cpayments #recargaelectrica #movilidadelectrica #comunidadesdevecinos",
         "facebook": "Con la nueva versión de V2C Payments decides quién paga qué en tu cargador: gratis para la familia, una tarifa para las visitas. Eliges franjas horarias, días y tipo de tarifa en pocos pasos, y el 95% de cada recarga sigue siendo para ti.\nGuía completa en el blog: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #recargaelectrica #movilidadelectrica"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "Nuevo Denka: el cargador rápido ahora un 26% más compacto",
+      "testo": "El nuevo **Denka** ocupa un 26% menos y cabe donde antes no entraba: aparcamientos subterráneos, plazas estrechas o fachadas con poco sitio. Mantiene la misma potencia, 20 o 40 kW, con conector CCS Combo.\n\nV2C lo presentó en **MATELEC 2026**, en IFEMA Madrid, y conserva todo lo que ya tenía: lector RFID para varios usuarios, iluminación que muestra el estado de la carga, refrigeración interna y un diseño en blanco que pasa desapercibido. Se instala en pared o sobre pedestal, dentro o fuera, y reparte la energía entre varios cargadores para no sobrecargar la instalación del edificio. En el blog tienes toda la ficha técnica y dónde instalarlo según tu negocio.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/es/nuevo-denka-matelec-2026/",
+      "testo_link": "Descubre",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Garaje subterráneo, plaza estrecha, fachada sin sitio.\nAhora el cargador rápido cabe igual.\nEl nuevo Denka ocupa un 26% menos, misma potencia: 20 o 40 kW con conector CCS Combo.\nLo presentamos en MATELEC 2026, en Madrid.\nEnlace en la bio ⚡\n\n#v2c #denka #cargadorrapido #matelec2026 #ccscombo #movilidadelectrica #cocheelectrico",
+        "linkedin": "El nuevo Denka es ahora un 26% más compacto que la versión anterior: el cargador rápido en corriente continua de V2C mantiene las mismas potencias de 20 o 40 kW con conector CCS Combo.\n\nUna reducción de tamaño que abre nuevas posibilidades de instalación: aparcamientos subterráneos, plazas estrechas o fachadas con poco margen, donde antes encontrar sitio para un cargador rápido no era sencillo.\n\nSe mantienen las funciones que lo hacen adecuado para hoteles, restaurantes, supermercados y flotas de empresa: lector RFID para varios usuarios, iluminación que muestra el estado de la carga y un sistema de control que reparte la potencia entre varios cargadores sin sobrecargar la instalación eléctrica del edificio.\n\nLo presentamos en MATELEC 2026, en IFEMA Madrid.\n\nToda la información aquí: https://v2charge.com/es/nuevo-denka-matelec-2026/\n\n#v2c #denka #cargadorrapido #matelec2026 #movilidadelectrica",
+        "facebook": "El nuevo Denka es ahora un 26% más compacto: el cargador rápido de V2C cabe donde antes no había sitio, aparcamientos subterráneos, plazas estrechas, fachadas con poco margen. Misma potencia de siempre, 20 o 40 kW. Toda la información aquí: https://v2charge.com/es/nuevo-denka-matelec-2026/\n\n#v2c #denka #cargadorrapido #movilidadelectrica"
+      }
+    },
+    {
+      "id": "blog-176820",
+      "titolo": "Sol directo: Trydan se conecta a microinversores Enphase",
+      "testo": "Trydan ya puede hablar directamente con los microinversores Enphase de tu instalación, sin cables adicionales. Esa conexión inalámbrica ajusta la carga del coche en tiempo real, según lo que produce el sol y lo que consume la casa en cada momento.\n\nEl dispositivo **Envoy-S** recoge los datos de producción solar y consumo doméstico y se los envía a Trydan a través de la plataforma **Enlighten**. El cargador es compatible con cualquier marca de coche eléctrico, así que la carga adaptativa funciona sin importar qué vehículo tengas. Activar la conexión solo requiere un código que se obtiene desde la web de Enphase y se envía al soporte de V2C. En el blog tienes el paso a paso completo para configurarlo desde tu cuenta de Enphase.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/wallbox-enphase-trydan-768x448.webp",
+      "link": "https://v2charge.com/es/conexion-directa-microinversor-enphase-trydan/",
+      "testo_link": "Leer",
+      "categoria": "Energia",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-01-05",
+      "fissata": false,
+      "social": {
+        "instagram": "Tu cargador ya habla directamente con tus paneles solares ☀️\nTrydan se conecta a los microinversores Enphase sin cables extra.\nLa carga se ajusta en tiempo real según lo que produce el sol y lo que gasta la casa.\nFunciona con cualquier marca de coche eléctrico.\nEnlace en la bio.\n\n#v2c #trydan #cargacoche #energiasolar #enphase #fotovoltaica #cocheelectrico #recarga",
+        "linkedin": "El cargador Trydan ya se comunica directamente con los microinversores Enphase, a través del dispositivo Envoy-S y la plataforma Enlighten.\n\nEsta conexión inalámbrica, sin cables adicionales, permite una carga adaptativa: la potencia se ajusta en tiempo real según lo que produce la instalación solar y lo que consume la vivienda en cada momento.\n\nTrydan es compatible con cualquier marca de coche eléctrico, así que la optimización funciona sea cual sea el vehículo. Activar la conexión solo requiere un código obtenido desde la cuenta de Enphase, que se envía al soporte de V2C.\n\nEn el blog tienes el paso a paso completo.\nhttps://v2charge.com/es/conexion-directa-microinversor-enphase-trydan/\n\n#v2c #trydan #enphase #fotovoltaica #cargacoche",
+        "facebook": "El sol produce y Trydan carga en consecuencia. Tu cargador ya se conecta a los microinversores Enphase sin cables extra, y ajusta la carga en tiempo real según lo que produce la instalación y lo que gasta la casa. Funciona con cualquier coche eléctrico. Te contamos cómo activarlo: https://v2charge.com/es/conexion-directa-microinversor-enphase-trydan/\n\n#v2c #fotovoltaica #cargacoche"
+      }
+    },
+    {
+      "id": "wp-es-300639",
+      "titolo": "BYD ETP3: la furgoneta eléctrica para flotas",
+      "testo": "Si gestionas una flota de reparto urbano, esta furgoneta te deja cargar toda la batería durante la noche y salir por la mañana con los 233 km WLTP listos para la ruta. La BYD ETP3 llegó a España desde **34.001 €** en 2024, aunque hoy conviene preguntar al concesionario por unidades en stock, ya que no figura como modelo nuevo.\n\nMonta una batería Blade LFP de **44,9 kWh**, se carga en alterna a 6,6 kW en una noche o en continua a 50 kW del 20 al 80 % en 24 minutos, y su volumen de 3,5 m³ con hasta 805 kg de carga útil encaja con el reparto urbano. El Programa **Auto+** cubre hasta 7.500 € para autónomos, con plazo hasta el 31 de diciembre. En el blog tienes el detalle de las ayudas y cómo combinarlo con carga nocturna o solar.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/02/byd-etp3-furgoneta-byd-electrica-interior-768x448.jpg",
+      "link": "https://v2charge.com/es/byd-etp3-furgoneta-electrica/",
+      "testo_link": "Leer",
+      "categoria": "Historias",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-it-181199",
+      "titolo": "Cuánto cuesta cargar el coche en casa en 2026",
+      "testo": "Cargar el coche en casa te cuesta entre un **40 y 60%** menos que un depósito de gasolina, incluso después de la subida de la luz de octubre.\n\nCon el precio ARERA de **43,43 céntimos** por kWh, 100 km cuestan 7,7 €; con una tarifa fija del mercado libre bajan a 5,3 €. La gasolina, a 2,022 €/litro, cuesta 13,1 €. También importa cuándo cargas: el tramo **F3** nocturno, de 23 a 7 h, es el más barato. En el blog tienes la calculadora para el coste exacto de tu coche y la comparación entre todas las tarifas.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2024/09/quanto-costa-ricarica-auto-elettrica-domestiche-768x448.jpg",
+      "link": "https://v2charge.com/it/quanto-costa-ricarica-auto-elettrica-casa/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-295819",
+      "titolo": "OCPI: el protocolo que conecta los cargadores",
+      "testo": "Si gestionas un punto de recarga, hay una forma de hacer que lo use más gente sin cambiar nada en casa: conectarlo a redes que hablan el mismo idioma que las apps de los conductores.\n\nEse idioma se llama **OCPI**, el protocolo que conecta a quien opera el punto (tú) con las plataformas que los conductores llevan en el móvil. Gracias a él, un conductor en España puede activar un cargador en Alemania o Francia sin cambiar de app, y tu punto aparece en más plataformas, lo que significa más uso y mejor retorno de la inversión. V2C adapta su tecnología para que cada cargador sea compatible con este estándar. En el blog se explica qué papel juega cada actor —**CPO**, **e-MSP** y fabricante— y cómo sacarle partido si ya tienes un cargador V2C.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/protocolo-ocpi-oicp-768x448.jpg",
+      "link": "https://v2charge.com/es/ocpi-oicp-protocolo-conectar-cargador-coche-electrico/",
+      "testo_link": "Leer",
+      "categoria": "Guía",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-7048",
+      "titolo": "Tipos de cargadores: conectores y potencia para casa",
+      "testo": "El equipo que convierte la corriente alterna en continua para la batería está en el coche, no en el punto de pared. Por eso, aunque tengas uno de **22 kW**, la velocidad real de carga depende también de tu vehículo.\n\nEl blog repasa los tres tipos de cargadores que existen y cuál necesitas en casa: 7,4 kW en monofásica o 22 kW en trifásica, con conector tipo 2 y modo de carga 3. También explica que, en España, instalar antes del 31 de diciembre de 2026 da derecho a una deducción del 15 % en el IRPF, y cómo **Trydan** combina control dinámico de potencia y carga solar.\n\nEntra en el artículo para ver los precios orientativos y qué revisa el instalador antes de dar presupuesto.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/punto-recarga-pared-vivienda-tipos-cargadores-1-768x448.webp",
+      "link": "https://v2charge.com/es/modos-y-tipos-de-recarga-en-el-mercado-de-los-coches-electricos/",
+      "testo_link": "Leer",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477814",
+      "titolo": "Diferencial tipo B para cargar el coche: ¿hace falta?",
+      "testo": "Cargar el coche eléctrico puede generar una fuga en corriente continua que un diferencial tipo A normal no detecta, y que incluso puede dejarlo ciego ante fugas en alterna. Para proteger el punto de recarga hay dos soluciones válidas: un diferencial tipo B, o uno tipo A de 30 mA junto a un detector de fugas DC de 6 mA.\n\nNi Trydan ni Trydan Pro llevan de serie el detector DC: es un accesorio, con un precio de **96,80 €** IVA incluido, que el electricista monta junto a la línea dedicada. La norma **ITC-BT-52** exige un diferencial individual de 30 mA por cada punto de recarga, de clase A como mínimo. En el blog tienes la comparación entre las dos soluciones, los costes y cómo funciona el detector de fugas por software que llevan los dos cargadores.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/07/hyundai-ioniq-6-cargador-coche-electrico-casa-1-768x448.jpg",
+      "link": "https://v2charge.com/es/diferencial-tipo-b-cargador-coche-electrico/",
+      "testo_link": "Leer",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-114842",

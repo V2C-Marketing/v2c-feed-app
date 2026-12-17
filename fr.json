@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T11:37:52Z",
+  "aggiornato": "2026-12-17T14:32:53Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -104,6 +104,147 @@
         "linkedin": "La nouvelle version de V2C Payments ajoute des tarifs par groupes d'utilisateurs : gratuit pour les employés, un tarif pour les visiteurs, un autre pour la famille, le tout sur la même borne.\n\nLe nouvel assistant de tarifs permet des prix différents par créneaux horaires et par jours de la semaine. Les emplacements appliquent la bonne taxe sur chaque facture, selon l'adresse de la borne.\n\n95 % de chaque recharge reviennent toujours à qui gère la borne, avec un tableau de bord des revenus et des factures mensuelles en PDF. Tu choisis aussi si chaque borne est publique ou privée.\n\nPour les copropriétés avec un seul compteur, la recharge collective arrive, avec un tarif au kWh et des copropriétaires qui gèrent leur recharge depuis l'application.\n\nGuide complet, étape par étape : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #v2cpayments #rechargeelectrique #mobiliteelectrique #copropriete",
         "facebook": "Avec la nouvelle version de V2C Payments, tu décides qui paie quoi sur ta borne : gratuit pour la famille, un tarif pour les invités. Choisis les créneaux horaires, les jours et le type de tarif en quelques étapes, et 95 % de chaque recharge te reviennent toujours.\nGuide complet sur le blog : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #rechargeelectrique #mobiliteelectrique"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "Nouveau Denka : le chargeur rapide 26 % plus compact",
+      "testo": "Le nouveau **Denka** est 26 % plus compact et se loge là où il n'y avait pas de place avant : parkings souterrains, places étroites ou façades avec peu de recul. La puissance reste la même, 20 ou 40 kW, avec connecteur CCS Combo.\n\nV2C l'a présenté au **MATELEC 2026**, à IFEMA Madrid, en conservant tout ce qu'il avait déjà : lecteur RFID pour plusieurs utilisateurs, éclairage indiquant l'état de la recharge, refroidissement interne et un design blanc qui se fait discret. Il s'installe au mur ou sur pied, en intérieur ou extérieur, et répartit l'énergie entre plusieurs bornes pour ne pas surcharger l'installation du bâtiment. Sur le blog, tu trouveras la fiche technique complète et où l'installer selon ton activité.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/fr/nouveau-denka-matelec-2026/",
+      "testo_link": "Découvrir",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Parking souterrain, place étroite, façade sans recul.\nLa borne de recharge rapide s'installe quand même.\nLa nouvelle Denka est 26 % plus compacte, même puissance : 20 ou 40 kW avec connecteur CCS Combo.\nPrésentée au MATELEC 2026, à Madrid.\nLien en bio ⚡\n\n#v2c #denka #rechargerapide #matelec2026 #ccscombo #mobiliteelectrique #voitureelectrique",
+        "linkedin": "La nouvelle Denka est désormais 26 % plus compacte que la version précédente : la borne de recharge rapide en courant continu de V2C conserve les mêmes puissances de 20 ou 40 kW avec un connecteur CCS Combo.\n\nCette réduction de taille ouvre de nouvelles possibilités d'installation : parkings souterrains, places étroites ou façades avec peu de recul, là où trouver de la place pour une borne rapide n'était pas toujours simple.\n\nLes fonctions qui la rendent adaptée aux hôtels, restaurants, supermarchés et flottes d'entreprise restent les mêmes : lecteur RFID pour plusieurs utilisateurs, éclairage indiquant l'état de la recharge et un système de contrôle qui répartit la puissance entre plusieurs bornes sans surcharger l'installation électrique du bâtiment.\n\nPrésentée au MATELEC 2026, à IFEMA Madrid.\n\nTous les détails ici : https://v2charge.com/fr/nouveau-denka-matelec-2026/\n\n#v2c #denka #rechargerapide #matelec2026 #mobiliteelectrique",
+        "facebook": "La nouvelle Denka est maintenant 26 % plus compacte : la borne de recharge rapide de V2C se loge là où il n'y avait pas de place avant, parkings souterrains, places étroites, façades avec peu de recul. Même puissance qu'avant, 20 ou 40 kW. Tous les détails ici : https://v2charge.com/fr/nouveau-denka-matelec-2026/\n\n#v2c #denka #mobiliteelectrique #rechargerapide"
+      }
+    },
+    {
+      "id": "blog-176820",
+      "titolo": "Solaire : Trydan se connecte aux micro-onduleurs Enphase",
+      "testo": "Trydan dialogue désormais directement avec les micro-onduleurs Enphase de ton installation, sans câble supplémentaire. Cette connexion sans fil ajuste la recharge de la voiture en temps réel, selon ce que produit le soleil et ce que consomme la maison à chaque instant.\n\nL'appareil **Envoy-S** récupère les données de production solaire et de consommation domestique et les transmet à Trydan via la plateforme **Enlighten**. La borne de recharge est compatible avec toutes les marques de voitures électriques, la recharge adaptative fonctionne donc quel que soit le véhicule. Activer la connexion ne demande qu'un code obtenu sur le site d'Enphase et envoyé au support V2C. Sur le blog, tu trouveras le pas-à-pas complet pour le configurer depuis ton compte Enphase.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/wallbox-enphase-trydan-768x448.webp",
+      "link": "https://v2charge.com/fr/microonduleur-enphase-connexion-directe-trydan/",
+      "testo_link": "Lire",
+      "categoria": "Energia",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "2027-01-05",
+      "fissata": false,
+      "social": {
+        "instagram": "Ta borne dialogue désormais directement avec tes panneaux solaires ☀️\nTrydan se connecte aux micro-onduleurs Enphase, sans câble supplémentaire.\nLa recharge s'ajuste en temps réel selon ce que produit le soleil et ce que consomme la maison.\nCompatible avec toutes les marques de voitures électriques.\nLien en bio.\n\n#v2c #trydan #voitureelectrique #energiesolaire #enphase #photovoltaique #recharge #mobiliteelectrique",
+        "linkedin": "La borne Trydan communique désormais directement avec les micro-onduleurs Enphase, via l'appareil Envoy-S et la plateforme Enlighten.\n\nCette connexion sans fil, sans câble supplémentaire, permet une recharge adaptative : la puissance s'ajuste en temps réel selon ce que produit l'installation solaire et ce que consomme la maison à cet instant.\n\nTrydan est compatible avec toutes les marques de voitures électriques, l'optimisation fonctionne donc quel que soit le véhicule. Activer la connexion ne demande qu'un code obtenu depuis le compte Enphase, à envoyer au support V2C.\n\nLe blog propose le pas-à-pas complet.\nhttps://v2charge.com/fr/microonduleur-enphase-connexion-directe-trydan/\n\n#v2c #trydan #enphase #photovoltaique #recharge",
+        "facebook": "Le soleil produit, Trydan recharge en conséquence. Ta borne se connecte désormais aux micro-onduleurs Enphase, sans câble supplémentaire, et ajuste la recharge en temps réel selon la production solaire et la consommation de la maison. Compatible avec toutes les voitures électriques. Le détail ici : https://v2charge.com/fr/microonduleur-enphase-connexion-directe-trydan/\n\n#v2c #photovoltaique #recharge"
+      }
+    },
+    {
+      "id": "wp-es-300639",
+      "titolo": "BYD ETP3 : le nouveau fourgon électrique pour flottes",
+      "testo": "Si tu gères une flotte de livraison urbaine, cet utilitaire se recharge entièrement la nuit et repart le matin avec 233 km WLTP d'autonomie. Le BYD ETP3 est arrivé en Espagne à partir de **34 001 €** en 2024, même si aujourd'hui mieux vaut demander au concessionnaire les unités en stock, car il n'apparaît plus comme modèle neuf.\n\nIl embarque une batterie Blade LFP de **44,9 kWh**, se recharge en courant alternatif à 6,6 kW en une nuit ou en courant continu à 50 kW de 20 à 80 % en 24 minutes, et son volume de 3,5 m³ avec jusqu'à 805 kg de charge utile convient à la livraison urbaine. Le programme **Auto+** couvre jusqu'à 7 500 € pour les indépendants, avec une échéance au 31 décembre. Le blog détaille les aides et comment les combiner avec une recharge nocturne ou solaire.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/02/byd-etp3-furgoneta-byd-electrica-interior-768x448.jpg",
+      "link": "https://v2charge.com/fr/byd-etp3-fourgon-electrique/",
+      "testo_link": "Lire",
+      "categoria": "Historias",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-it-181199",
+      "titolo": "Combien coûte la recharge à domicile en 2026",
+      "testo": "Recharger à la maison coûte **40 à 60%** de moins qu'un plein d'essence, même après la hausse du prix de l'électricité en octobre.\n\nAu tarif ARERA de **43,43 centimes** le kWh, 100 km reviennent à 7,7 €, et seulement 5,3 € avec une offre à prix fixe du marché libre. L'essence, à 2,022 €/litre, coûte 13,1 €. L'heure compte aussi : la plage **F3** de nuit, de 23h à 7h, est la moins chère. Sur le blog, tu trouves le calculateur pour le coût exact de ta voiture et la comparaison de toutes les offres.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2024/09/quanto-costa-ricarica-auto-elettrica-domestiche-768x448.jpg",
+      "link": "https://v2charge.com/it/quanto-costa-ricarica-auto-elettrica-casa/",
+      "testo_link": "Lire",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente"
+      ],
+      "paesi": [],
+      "marche": [
+        "altre"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-295819",
+      "titolo": "OCPI : le protocole qui connecte les bornes",
+      "testo": "Si tu gères une borne de recharge, il existe un moyen de la faire utiliser par plus de monde sans rien changer chez toi : la connecter à des réseaux qui parlent la même langue que les applications des conducteurs.\n\nCette langue s'appelle **OCPI**, le protocole qui relie celui qui exploite la borne (toi) aux plateformes que les conducteurs ont sur leur téléphone. Grâce à lui, un conducteur en Espagne peut activer une borne en Allemagne ou en France sans changer d'application, et ta borne apparaît sur plus de plateformes, ce qui veut dire plus d'usage et un meilleur retour sur investissement. V2C adapte sa technologie pour que chaque borne soit compatible avec cette norme. Le blog explique le rôle de chaque acteur — **CPO**, **e-MSP** et fabricant — et comment en tirer parti si tu as déjà une borne V2C.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/protocolo-ocpi-oicp-768x448.jpg",
+      "link": "https://v2charge.com/ocpi-the-key-protocol-to-connect-your-electric-vehicle-charger/",
+      "testo_link": "Lire",
+      "categoria": "Guía",
+      "pubblico": [
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-7048",
+      "titolo": "Types de bornes de recharge: connecteurs et puissance",
+      "testo": "Le composant qui transforme le courant alternatif en continu pour la batterie se trouve dans la voiture, pas dans la borne murale. C'est pourquoi, même avec une borne de **22 kW**, la vitesse réelle dépend aussi de ton véhicule.\n\nLe blog passe en revue les trois types de bornes qui existent et celle qu'il te faut à la maison : 7,4 kW en monophasé ou 22 kW en triphasé, avec connecteur type 2 et mode de charge 3. Il explique aussi qu'en Espagne, installer avant le **31 décembre 2026** donne droit à une réduction d'impôt de 15 %, et comment **Trydan** réunit contrôle de puissance dynamique et charge solaire.\n\nVa lire l'article pour connaître les prix indicatifs et ce que vérifie l'installateur avant de faire un devis.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/punto-recarga-pared-vivienda-tipos-cargadores-1-768x448.webp",
+      "link": "https://v2charge.com/fr/modes-types-recharge-voitures-electriques/",
+      "testo_link": "Lire",
+      "categoria": "Guía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477814",
+      "titolo": "Différentiel type B pour la recharge : nécessaire ?",
+      "testo": "Recharger la voiture électrique peut créer une fuite en courant continu qu'un différentiel type A classique ne détecte pas — et qui peut même le rendre aveugle aux fuites en alternatif. Pour protéger le point de recharge, deux solutions sont valables : un différentiel type B, ou un type A de 30 mA associé à un détecteur de fuite DC de 6 mA.\n\nNi Trydan ni Trydan Pro n'ont le détecteur DC de série : c'est un accessoire, à **96,80 €** TTC, que l'électricien installe avec la ligne dédiée. La norme **ITC-BT-52** exige un différentiel individuel de 30 mA par point de recharge, de classe A minimum. Sur le blog, tu trouveras la comparaison des deux solutions, les coûts et comment fonctionne la détection logicielle intégrée aux deux bornes.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/07/hyundai-ioniq-6-cargador-coche-electrico-casa-1-768x448.jpg",
+      "link": "https://v2charge.com/es/diferencial-tipo-b-cargador-coche-electrico/",
+      "testo_link": "Lire",
+      "categoria": "Normativa",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-114842",

@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "Die neue Version von V2C Payments bringt Tarife nach Nutzergruppen: kostenlos für Mitarbeiter, ein Tarif für Besucher, ein anderer für die Familie – alles an derselben Ladestation.\n\nDer neue Tarif-Assistent ermöglicht unterschiedliche Preise nach Uhrzeit und Wochentag. Jeder Standort wendet auf jeder Rechnung die passende Steuer an, je nach Adresse der Ladestation.\n\n95 % jeder Ladung bleiben weiterhin bei dir, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Du entscheidest außerdem, ob jede Ladestation öffentlich oder privat ist.\n\nFür Wohnanlagen mit einem einzigen Zähler gibt es jetzt die Gemeinschaftsladung, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten.\n\nVollständige Anleitung, Schritt für Schritt: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #v2cpayments #elektromobilität #ladestation #wohnanlagen",
         "facebook": "Mit der neuen Version von V2C Payments entscheidest du, wer an deiner Ladestation was zahlt: kostenlos für die Familie, ein Tarif für Besuch. Wähle Uhrzeiten, Wochentage und Tarifart in wenigen Schritten – 95 % jeder Ladung bleiben weiterhin bei dir.\nAnleitung im Blog: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #elektromobilität #ladestation"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "Den günstigsten Stromtarif zum Laden wählen",
+      "testo": "Zu Hause 100 km zu laden kann zur Spitzenzeit fast dreißigmal so teuer sein wie nachts: Der Unterschied liegt im gewählten Tarif und im Ladezeitpunkt.\n\nVergleiche den kWh-Preis in deinen Ladezeiten, den Leistungspreis und die Grundgebühr, und lass Angebote mit langer Vertragsbindung außen vor. Beim spanischen Tarif **2.0TD** läuft die Nachtzeit wochentags von 0 bis 8 Uhr und am Wochenende den ganzen Tag. Wer die Ladung in die Nachtstunden legt und die **dynamische Leistungssteuerung** aktiviert, zahlt kaum den regulierten Anteil mit. Im Blog vergleichen wir die Angebote von sechs spanischen Stromanbietern nach denselben Kriterien.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Lesen",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Deye-Wechselrichter und Trydan: mit Solarstrom laden",
+      "testo": "Wer einen Deye- oder Turbo-Energy-Wechselrichter hat, kann das Auto jetzt mit Solarüberschuss laden, ohne die Hausbatterie anzutasten. Trydan und Trydan Pro lesen Erzeugung, Verbrauch und Batterie aus und entscheiden in jeder Zeitspanne, ob das Auto oder die Hausreserve Vorrang hat.\n\nEmpfohlen wird ein **RS485-Modbus**-Kabel; geht das nicht, funktioniert es auch per WiFi mit Modbus TCP über den Datalogger. Mit Deye lässt sich zusätzlich die Batterieentladung während des Ladens blockieren, und die **dynamische Leistungsregelung** verhindert, dass die vertraglich vereinbarte Leistung überschritten wird. Im Blog gibt es die Schritt-für-Schritt-Anleitung zum Anschließen des Wechselrichters und zur Wahl des passenden Lademodus je nach Tageszeit.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Lesen",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

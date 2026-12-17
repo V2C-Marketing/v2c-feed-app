@@ -1142,3 +1142,233 @@ link = "https://v2charge.com/cs/systemy-ukladani-energie-v-bateriich-bess-co-to-
 title = "Oasys：面向企业的 V2C 电池储能"
 body = "最多可储存 100 kWh，在电价较高时使用。可接入最高 65 kWp 的光伏，并通过 V2C Cloud 监控。"
 image_alt = "工业仓库中的 Oasys 电池柜"
+
+[[news]]
+id = "wp-es-467536"
+image = "wp-es-467536.webp"
+link = "https://v2charge.com/iso-15118-20-afir-guide/"
+priority = 50
+starts_at = "2026-12-09T13:29:33Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "ISO 15118-20: what changes for chargers in 2027"
+body = "From 1 January 2027, new or replaced chargers in the EU must meet ISO 15118-20. If yours is already installed, nothing changes."
+image_alt = "Trydan charging an electric car outside a modern house at dusk"
+
+[news.text.es]
+title = "ISO 15118-20: qué cambia en los cargadores en 2027"
+body = "Desde el 1 de enero de 2027, los cargadores nuevos o sustituidos en la UE deben cumplir la ISO 15118-20. El que ya tienes sigue valiendo."
+image_alt = "Trydan cargando un coche eléctrico frente a una casa moderna al atardecer"
+link = "https://v2charge.com/es/guia-iso-15118-20-afir/"
+
+[news.text.it]
+title = "ISO 15118-20: cosa cambia per i caricatori dal 2027"
+body = "Dal 1° gennaio 2027 i caricatori nuovi o sostituiti nell'UE devono rispettare la ISO 15118-20. Quello già installato resta valido."
+image_alt = "Trydan che ricarica un'auto elettrica davanti a una casa moderna al tramonto"
+link = "https://v2charge.com/it/guida-iso-15118-20-afir/"
+
+[news.text.de]
+title = "ISO 15118-20: Was sich 2027 für Wallboxen ändert"
+body = "Ab 1. Januar 2027 müssen neue oder ersetzte Wallboxen in der EU die ISO 15118-20 erfüllen. Ist deine schon installiert, ändert sich nichts."
+image_alt = "Trydan lädt in der Abenddämmerung ein Elektroauto vor einem modernen Haus"
+link = "https://v2charge.com/de/iso-15118-20-afir-wallbox-2027/"
+
+[news.text.fr]
+title = "ISO 15118-20 : ce qui change pour les bornes en 2027"
+body = "Dès le 1er janvier 2027, les bornes neuves ou remplacées dans l'UE doivent suivre l'ISO 15118-20. Si la tienne est posée, rien ne change."
+image_alt = "Trydan rechargeant une voiture électrique devant une maison moderne au crépuscule"
+link = "https://v2charge.com/fr/guide-iso-15118-20-afir/"
+
+[news.text.pt]
+title = "ISO 15118-20: o que muda nos carregadores em 2027"
+body = "A partir de 1 de janeiro de 2027, carregadores novos ou substituídos na UE têm de cumprir a ISO 15118-20. Se o teu já existe, nada muda."
+image_alt = "Trydan a carregar um carro elétrico em frente a uma casa moderna ao entardecer"
+link = "https://v2charge.com/pt-pt/guia-iso-15118-20-afir/"
+
+[news.text.ca]
+title = "ISO 15118-20: què canvia per als carregadors el 2027"
+body = "Des de l'1 de gener de 2027, a la UE els carregadors nous o substituïts han de complir la ISO 15118-20. Si ja tens el teu, no canvia res."
+image_alt = "Trydan carregant un cotxe elèctric davant d'una casa moderna al capvespre"
+link = "https://v2charge.com/ca/guia-iso-15118-20-afir/"
+
+[news.text.eu]
+title = "ISO 15118-20: zer aldatzen da kargagailuetan 2027an"
+body = "2027ko urtarrilaren 1etik, EBn kargagailu berriek edo ordezkatuek ISO 15118-20 bete behar dute. Zurea jarrita badago, ez da ezer aldatzen."
+image_alt = "Trydan auto elektriko bat kargatzen, etxe moderno baten aurrean ilunabarrean"
+link = "https://v2charge.com/eu/iso-15118-20-afir-gida/"
+
+[news.text.nl]
+title = "ISO 15118-20: wat er in 2027 verandert voor laadpalen"
+body = "Vanaf 1 januari 2027 moeten nieuwe of vervangen laadpalen in de EU voldoen aan ISO 15118-20. Staat de jouwe er al, dan verandert er niets."
+image_alt = "Trydan laadt een elektrische auto op bij een modern huis in de schemering"
+link = "https://v2charge.com/nl/afir-iso-15118-20-laadpalen-2027/"
+
+[news.text.pl]
+title = "ISO 15118-20: co się zmieni w ładowarkach w 2027 roku"
+body = "Od 1 stycznia 2027 r. nowe lub wymieniane ładowarki w UE muszą spełniać normę ISO 15118-20. Jeśli twoja już działa, nic się nie zmienia."
+image_alt = "Trydan ładuje samochód elektryczny przed nowoczesnym domem o zmierzchu"
+link = "https://v2charge.com/pl/iso-15118-20-afir-wymagania-2027/"
+
+[news.text.lt]
+title = "ISO 15118-20: kas keičiasi įkrovikliams 2027 m."
+body = "Nuo 2027 m. sausio 1 d. nauji ar pakeisti įkrovikliai ES turi atitikti ISO 15118-20. Jei tavo įkroviklis jau įrengtas, niekas nesikeičia."
+image_alt = "Trydan įkrauna elektromobilį prie modernaus namo sutemus"
+link = "https://v2charge.com/lt/iso-15118-20-afir-reikalavimai-2027/"
+
+[news.text.cs]
+title = "ISO 15118-20: co se v roce 2027 mění u nabíječek"
+body = "Od 1. ledna 2027 musí nové nebo vyměněné nabíječky v EU splňovat ISO 15118-20. Pokud tu svou už máš nainstalovanou, nic se nemění."
+image_alt = "Trydan nabíjí elektromobil před moderním domem za soumraku"
+link = "https://v2charge.com/cs/iso-15118-20-afir-nabijecky-2027/"
+
+[news.text.zh]
+title = "ISO 15118-20：2027 年充电桩有哪些变化"
+body = "自 2027 年 1 月 1 日起，欧盟境内新装或更换的充电桩必须符合 ISO 15118-20。已安装的充电桩不受影响。"
+image_alt = "黄昏时分，Trydan 在现代住宅外为电动汽车充电"
+
+[[news]]
+id = "wp-es-477784"
+image = "wp-es-477784.webp"
+link = "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/"
+priority = 50
+starts_at = "2026-12-14T14:49:39Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "How to pick the cheapest charging tariff"
+body = "Charging 100 km at home can cost almost thirty times more at peak hours than overnight. It depends on your tariff and when you charge."
+image_alt = "A person charges a white electric car in front of some houses while looking at their phone."
+
+[news.text.es]
+title = "Cómo elegir la tarifa más barata para cargar"
+body = "Cargar 100 km en casa puede costar casi treinta veces más en hora punta que en valle. Todo depende de la tarifa y de cuándo cargas."
+image_alt = "Una persona carga un coche eléctrico blanco delante de unas casas mientras mira el móvil."
+
+[news.text.it]
+title = "Come scegliere la tariffa più conveniente"
+body = "Ricaricare 100 km a casa può costare quasi trenta volte di più nelle ore di punta rispetto alla notte. Scegli bene la tariffa e l'orario."
+image_alt = "Una persona ricarica un'auto elettrica bianca davanti ad alcune case mentre guarda il telefono."
+
+[news.text.de]
+title = "Den günstigsten Stromtarif zum Laden finden"
+body = "Zu Hause 100 km zu laden kann zur Spitzenzeit fast dreißigmal so teuer sein wie nachts. Entscheidend sind Tarif und Ladezeitpunkt."
+image_alt = "Eine Person lädt ein weißes Elektroauto vor Häusern und schaut dabei auf ihr Smartphone."
+
+[news.text.fr]
+title = "Choisir le tarif le moins cher pour recharger"
+body = "Recharger 100 km chez toi peut coûter presque trente fois plus cher aux heures pleines que la nuit. Tout dépend de ton tarif et de l'heure."
+image_alt = "Une personne recharge une voiture électrique blanche devant des maisons en regardant son téléphone."
+
+[news.text.pt]
+title = "Como escolher a tarifa mais barata para carregar"
+body = "Carregar 100 km em casa pode custar quase trinta vezes mais nas horas de ponta do que de madrugada. Tudo depende da tarifa e da hora."
+image_alt = "Uma pessoa carrega um carro elétrico branco em frente a umas casas enquanto olha para o telemóvel."
+
+[news.text.ca]
+title = "Com triar la tarifa més barata per carregar"
+body = "Carregar 100 km a casa pot costar gairebé trenta vegades més en hora punta que de nit. Tot depèn de la tarifa i de quan carregues."
+image_alt = "Una persona carrega un cotxe elèctric blanc davant d'unes cases mentre mira el mòbil."
+
+[news.text.eu]
+title = "Kargatzeko tarifarik merkeena nola aukeratu"
+body = "Etxean 100 km kargatzea puntako orduetan gauez baino ia hogeita hamar aldiz garestiagoa izan daiteke. Tarifak eta orduak egiten dute aldea."
+image_alt = "Pertsona bat auto elektriko zuri bat kargatzen ari da etxeen aurrean, mugikorrari begira."
+
+[news.text.nl]
+title = "Het goedkoopste tarief kiezen om te laden"
+body = "Thuis 100 km laden kan in de piekuren bijna dertig keer duurder zijn dan 's nachts. Het hangt af van je tarief en je laadmoment."
+image_alt = "Iemand laadt een witte elektrische auto op voor een paar huizen en kijkt ondertussen op de telefoon."
+
+[news.text.pl]
+title = "Jak wybrać najtańszą taryfę do ładowania"
+body = "Ładowanie 100 km w domu może w szczycie kosztować prawie trzydzieści razy więcej niż nocą. Liczy się taryfa i pora ładowania."
+image_alt = "Osoba ładuje biały samochód elektryczny przed domami i patrzy w telefon."
+
+[news.text.lt]
+title = "Kaip išsirinkti pigiausią elektros tarifą"
+body = "Namuose įkrauti 100 km piko metu gali kainuoti beveik trisdešimt kartų daugiau nei naktį. Viskas priklauso nuo tarifo ir įkrovimo laiko."
+image_alt = "Žmogus įkrauna baltą elektromobilį prie namų ir žiūri į telefoną."
+
+[news.text.cs]
+title = "Jak vybrat nejlevnější tarif pro nabíjení"
+body = "Nabití 100 km doma může ve špičce stát skoro třicetkrát víc než v noci. Záleží na tarifu a na tom, kdy nabíjíš."
+image_alt = "Člověk nabíjí bílý elektromobil před domy a dívá se do telefonu."
+
+[news.text.zh]
+title = "如何挑选最便宜的充电电价"
+body = "在家充 100 公里的电，高峰时段可能比深夜贵近三十倍。关键在于选哪种电价、什么时候充电。"
+image_alt = "一个人在几栋房子前给白色电动汽车充电，一边看着手机。"
+
+[[news]]
+id = "wp-es-477754"
+image = "wp-es-477754.webp"
+link = "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/"
+priority = 50
+starts_at = "2026-12-14T14:44:15Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Deye inverter and Trydan: charge with solar surplus"
+body = "With a Deye or Turbo Energy inverter, Trydan and Trydan Pro charge your car with solar surplus without touching the home battery."
+image_alt = "Open garage with solar panels on the roof and a blue car parked inside, next to tools and potted plants."
+
+[news.text.es]
+title = "Inversor Deye y Trydan: carga con excedentes solares"
+body = "Con un inversor Deye o Turbo Energy, Trydan y Trydan Pro cargan el coche con los excedentes solares sin tocar la batería de casa."
+image_alt = "Garaje abierto con placas solares en el tejado y un coche azul aparcado dentro, junto a herramientas y plantas."
+
+[news.text.it]
+title = "Inverter Deye e Trydan: ricarica con l'energia solare"
+body = "Con un inverter Deye o Turbo Energy, Trydan e Trydan Pro ricaricano l'auto con le eccedenze solari senza intaccare la batteria di casa."
+image_alt = "Garage aperto con pannelli solari sul tetto e un'auto blu parcheggiata all'interno, accanto ad attrezzi e piante."
+
+[news.text.de]
+title = "Deye-Wechselrichter und Trydan: mit Solarstrom laden"
+body = "Mit einem Deye- oder Turbo-Energy-Wechselrichter laden Trydan und Trydan Pro dein Auto mit Solarüberschuss, ohne den Hausakku anzutasten."
+image_alt = "Offene Garage mit Solarmodulen auf dem Dach und einem blauen Auto darin, daneben Werkzeug und Topfpflanzen."
+
+[news.text.fr]
+title = "Onduleur Deye et Trydan : recharge à l'énergie solaire"
+body = "Avec un onduleur Deye ou Turbo Energy, Trydan et Trydan Pro chargent ta voiture au surplus solaire sans toucher à la batterie de la maison."
+image_alt = "Garage ouvert, panneaux solaires sur le toit et voiture bleue garée à l'intérieur, près d'outils et de plantes."
+
+[news.text.pt]
+title = "Inversor Deye e Trydan: carregar com energia solar"
+body = "Com um inversor Deye ou Turbo Energy, o Trydan e o Trydan Pro carregam o carro com os excedentes solares sem tocar na bateria de casa."
+image_alt = "Garagem aberta com painéis solares no telhado e um carro azul estacionado lá dentro, junto a ferramentas e plantas."
+
+[news.text.ca]
+title = "Inversor Deye i Trydan: carrega amb excedents solars"
+body = "Amb un inversor Deye o Turbo Energy, el Trydan i el Trydan Pro carreguen el cotxe amb els excedents solars sense tocar la bateria de casa."
+image_alt = "Garatge obert amb plaques solars a la teulada i un cotxe blau aparcat a dins, al costat d'eines i plantes."
+
+[news.text.eu]
+title = "Deye inbertsorea eta Trydan: eguzki-soberakinekin kargatu"
+body = "Deye edo Turbo Energy inbertsorea baduzu, Trydanek eta Trydan Prok eguzki-soberakinekin kargatuko dute autoa, etxeko bateria ukitu gabe."
+image_alt = "Garaje irekia, teilatuan eguzki-plakak eta barruan auto urdin bat aparkatuta, tresnen eta landareen ondoan."
+
+[news.text.nl]
+title = "Deye-omvormer en Trydan: laden op zonne-energie"
+body = "Heb je een Deye- of Turbo Energy-omvormer, dan laden Trydan en Trydan Pro je auto met zonne-overschot zonder de thuisbatterij te gebruiken."
+image_alt = "Open garage met zonnepanelen op het dak en een blauwe auto die erin geparkeerd staat, naast gereedschap en potplanten."
+
+[news.text.pl]
+title = "Falownik Deye i Trydan: ładowanie nadwyżkami solarnymi"
+body = "Jeśli masz falownik Deye lub Turbo Energy, Trydan i Trydan Pro naładują auto nadwyżkami z fotowoltaiki, nie ruszając domowej baterii."
+image_alt = "Otwarty garaż z panelami słonecznymi na dachu i niebieskim autem w środku, obok narzędzi i roślin w doniczkach."
+
+[news.text.lt]
+title = "Deye inverteris ir Trydan: krauk saulės pertekliumi"
+body = "Jei turi Deye arba Turbo Energy inverterį, Trydan ir Trydan Pro įkraus automobilį saulės pertekliumi, neliesdami namų baterijos."
+image_alt = "Atviras garažas su saulės moduliais ant stogo ir mėlynu automobiliu viduje, šalia įrankių ir gėlių vazonų."
+
+[news.text.cs]
+title = "Střídač Deye a Trydan: nabíjení ze solárních přebytků"
+body = "Pokud máš střídač Deye nebo Turbo Energy, Trydan a Trydan Pro nabijí auto solárními přebytky bez zásahu do domácí baterie."
+image_alt = "Otevřená garáž se solárními panely na střeše a modrým autem uvnitř, vedle nářadí a květin v květináčích."
+
+[news.text.zh]
+title = "Deye 逆变器与 Trydan：用光伏余电充电"
+body = "有 Deye 或 Turbo Energy 逆变器，Trydan 和 Trydan Pro 就能用光伏余电给车充电，不动家里的储能电池。"
+image_alt = "敞开式车库，屋顶装有太阳能板，里面停着一辆蓝色汽车，旁边放着工具和盆栽植物。"

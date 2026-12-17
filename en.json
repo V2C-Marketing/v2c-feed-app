@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "The new version of V2C Payments adds tariffs by user group: free for employees, one rate for visitors, another for family, all on the same charger.\n\nThe new tariff wizard lets you set different prices by time slot and by day of the week. Locations apply the correct tax on every invoice, based on the charger's address.\n\nYou still keep 95% of every charge, with a revenue dashboard and monthly PDF invoices. You also decide whether each charger is public or private.\n\nBuildings with a single shared meter now get collective charging, with a per-kWh rate and co-owners who manage their own charging from the app.\n\nFull step-by-step guide: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #v2cpayments #evcharging #emobility #propertymanagement",
         "facebook": "With the new version of V2C Payments, you decide who pays what on your charger: free for family, one rate for guests. Pick time slots, days and tariff type in a few steps, and you still keep 95% of every charge.\nFull guide on the blog: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #evcharging #emobility"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "How to pick the cheapest tariff to charge your EV",
+      "testo": "Charging 100 km at home can cost almost thirty times more at peak hours than overnight: it all comes down to the tariff you choose and when you schedule the charge.\n\nCompare the kWh price during your charging hours, the power term and the fixed fee, and skip offers with long contract lock-ins. Under Spain's **2.0TD** tariff, off-peak hours run from 0 to 8 am on weekdays and all day on weekends. Scheduling the charge for off-peak hours and turning on **dynamic power control** means the regulated part barely shows up on the bill. The blog compares offers from six Spanish suppliers using the same criteria.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Deye inverter and Trydan: charge with solar surplus",
+      "testo": "If you have a Deye or Turbo Energy inverter, you can now charge your car with solar surplus without touching the home battery. Trydan and Trydan Pro read production, consumption and the battery, and for each time slot you decide whether the car or the home reserve gets priority.\n\nThe recommended connection is an **RS485-Modbus** cable; if that's not possible, it also works over WiFi with Modbus TCP through the datalogger. With Deye you can also block battery discharge while the car charges, and **dynamic power control** keeps you under your contracted power. The blog has the step-by-step guide to connecting the inverter and choosing the right charging mode for each time of day.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Read",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

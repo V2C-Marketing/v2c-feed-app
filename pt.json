@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "A nova versão do V2C Payments acrescenta tarifas por grupos de utilizadores: grátis para funcionários, uma tarifa para visitantes, outra para a família, tudo no mesmo carregador.\n\nO novo assistente de tarifas permite preços diferentes por horário e por dia da semana. As localizações aplicam o imposto correto em cada fatura, consoante a morada do carregador.\n\nContinuas a ficar com 95% de cada recarga, com um painel de receitas e faturas mensais em PDF. Também decides se cada carregador é público ou privado.\n\nPara condomínios com um único contador chega a recarga coletiva, com tarifa por kWh e coproprietários que gerem a sua recarga a partir da app.\n\nGuia completo, passo a passo: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #v2cpayments #mobilidadeeletrica #carregadores #condominios",
         "facebook": "Com a nova versão do V2C Payments decides quem paga o quê no teu carregador: grátis para a família, uma tarifa para visitas. Escolhes horários, dias e tipo de tarifa em poucos passos, e continuas a ficar com 95% de cada recarga.\nGuia completo no blog: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #mobilidadeeletrica #carregadores"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "Como escolher a tarifa mais barata para carregar",
+      "testo": "Carregar 100 km em casa pode custar quase trinta vezes mais nas horas de ponta do que de madrugada: tudo depende da tarifa que escolhes e de quando programas a carga.\n\nCompara o preço do kWh nas tuas horas de carga, o termo de potência e a quota fixa, e deixa de fora as ofertas com fidelização longa. Com a tarifa espanhola **2.0TD**, o período de vazio vai das 0h às 8h nos dias úteis e dura o dia todo ao fim de semana. Ao programar a carga de madrugada e ativar o **controlo dinâmico de potência**, a parte regulada quase não pesa na fatura. No blog comparamos as ofertas de seis fornecedores espanhóis com os mesmos critérios.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Ler",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Inversor Deye e Trydan: carregar com energia solar",
+      "testo": "Se tens um inversor Deye ou Turbo Energy, já podes carregar o carro com os excedentes solares sem tocar na bateria de casa. Trydan e Trydan Pro leem a produção, o consumo e a bateria, e em cada franja horária decides se dás prioridade ao carro ou à reserva da casa.\n\nA ligação recomendada é um cabo **RS485-Modbus**; se não for possível, também funciona por WiFi com Modbus TCP através do datalogger. Com Deye podes ainda bloquear a descarga da bateria enquanto o carro carrega, e o **controlo dinâmico de potência** evita ultrapassar a potência contratada. No blog tens o guia passo a passo para ligar o inversor e escolher o modo de carga certo para cada altura do dia.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Ler",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

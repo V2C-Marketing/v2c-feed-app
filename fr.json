@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "La nouvelle version de V2C Payments ajoute des tarifs par groupes d'utilisateurs : gratuit pour les employés, un tarif pour les visiteurs, un autre pour la famille, le tout sur la même borne.\n\nLe nouvel assistant de tarifs permet des prix différents par créneaux horaires et par jours de la semaine. Les emplacements appliquent la bonne taxe sur chaque facture, selon l'adresse de la borne.\n\n95 % de chaque recharge reviennent toujours à qui gère la borne, avec un tableau de bord des revenus et des factures mensuelles en PDF. Tu choisis aussi si chaque borne est publique ou privée.\n\nPour les copropriétés avec un seul compteur, la recharge collective arrive, avec un tarif au kWh et des copropriétaires qui gèrent leur recharge depuis l'application.\n\nGuide complet, étape par étape : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #v2cpayments #rechargeelectrique #mobiliteelectrique #copropriete",
         "facebook": "Avec la nouvelle version de V2C Payments, tu décides qui paie quoi sur ta borne : gratuit pour la famille, un tarif pour les invités. Choisis les créneaux horaires, les jours et le type de tarif en quelques étapes, et 95 % de chaque recharge te reviennent toujours.\nGuide complet sur le blog : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #rechargeelectrique #mobiliteelectrique"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "Choisir le tarif électrique le moins cher pour recharger",
+      "testo": "Recharger 100 km chez soi peut coûter presque trente fois plus cher aux heures pleines qu'aux heures creuses : tout dépend du tarif choisi et du moment de la recharge.\n\nCompare le prix du kWh sur tes heures de recharge, le tarif de puissance et l'abonnement fixe, et écarte les offres avec un engagement long. Avec le tarif espagnol **2.0TD**, les heures creuses vont de 0 h à 8 h en semaine et durent toute la journée le week-end. En programmant la recharge en heures creuses et en activant le **contrôle dynamique de puissance**, la part réglementée pèse à peine sur la facture. Sur le blog, on compare les offres de six fournisseurs espagnols selon les mêmes critères.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Lire",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Onduleur Deye et Trydan : recharge à l'énergie solaire",
+      "testo": "Si vous avez un onduleur Deye ou Turbo Energy, vous pouvez désormais recharger la voiture avec le surplus solaire sans toucher à la batterie de la maison. Trydan et Trydan Pro lisent la production, la consommation et la batterie, et à chaque plage horaire vous choisissez de donner la priorité à la voiture ou à la réserve de la maison.\n\nLa connexion recommandée est un câble **RS485-Modbus** ; si ce n'est pas possible, cela fonctionne aussi en WiFi avec Modbus TCP via le datalogger. Avec Deye, vous pouvez aussi bloquer la décharge de la batterie pendant la recharge, et le **contrôle dynamique de puissance** évite de dépasser la puissance souscrite. Sur le blog, vous trouverez le guide pas à pas pour connecter l'onduleur et choisir le mode de charge selon le moment de la journée.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Lire",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

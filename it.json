@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Dal mondo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "La nuova versione di V2C Payments aggiunge tariffe per gruppi di utenti: gratis per i dipendenti, una tariffa per i visitatori, un'altra per la famiglia, tutto sulla stessa stazione di ricarica.\n\nLa procedura guidata per creare tariffe permette prezzi diversi per fasce orarie e per giorni della settimana. Le ubicazioni applicano l'imposta corretta su ogni fattura, in base all'indirizzo della stazione.\n\nIl 95% di ogni ricarica resta a chi gestisce la stazione, con un pannello delle entrate e fatture mensili in PDF. Decidi anche se ogni stazione è pubblica o privata.\n\nPer i condomini con un unico contatore arriva la ricarica collettiva, con tariffa a kWh e comproprietari che gestiscono la propria ricarica dall'app.\n\nGuida completa, passo per passo: https://v2charge.com/it/nuova-versione-v2c-payments/\n\n#v2c #v2cpayments #ricaricaelettrica #mobilitàelettrica #condomini",
         "facebook": "Con la nuova versione di V2C Payments decidi chi paga cosa sulla tua stazione di ricarica: gratis per la famiglia, una tariffa per gli ospiti. Scegli fasce orarie, giorni e tipo di tariffa in pochi passaggi, e il 95% di ogni ricarica resta sempre a te.\nGuida completa sul blog: https://v2charge.com/it/nuova-versione-v2c-payments/\n\n#v2c #ricaricaelettrica #mobilitàelettrica"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "Come scegliere la tariffa più conveniente per ricaricare",
+      "testo": "Ricaricare 100 km a casa può costare quasi trenta volte di più nelle ore di punta che in quelle di valle: la differenza sta nella tariffa che scegli e in quando programmi la ricarica.\n\nConfronta il prezzo del kWh nelle tue ore di ricarica, il costo della potenza e la quota fissa, e lascia perdere le offerte con vincoli lunghi. Con la tariffa **2.0TD**, il valle va dalle 0 alle 8 nei giorni feriali e dura tutto il giorno nel weekend. Programmando la ricarica in valle e attivando il **controllo di potenza dinamico**, la parte regolata pesa pochissimo in bolletta. Nel blog confrontiamo le offerte di sei fornitori spagnoli con gli stessi criteri.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Leggi",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Inverter Deye e Trydan: ricarica con l'energia solare",
+      "testo": "Se hai un inverter Deye o Turbo Energy, ora puoi ricaricare l'auto con gli esuberi solari senza intaccare la batteria di casa. Trydan e Trydan Pro leggono produzione, consumi e batteria, e in ogni fascia oraria decidi se dare priorità all'auto o alla riserva dell'abitazione.\n\nIl collegamento consigliato è un cavo **RS485-Modbus**; se non puoi stenderlo, funziona anche via WiFi con Modbus TCP tramite il datalogger. Con Deye puoi inoltre bloccare la scarica della batteria mentre l'auto si ricarica, e il **controllo di potenza dinamico** evita di superare la potenza contrattuale. Sul blog trovi la guida passo passo per collegare l'inverter e scegliere la modalità giusta secondo il momento della giornata.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Leggi",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

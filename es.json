@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-16T14:21:33Z",
+  "aggiornato": "2026-12-17T08:00:20Z",
   "notizie": [
     {
       "id": "wp-es-365003",
@@ -103,6 +103,46 @@
         "linkedin": "La nueva versión de V2C Payments añade tarifas por grupos de usuarios: gratis para empleados, una tarifa para visitantes, otra para familiares, todo en el mismo cargador.\n\nEl nuevo asistente de tarifas permite precios distintos por franjas horarias y por días de la semana. Las ubicaciones aplican el impuesto correcto en cada factura, según la dirección del cargador.\n\nEl 95% de cada recarga sigue siendo para quien gestiona el cargador, con un panel de ingresos y facturas mensuales en PDF. También decides si cada cargador es público o privado.\n\nPara comunidades con un único contador llega la recarga colectiva, con tarifa por kWh y copropietarios que gestionan su carga desde la app.\n\nGuía completa, paso a paso: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #v2cpayments #recargaelectrica #movilidadelectrica #comunidadesdevecinos",
         "facebook": "Con la nueva versión de V2C Payments decides quién paga qué en tu cargador: gratis para la familia, una tarifa para las visitas. Eliges franjas horarias, días y tipo de tarifa en pocos pasos, y el 95% de cada recarga sigue siendo para ti.\nGuía completa en el blog: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #recargaelectrica #movilidadelectrica"
       }
+    },
+    {
+      "id": "wp-es-477784",
+      "titolo": "Cómo elegir la tarifa más barata para cargar el coche",
+      "testo": "Cargar 100 km en casa puede costar casi treinta veces más caro en hora punta que en valle: la diferencia está en qué tarifa eliges y cuándo programas la carga.\n\nCompara el precio del kWh en tus horas de carga, el término de potencia y la cuota fija, y deja fuera las ofertas con permanencia larga. Con la tarifa **2.0TD**, el valle va de 0 a 8 h entre semana y todo el día en fines de semana. Si programas la carga en valle y activas el **control dinámico de potencia**, la parte regulada casi no pesa en la factura. En el blog comparamos las ofertas de seis comercializadoras con los mismos criterios.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
+    },
+    {
+      "id": "wp-es-477754",
+      "titolo": "Inversor Deye y Trydan: carga con excedentes solares",
+      "testo": "Si tienes un inversor Deye o Turbo Energy, ya puedes cargar el coche con los excedentes solares sin tocar la batería de casa. Trydan y Trydan Pro leen la producción, el consumo y la batería, y en cada franja horaria decides si prioriza el coche o la reserva de la vivienda.\n\nLa conexión recomendada es un cable **RS485-Modbus**; si no puedes tenderlo, funciona también por WiFi con Modbus TCP a través del datalogger. Con Deye puedes además bloquear la descarga de la batería mientras el coche carga, y el **control dinámico de potencia** evita superar lo que tienes contratado. En el blog tienes la guía paso a paso para conectar el inversor y elegir el modo de carga según la hora del día.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
+      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
+      "testo_link": "Leer",
+      "categoria": "Energía",
+      "pubblico": [
+        "utente",
+        "installatore"
+      ],
+      "paesi": [],
+      "marche": [
+        "V2C"
+      ],
+      "dal": "2026-12-17",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

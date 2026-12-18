@@ -2,32 +2,8 @@
   "attivo": true,
   "etichetta": "Do mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-17T14:32:53Z",
+  "aggiornato": "2026-12-18T15:08:04Z",
   "notizie": [
-    {
-      "id": "wp-es-365003",
-      "titolo": "Trydan bidirecional: V2L, V2G e V2H",
-      "testo": "O teu carro já não se limita a carregar: a partir de hoje pode alimentar toda a tua casa em caso de corte de luz. Na Power2Drive 2026 apresentámos o **Trydan V2L Modo ilha**, a primeira solução bidirecional do Trydan, já disponível.\n\nAtiva-se a partir da app **V2C Cloud**: o Trydan desliga a casa da rede através de um Smart switch no quadro geral, e a bateria do carro passa a alimentar luz, aquecimento e eletrodomésticos essenciais. É pensado para moradias unifamiliares com quadro elétrico partilhado, e exige um veículo compatível com V2L. A bidirecionalidade completa chega no **primeiro trimestre de 2027** com V2G e V2H, para vender energia à rede ou repartir automaticamente o consumo entre carro e rede. No blog explicamos passo a passo como ativá-lo.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/06/lars-hoffmann-todoselectricos-v2c-power2drive-trydan-bidirectional-global-lunch-768x482.jpg",
-      "link": "https://v2charge.com/pt-pt/v2c-apresenta-trydan-bidirecional-na-power2drive-2026-modo-v2l-ilha-v2g-e-v2h/",
-      "testo_link": "Ler",
-      "categoria": "Novedad V2C",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2027-01-12",
-      "al": "",
-      "fissata": false,
-      "social": {
-        "instagram": "⚡ Se falta a luz, o teu carro pode alimentar toda a tua casa.\n\nNa Power2Drive 2026 apresentámos o Trydan V2L Modo ilha, a primeira solução bidirecional, já disponível.\n\nAtiva-se a partir da app V2C Cloud: o Trydan desliga a casa da rede e a bateria do carro alimenta luz, aquecimento e eletrodomésticos.\n\nO V2G e o V2H chegam em 2027, para vender energia à rede ou repartir o consumo automaticamente.\n\nLink na bio.\n\n#v2c #trydan #v2l #bidirecional #v2g #v2h #carroeletrico #cortedeluz",
-        "linkedin": "Na Power2Drive 2026, em Munique, apresentámos o maior lançamento da história da V2C: o Trydan torna-se bidirecional.\n\nO Trydan V2L Modo ilha já está disponível. Ativa-se a partir da app V2C Cloud: o Trydan desliga a casa da rede através de um Smart switch no quadro geral, e a bateria do veículo passa a alimentar luz, aquecimento e eletrodomésticos essenciais. Pensado para moradias unifamiliares com quadro elétrico partilhado e um veículo compatível com V2L.\n\nNo primeiro trimestre de 2027 chegam o V2G e o V2H, para vender energia à rede ou repartir automaticamente o consumo entre carro e rede.\n\nTodos os detalhes: https://v2charge.com/pt-pt/v2c-apresenta-trydan-bidirecional-na-power2drive-2026-modo-v2l-ilha-v2g-e-v2h/\n\n#v2c #trydan #carregamentobidirecional #v2g #v2h",
-        "facebook": "A partir de hoje, o teu carro já não se limita a carregar: pode alimentar toda a tua casa em caso de corte de luz. Na Power2Drive 2026 apresentámos o Trydan V2L Modo ilha, já disponível e ativável a partir da app V2C Cloud. O V2G e o V2H chegam em 2027. Todos os detalhes aqui: https://v2charge.com/pt-pt/v2c-apresenta-trydan-bidirecional-na-power2drive-2026-modo-v2l-ilha-v2g-e-v2h/\n\n#v2c #trydan #cortedeluz #v2l"
-      }
-    },
     {
       "id": "wp-es-425304",
       "titolo": "V2C lança portal com preço da luz hora a hora",
@@ -55,34 +31,6 @@
       }
     },
     {
-      "id": "blog-171866",
-      "titolo": "Instalar o carregador em casa: quem, requisitos e prazos",
-      "testo": "Instalar um carregador em casa nem sempre significa aumentar a potência contratada: com a gestão dinâmica, o equipamento usa apenas a potência livre e o contador não dispara.\n\nA montagem do **Trydan** demora cerca de **30 minutos**, embora o trabalho completo dependa da distância entre o quadro elétrico e o lugar de estacionamento. É sempre um instalador autorizado que o executa e entrega a declaração de conformidade exigida por lei. Numa garagem própria basta uma comunicação escrita ao administrador; só quando a linha atravessa zonas comuns é que a assembleia decide. A partir de **janeiro de 2027**, os novos pontos de carga privados terão de cumprir o CIR. No blog encontras todos os passos, os prazos e o que muda em condomínios.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2024/08/colonnina-ricarica-auto-elettrica-casa-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/",
-      "testo_link": "Ler",
-      "categoria": "Guida",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [
-        "IT"
-      ],
-      "marche": [
-        "altre"
-      ],
-      "dal": "2026-12-29",
-      "al": "",
-      "fissata": false,
-      "social": {
-        "instagram": "⚡ O contador não precisa de mais potência para carregares o carro em casa.\nA montagem do Trydan demora cerca de 30 minutos.\nÉ sempre um instalador autorizado que a executa e entrega a declaração de conformidade.\nNuma garagem própria basta uma comunicação escrita ao administrador.\nA partir de janeiro de 2027, os novos pontos de carga privados terão de cumprir o CIR.\nLink na bio.\n\n#v2c #carroeletrico #carregadorcarro #carregarcasa #instaladorautorizado #condominio #trydan #mobilidadeeletrica",
-        "linkedin": "Instalar um carregador em casa nem sempre significa aumentar a potência contratada.\n\nCom a gestão dinâmica, o equipamento usa apenas a potência livre, o contador não dispara e muitas vezes não é preciso pedir um aumento ao comercializador.\n\nA montagem do Trydan demora cerca de 30 minutos, embora o trabalho completo dependa da distância entre o quadro elétrico e o lugar de estacionamento. É sempre um instalador autorizado que o executa e entrega a declaração de conformidade exigida por lei.\n\nNuma garagem própria basta uma comunicação escrita ao administrador; só quando a linha atravessa zonas comuns é que a assembleia decide. A partir de janeiro de 2027, os novos pontos de carga privados terão de cumprir o CIR.\n\nTodos os passos no blog: https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/\n\n#v2c #carroeletrico #carregarcasa #condominio #instaladores",
-        "facebook": "Carregar o carro em casa nem sempre significa aumentar a potência contratada: com a gestão dinâmica, o carregador usa apenas a potência livre. A montagem do Trydan demora cerca de 30 minutos, sempre feita por um instalador autorizado. Numa garagem própria basta uma comunicação escrita ao administrador. Todos os detalhes aqui: https://v2charge.com/pt-pt/coluna-de-carregamento-de-carro-eletrico-em-casa-incentivos-preco-e-requisitos-da-instalac-o/\n\n#v2c #carroeletrico #carregarcasa"
-      }
-    },
-    {
       "id": "wp-es-429830",
       "titolo": "Nova versão do V2C Payments: tarifas e locais",
       "testo": "Agora podes cobrar um preço diferente a cada pessoa que usa o mesmo carregador: grátis para os teus funcionários, uma tarifa para visitantes e outra para a tua família. A nova versão do **V2C Payments** acrescenta tarifas por grupos de utilizadores, um assistente para criar tarifas com preços por horário e por dia, e localizações que aplicam o imposto correto em cada fatura.\n\nOs **95%** de cada recarga continuam a ser teus, e agora decides se cada carregador é público ou privado, com um painel de receitas e faturas mensais em PDF. Para condomínios com um único contador chega a **recarga coletiva**, com tarifa por kWh e coproprietários que gerem a sua recarga a partir da app. No blog encontras o guia completo, passo a passo e com capturas de cada ecrã.",
@@ -92,7 +40,8 @@
       "categoria": "App",
       "pubblico": [
         "utente",
-        "installatore"
+        "installatore",
+        "azienda"
       ],
       "paesi": [],
       "marche": [],
@@ -104,207 +53,6 @@
         "linkedin": "A nova versão do V2C Payments acrescenta tarifas por grupos de utilizadores: grátis para funcionários, uma tarifa para visitantes, outra para a família, tudo no mesmo carregador.\n\nO novo assistente de tarifas permite preços diferentes por horário e por dia da semana. As localizações aplicam o imposto correto em cada fatura, consoante a morada do carregador.\n\nContinuas a ficar com 95% de cada recarga, com um painel de receitas e faturas mensais em PDF. Também decides se cada carregador é público ou privado.\n\nPara condomínios com um único contador chega a recarga coletiva, com tarifa por kWh e coproprietários que gerem a sua recarga a partir da app.\n\nGuia completo, passo a passo: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #v2cpayments #mobilidadeeletrica #carregadores #condominios",
         "facebook": "Com a nova versão do V2C Payments decides quem paga o quê no teu carregador: grátis para a família, uma tarifa para visitas. Escolhes horários, dias e tipo de tarifa em poucos passos, e continuas a ficar com 95% de cada recarga.\nGuia completo no blog: https://v2charge.com/pt-pt/nova-versao-v2c-payments/\n\n#v2c #mobilidadeeletrica #carregadores"
       }
-    },
-    {
-      "id": "blog-458483",
-      "titolo": "Novo Denka: o carregador rápido agora 26% mais compacto",
-      "testo": "O novo **Denka** é 26% mais compacto e agora cabe onde antes não havia espaço: estacionamentos subterrâneos, lugares estreitos ou fachadas com pouca folga. A potência mantém-se igual, 20 ou 40 kW, com conector CCS Combo.\n\nA V2C apresentou-o na **MATELEC 2026**, na IFEMA Madrid, mantendo tudo o que já tinha: leitor RFID para vários utilizadores, iluminação que mostra o estado do carregamento, arrefecimento interno e um design branco discreto. Instala-se na parede ou em pedestal, dentro ou fora, e reparte a energia entre vários carregadores para não sobrecarregar a instalação do edifício. No blog encontras a ficha técnica completa e onde instalá-lo conforme o teu negócio.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/novo-denka-matelec-2026/",
-      "testo_link": "Descobrir",
-      "categoria": "Novità V2C",
-      "pubblico": [
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "2027-02-02",
-      "fissata": false,
-      "social": {
-        "instagram": "Estacionamento subterrâneo, lugar apertado, fachada sem espaço.\nAgora o carregador rápido cabe na mesma.\nO novo Denka é 26% mais compacto, mesma potência: 20 ou 40 kW com conector CCS Combo.\nApresentado na MATELEC 2026, em Madrid.\nLink na bio ⚡\n\n#v2c #denka #carregamentorapido #matelec2026 #ccscombo #mobilidadeeletrica #carroeletrico",
-        "linkedin": "O novo Denka é agora 26% mais compacto do que a versão anterior: o carregador rápido em corrente contínua da V2C mantém as mesmas potências de 20 ou 40 kW com conector CCS Combo.\n\nEsta redução de tamanho abre novas possibilidades de instalação: estacionamentos subterrâneos, lugares estreitos ou fachadas com pouco espaço, onde antes não era fácil encontrar lugar para um carregador rápido.\n\nMantêm-se as funções que o tornam adequado para hotéis, restaurantes, supermercados e frotas empresariais: leitor RFID para vários utilizadores, iluminação que mostra o estado do carregamento e um sistema de controlo que reparte a potência entre vários carregadores sem sobrecarregar a instalação elétrica do edifício.\n\nApresentado na MATELEC 2026, na IFEMA Madrid.\n\nTodos os detalhes aqui: https://v2charge.com/pt-pt/novo-denka-matelec-2026/\n\n#v2c #denka #carregamentorapido #matelec2026 #mobilidadeeletrica",
-        "facebook": "O novo Denka é agora 26% mais compacto: o carregador rápido da V2C cabe onde antes não havia espaço, estacionamentos subterrâneos, lugares estreitos, fachadas com pouco espaço. Mesma potência de sempre, 20 ou 40 kW. Todos os detalhes aqui: https://v2charge.com/pt-pt/novo-denka-matelec-2026/\n\n#v2c #denka #carregamentorapido #mobilidadeeletrica"
-      }
-    },
-    {
-      "id": "blog-176820",
-      "titolo": "Sol direto: Trydan liga-se aos micro-inversores Enphase",
-      "testo": "O Trydan já consegue falar diretamente com os microinversores Enphase da tua instalação, sem cabos extra. Essa ligação sem fios ajusta a carga do carro em tempo real, conforme o que o sol está a produzir e o que a casa está a consumir a cada momento.\n\nO dispositivo **Envoy-S** recolhe os dados de produção solar e consumo doméstico e envia-os ao Trydan através da plataforma **Enlighten**. O carregador é compatível com qualquer marca de carro elétrico, por isso a carga adaptativa funciona seja qual for o veículo. Ativar a ligação só exige um código obtido no site da Enphase e enviado ao suporte V2C. No blog encontras o passo a passo completo para configurar a partir da tua conta Enphase.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/wallbox-enphase-trydan-768x448.webp",
-      "link": "https://v2charge.com/pt-pt/microinversor-enphase-integracao-trydan/",
-      "testo_link": "Ler",
-      "categoria": "Energia",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "2027-01-05",
-      "fissata": false,
-      "social": {
-        "instagram": "O teu carregador já fala diretamente com os painéis solares ☀️\nO Trydan liga-se aos microinversores Enphase, sem cabos extra.\nA carga ajusta-se em tempo real conforme o sol produz e a casa consome.\nFunciona com qualquer marca de carro elétrico.\nLink na bio.\n\n#v2c #trydan #carroelectrico #energiasolar #enphase #fotovoltaico #carregamento #sustentabilidade",
-        "linkedin": "O carregador Trydan já comunica diretamente com os microinversores Enphase, através do dispositivo Envoy-S e da plataforma Enlighten.\n\nEsta ligação sem fios, sem cabos extra, permite uma carga adaptativa: a potência ajusta-se em tempo real conforme o que a instalação solar está a produzir e o que a casa está a consumir naquele momento.\n\nO Trydan é compatível com qualquer marca de carro elétrico, por isso a otimização funciona seja qual for o veículo. Ativar a ligação só exige um código obtido na conta Enphase, enviado ao suporte V2C.\n\nNo blog está o passo a passo completo.\nhttps://v2charge.com/pt-pt/microinversor-enphase-integracao-trydan/\n\n#v2c #trydan #enphase #fotovoltaico #carregamento",
-        "facebook": "O sol produz, o Trydan carrega de acordo. O teu carregador já se liga aos microinversores Enphase sem cabos extra, e ajusta a carga em tempo real conforme a produção solar e o consumo da casa. Funciona com qualquer carro elétrico. Vê como ativar: https://v2charge.com/pt-pt/microinversor-enphase-integracao-trydan/\n\n#v2c #fotovoltaico #carregamento"
-      }
-    },
-    {
-      "id": "wp-es-300639",
-      "titolo": "BYD ETP3: a nova carrinha elétrica para frotas",
-      "testo": "Se geres uma frota de distribuição urbana, esta carrinha carrega totalmente durante a noite e arranca de manhã com 233 km de autonomia WLTP prontos para a rota. A BYD ETP3 chegou a Espanha a partir de **34.001 €** em 2024, embora hoje valha a pena perguntar ao concessionário por unidades em stock, já que deixou de constar como modelo novo.\n\nTem uma bateria Blade LFP de **44,9 kWh**, carrega em corrente alterna a 6,6 kW durante a noite ou em corrente contínua a 50 kW dos 20 aos 80% em 24 minutos, e o seu volume de 3,5 m³ com até 805 kg de carga útil encaixa na distribuição urbana. O programa **Auto+** cobre até 7.500 € para trabalhadores independentes, com prazo até 31 de dezembro. No blog encontras os detalhes dos apoios e como combiná-los com carregamento noturno ou solar.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/02/byd-etp3-furgoneta-byd-electrica-interior-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/byd-etp3-a-furgoneta-eletrica-profissional-que-redefine-a-logistica-urbana-em-espanha/",
-      "testo_link": "Ler",
-      "categoria": "Historias",
-      "pubblico": [
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [
-        "altre"
-      ],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-it-181199",
-      "titolo": "Quanto custa carregar em casa em 2026",
-      "testo": "Carregar em casa custa **40 a 60%** menos do que um depósito de gasolina, mesmo depois da subida da eletricidade em outubro.\n\nAo preço ARERA de **43,43 cêntimos** por kWh, 100 km custam 7,7 €; com uma tarifa fixa do mercado livre descem para 5,3 €. A gasolina, a 2,022 €/litro, custa 13,1 €. A hora também conta: a faixa **F3** noturna, das 23h às 7h, é a mais barata. No blog encontras a calculadora para o custo exato do teu carro e a comparação entre todas as tarifas.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2024/09/quanto-costa-ricarica-auto-elettrica-domestiche-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/quanto-custa-uma-carga-de-carro-eletrico-em-casa-em-2024/",
-      "testo_link": "Ler",
-      "categoria": "Energía",
-      "pubblico": [
-        "utente"
-      ],
-      "paesi": [],
-      "marche": [
-        "altre"
-      ],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-295819",
-      "titolo": "OCPI: o protocolo que liga os carregadores",
-      "testo": "Se geres um ponto de carregamento, há uma forma de o fazer ser usado por mais gente sem mudar nada em casa: ligá-lo a redes que falam a mesma língua das apps dos condutores.\n\nEssa língua chama-se **OCPI**, o protocolo que liga quem opera o ponto (tu) às plataformas que os condutores têm no telemóvel. Graças a ele, um condutor em Espanha pode ativar um carregador na Alemanha ou em França sem mudar de app, e o teu ponto aparece em mais plataformas — o que significa mais uso e um melhor retorno do investimento. A V2C adapta a sua tecnologia para que cada carregador seja compatível com este padrão. O blog explica que papel desempenha cada ator — **CPO**, **e-MSP** e fabricante — e como tirar partido disso se já tens um carregador V2C.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/01/protocolo-ocpi-oicp-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/ocpi-o-protocolo-chave-para-conectar-o-seu-carregador-de-carro-eletrico/",
-      "testo_link": "Ler",
-      "categoria": "Guía",
-      "pubblico": [
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-7048",
-      "titolo": "Tipos de carregadores: conectores e potência para casa",
-      "testo": "A peça que transforma corrente alternada em contínua para a bateria fica dentro do carro, não na parede. Por isso, mesmo com um carregador de **22 kW**, a velocidade real também depende do teu veículo.\n\nO blog passa em revista os três tipos de carregadores que existem e qual serve em casa: 7,4 kW em monofásico ou 22 kW em trifásico, com conector tipo 2 e modo de carga 3. Explica também que, em Espanha, instalar antes de 31 de dezembro de 2026 dá direito a uma dedução fiscal de 15%, e como o **Trydan** reúne controlo de potência dinâmico e carga solar.\n\nEntra no artigo para ver os preços indicativos e o que o instalador verifica antes de fazer o orçamento.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/punto-recarga-pared-vivienda-tipos-cargadores-1-768x448.webp",
-      "link": "https://v2charge.com/pt-pt/modos-e-tipos-de-recarga-no-mercado-de-carros-eletricos/",
-      "testo_link": "Ler",
-      "categoria": "Guía",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-477814",
-      "titolo": "Diferencial tipo B para o carregador: é necessário?",
-      "testo": "Carregar o carro elétrico pode gerar uma fuga em corrente contínua que um diferencial tipo A normal não deteta — e que pode até deixá-lo cego para fugas em alterna. Para proteger o ponto de carregamento há duas soluções válidas: um diferencial tipo B, ou um tipo A de 30 mA com um detetor de fuga DC de 6 mA.\n\nNem o Trydan nem o Trydan Pro trazem o detetor DC de série: é um acessório, a **96,80 €** com IVA incluído, que o eletricista instala junto com a linha dedicada. A norma **ITC-BT-52** exige um diferencial individual de 30 mA por cada ponto de carregamento, de classe A no mínimo. No blog tens a comparação entre as duas soluções, os custos e como funciona a deteção de fugas por software integrada nos dois carregadores.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/07/hyundai-ioniq-6-cargador-coche-electrico-casa-1-768x448.jpg",
-      "link": "https://v2charge.com/es/diferencial-tipo-b-cargador-coche-electrico/",
-      "testo_link": "Ler",
-      "categoria": "Normativa",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-114842",
-      "titolo": "Que potência contratar para carregar em casa",
-      "testo": "Não é preciso aumentar a potência contratada para carregar todas as noites: com **3,45 kW** ou mais, um carregador que reparte a energia sozinho evita que o disjuntor dispare.\n\nO truque é o controlo dinâmico de potência: mede o que a casa consome e ajusta a carga em tempo real, sem ultrapassar o contratado. O **Trydan** arranca a partir de 6 A, cerca de 1,4 kW, e com a tarifa espanhola **2.0TD** podes contratar mais potência de madrugada do que nas horas de ponta. No blog explicamos quanto tempo demora a carga consoante a potência e quando vale mesmo a pena aumentá-la.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/como-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/que-potencia-precisas-para-carregar-o-teu-carro-eletrico/",
-      "testo_link": "Ler",
-      "categoria": "Guía",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-477784",
-      "titolo": "Como escolher a tarifa mais barata para carregar",
-      "testo": "Carregar 100 km em casa pode custar quase trinta vezes mais nas horas de ponta do que de madrugada: tudo depende da tarifa que escolhes e de quando programas a carga.\n\nCompara o preço do kWh nas tuas horas de carga, o termo de potência e a quota fixa, e deixa de fora as ofertas com fidelização longa. Com a tarifa espanhola **2.0TD**, o período de vazio vai das 0h às 8h nos dias úteis e dura o dia todo ao fim de semana. Ao programar a carga de madrugada e ativar o **controlo dinâmico de potência**, a parte regulada quase não pesa na fatura. No blog comparamos as ofertas de seis fornecedores espanhóis com os mesmos critérios.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/cuanto-cuesta-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
-      "link": "https://v2charge.com/es/tarifa-coche-electrico-cargar-casa-2026/",
-      "testo_link": "Ler",
-      "categoria": "Energía",
-      "pubblico": [
-        "utente",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
-    },
-    {
-      "id": "wp-es-477754",
-      "titolo": "Inversor Deye e Trydan: carregar com energia solar",
-      "testo": "Se tens um inversor Deye ou Turbo Energy, já podes carregar o carro com os excedentes solares sem tocar na bateria de casa. Trydan e Trydan Pro leem a produção, o consumo e a bateria, e em cada franja horária decides se dás prioridade ao carro ou à reserva da casa.\n\nA ligação recomendada é um cabo **RS485-Modbus**; se não for possível, também funciona por WiFi com Modbus TCP através do datalogger. Com Deye podes ainda bloquear a descarga da bateria enquanto o carro carrega, e o **controlo dinâmico de potência** evita ultrapassar a potência contratada. No blog tens o guia passo a passo para ligar o inversor e escolher o modo de carga certo para cada altura do dia.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/instalacion-placas-solares-coche-electrico-wallbox-pv-fotovoltaica-768x448.jpg",
-      "link": "https://v2charge.com/es/deye-cargador-coche-electrico-excedentes/",
-      "testo_link": "Ler",
-      "categoria": "Energía",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [],
-      "marche": [
-        "V2C"
-      ],
-      "dal": "2026-12-17",
-      "al": "",
-      "fissata": false,
-      "social": null
     },
     {
       "id": "wp-es-321167",
@@ -356,28 +104,6 @@
       }
     },
     {
-      "id": "wp-es-86348",
-      "titolo": "Como carregar o carro elétrico com energia solar",
-      "testo": "Você pode carregar o carro pagando quase nada à rede: bastam alguns painéis solares, desde que o carregador saiba aproveitar o excedente na hora certa.\n\nPara quem roda 10.000 km por ano, bastam **4 a 5 painéis** de 430 Wp. O Trydan lê em tempo real a energia excedente da casa e decide se ela vai primeiro para o carro ou para a bateria doméstica, conectando-se ao inversor via WiFi, Modbus TCP ou cabo RS485. Em Espanha, as instalações concluídas e pagas em 2026 têm ainda direito a uma dedução fiscal de **10%** (20% em prédios). No blog explicamos como calcular quantos painéis você precisa, de acordo com o seu consumo real.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/05/precio-cargar-coche-electrico-placas-solares-wallbox-pv-fotovoltaica-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/como-carregar-um-carro-eletrico-com-paineis-solares/",
-      "testo_link": "Ler",
-      "categoria": "Energía",
-      "pubblico": [
-        "utente"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": {
-        "instagram": "Com 4 a 5 painéis solares você carrega o carro quase sem pagar nada à rede. ☀️\nO Trydan lê em tempo real a energia excedente da casa e decide se ela vai primeiro para o carro ou para a bateria doméstica.\nEle se conecta ao inversor via WiFi, Modbus TCP ou cabo RS485.\nEm Espanha, instalações concluídas e pagas em 2026 têm ainda uma dedução fiscal de 10% (20% em prédios).\nLink na bio.\n\n#v2c #carroeletrico #energiasolar #paineissolares #fotovoltaica #trydan #mobilidadeeletrica",
-        "linkedin": "Carregar o carro elétrico com energia solar é mais simples do que parece: para quem roda 10.000 km por ano, bastam 4 a 5 painéis de 430 Wp.\n\nO carregador faz o resto. O Trydan lê em tempo real a energia excedente da casa e decide se ela vai primeiro para o carro ou para a bateria doméstica, conectando-se ao inversor via WiFi, Modbus TCP ou cabo RS485.\n\nEm Espanha, instalações concluídas e pagas em 2026 ainda contam com uma dedução fiscal de 10% (20% em prédios), algo relevante para gestores de recarga e instaladores.\n\nNo blog explicamos como calcular quantos painéis você precisa, de acordo com o seu consumo real: https://v2charge.com/pt-pt/como-carregar-um-carro-eletrico-com-paineis-solares/\n\n#v2c #energiasolar #carroeletrico #trydan #mobilidadeeletrica",
-        "facebook": "Para quem roda 10.000 km por ano, bastam 4 a 5 painéis solares de 430 Wp para carregar o carro quase sem depender da rede. O Trydan identifica a energia excedente da casa e manda primeiro para o carro ou para a bateria doméstica. Em Espanha, instalações de 2026 ainda têm direito a uma dedução fiscal de 10%. Aqui explicamos como calcular o que você precisa: https://v2charge.com/pt-pt/como-carregar-um-carro-eletrico-com-paineis-solares/\n\n#v2c #energiasolar #carroeletrico"
-      }
-    },
-    {
       "id": "wp-es-405816",
       "titolo": "Trydan já prioriza carro ou baterias de casa",
       "testo": "Agora podes escolher se o teu carregador pode recorrer às baterias de casa para carregar o carro, ou deixá-las completamente de fora. E quando há excedente solar, também decides o que carrega primeiro: o carro ou as baterias de casa.\n\nA opção de usar as baterias está disponível nos modos Rede + Fotovoltaico e Fotovoltaico + Potência mínima, enquanto a prioridade de carregamento se configura no modo Fotovoltaico exclusivo. É preciso o firmware **2.5.1** para a prioridade, compatível com qualquer inversor, e **2.5.0** para usar as baterias de casa, válido com os inversores Huawei, Solis, Deye, Sungrow, EMMA ou Sigenergy. Também é preciso a app na versão **3.2.3** ou superior. No blog podes consultar como atualizar o teu Trydan ou Trydan Pro para a versão mais recente.",
@@ -418,55 +144,6 @@
         "instagram": "Já não precisas de procurar o menu certo na app.\nPede ao V2C Assistant para criar um perfil de carregamento, ajustar a potência ou programar um horário.\nEle responde a partir do site ou da V2C Cloud, e assim que vinculares a tua conta, age diretamente na tua instalação.\nJá usas Claude, ChatGPT, Gemini ou Grok? Com o V2C MCP tens o mesmo dentro dessa conversa.\n\nLink na bio ⚡\n\n#v2c #v2cassistant #v2cmcp #carregador #inteligenciaartificial #carroeletrico #carregamento #casainteligente",
         "linkedin": "Lançamos o V2C Assistant, um assistente de inteligência artificial disponível no nosso site e na plataforma V2C Cloud (app e web).\n\nSem necessidade de registo, responde a dúvidas práticas: como criar um perfil de carregamento, como programar um horário ou porque é que o carregador não está a carregar num determinado momento.\n\nAo vincular a conta V2C Cloud, o assistente passa a agir diretamente na instalação: cria perfis como \"Rede + Fotovoltaico\", configura a potência contratada ou programa o carregamento numa janela horária.\n\nPara quem já usa o Claude, o ChatGPT, o Gemini ou o Grok todos os dias, o V2C MCP leva as mesmas funções para essa mesma conversa. O acesso autoriza-se com OAuth 2.0: a IA nunca vê a palavra-passe, e pode ser revogado a qualquer momento.\n\nGuia passo a passo para ligar cada assistente: https://v2charge.com/pt-pt/v2c-lanca-um-assistente-de-ia-e-mcp-para-gerenciar-seu-carregador/\n\n#v2c #v2cassistant #v2cmcp #carregamentointeligente #fotovoltaico",
         "facebook": "A partir de agora podes pedir ao V2C Assistant para criar um perfil de carregamento, ajustar a potência ou programar um horário, sem procurar o menu certo. Encontras no site ou na app V2C Cloud, e assim que vinculares a tua conta, age diretamente na tua instalação.\n\nExperimenta aqui: https://v2charge.com/pt-pt/v2c-lanca-um-assistente-de-ia-e-mcp-para-gerenciar-seu-carregador/\n\n#v2c #v2cassistant #carregamento #inteligenciaartificial"
-      }
-    },
-    {
-      "id": "wp-it-446226",
-      "titolo": "Gestão dinâmica de carga e solar com V2C Trydan",
-      "testo": "Com um contrato de 3 kW podes carregar o carro à potência máxima sem disparar o disjuntor, e se tens painéis solares, usar no carro a energia que de outra forma enviarias para a rede. O **V2C Trydan** mede o consumo da casa em tempo real e ajusta logo a potência de carregamento.\n\nA **ControlBox** que faz esta medição vem sempre incluída com o Trydan, por isso não precisas de comprar mais nada; também consegue ler dados de inversores como GoodWe, Fronius, Huawei ou SolarEdge, ou de medidores Shelly e Wibeee. Em condomínios ou empresas, o Trydan suporta **OCPP 1.6** e reparte a potência entre vários carregadores. Encontras a configuração passo a passo e os preços reais de instalação registados em 2026.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/10/copertina-gestione-dinamica-fotovoltaico-it-768x448.jpg",
-      "link": "https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/",
-      "testo_link": "Ler",
-      "categoria": "Energía",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [
-        "IT"
-      ],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": {
-        "instagram": "Contrato de 3 kW e queres carregar na potência máxima? 🔌\nCom o V2C Trydan, a gestão dinâmica de carga mede o consumo da casa em tempo real e ajusta logo a potência de carregamento.\nA ControlBox vem sempre incluída: não precisas de comprar mais nada.\nCom painéis solares, usas no carro a energia que de outra forma enviarias para a rede.\nLink na bio 👇\n\n#v2c #trydan #carroeletrico #energiasolar #gestaodecarga #carregadoreletrico #fotovoltaico #carregarencasa",
-        "linkedin": "Um contrato de 3 kW já não é um limite para carregar o carro elétrico.\n\nCom o V2C Trydan, a gestão dinâmica de carga mede em tempo real o consumo da instalação e ajusta a potência de carregamento, sem disparar o disjuntor. A ControlBox que faz esta medição vem sempre incluída com o Trydan.\n\nO Trydan liga-se por Wi-Fi a inversores das principais marcas e, em condomínios ou empresas, reparte a potência entre vários carregadores com balanceamento estático, dinâmico ou gerido pela V2C Cloud. Suporta ainda o protocolo OCPP 1.6 JSON para integração com plataformas de gestão.\n\nA instalação é feita por um instalador autorizado.\n\nSabe mais: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #gestaodecarga #carroeletrico #fotovoltaico #ocpp",
-        "facebook": "Contrato de 3 kW mas queres carregar o carro à potência máxima? Com o V2C Trydan, a gestão dinâmica de carga ajusta a potência ao consumo da casa em tempo real, sem disparar o disjuntor. A ControlBox vem sempre incluída. Com painéis solares, usas no carro a energia que de outra forma enviarias para a rede.\nSabe mais: https://v2charge.com/it/wallbox-gestione-dinamica-carico-fotovoltaico/\n\n#v2c #carroeletrico #fotovoltaico"
-      }
-    },
-    {
-      "id": "wp-es-293768",
-      "titolo": "V2C Cloud: gerir a carga à distância",
-      "testo": "Podes iniciar, pausar ou mudar a intensidade da carga a partir do telemóvel, estejas onde estiveres, sem pagar nenhuma mensalidade.\n\n**V2C Cloud** programa a carga para as horas mais baratas, guarda estatísticas de cada sessão (energia, duração, custo estimado) e, se geres vários carregadores, permite dar acessos e permissões diferentes a cada utilizador a partir de um único painel. É **gratuita** e configura-se em minutos, pelo telemóvel ou pelo navegador. No blog contamos como tirar partido dela se geres uma frota, um hotel ou um condomínio.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2025/12/v2c-cloud-software-gestion-cargadores-768x328.jpg",
-      "link": "https://v2charge.com/pt-pt/v2c-cloud-software-de-gest-o-de-pontos-de-carregamento/",
-      "testo_link": "Ler",
-      "categoria": "App",
-      "pubblico": [
-        "utente",
-        "installatore",
-        "azienda"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-14",
-      "al": "",
-      "fissata": false,
-      "social": {
-        "instagram": "Podes pausar a carga pelo telemóvel mesmo no meio das compras. 🔋\nCom a V2C Cloud inicias, pausas ou mudas a intensidade da carga onde quer que estejas.\nProgramas as horas mais baratas e vês cada sessão: energia, duração, custo.\nGeres vários carregadores? Dá acessos diferentes a cada utilizador a partir de um só painel.\nTudo grátis, em poucos minutos.\n\nLink na bio.\n\n#v2c #v2ccloud #carregamentoeletrico #carroeletrico #mobilidadeeletrica #poupancaenergetica #gestaodecarga #pontosdecarregamento",
-        "linkedin": "Gerir vários carregadores de veículos elétricos a partir de uma única plataforma é agora mais simples.\n\nA V2C Cloud permite iniciar, pausar ou ajustar a intensidade da carga remotamente, programá-la para as horas mais baratas e consultar estatísticas detalhadas de cada sessão: energia, duração, custo estimado.\n\nPara empresas, hotéis, parques de estacionamento ou condomínios que gerem vários pontos de carregamento, a plataforma centraliza o acesso: utilizadores e permissões diferentes a partir de um único painel.\n\nÉ gratuita, sem mensalidades, e configura-se em minutos pelo telemóvel ou navegador.\n\nSaber mais: https://v2charge.com/pt-pt/v2c-cloud-software-de-gest-o-de-pontos-de-carregamento/\n\n#v2c #carregamentoeletrico #mobilidadeeletrica #gestaoenergetica #pontosdecarregamento",
-        "facebook": "Podes gerir a carga do teu carro elétrico pelo telemóvel, onde quer que estejas. Com a V2C Cloud inicias, pausas ou mudas a intensidade da carga, programas as horas mais baratas e controlas cada sessão. É gratuita e configura-se em minutos.\n\nSaber mais: https://v2charge.com/pt-pt/v2c-cloud-software-de-gest-o-de-pontos-de-carregamento/\n\n#v2c #carregamentoeletrico #mobilidadeeletrica"
       }
     },
     {
@@ -534,29 +211,6 @@
         "instagram": "Carregas o carro em casa e a tua empresa reembolsa a eletricidade? 🔌\nAgora existe um certificado com datas, horários e kWh de cada carregamento.\nDownload direto no V2C Cloud, em poucos cliques.\nPodes filtrar por período e pedir só o que precisas.\nLink na bio.\n\n#v2c #carroeletrico #carregadorv2c #mobilidadeeletrica #v2ccloud #carregarcasa #businesspanel #recarga",
         "linkedin": "Se na tua empresa há colaboradores que carregam o carro elétrico em casa, sabes como pode ser complicado justificar e reembolsar com precisão o consumo de eletricidade.\n\nCom a nova funcionalidade do V2C Cloud podes descarregar um certificado de consumo de cada sessão de carregamento: data, hora de início e fim, kWh fornecidos. É possível filtrar por intervalo de datas e obter apenas o período que precisas.\n\nSe geres o carregamento de vários colaboradores, o V2C Business Panel automatiza o cálculo e o pagamento desses reembolsos, reduzindo a carga administrativa.\n\nTodos os detalhes no blog: https://v2charge.com/pt-pt/certificado-de-consumo-de-recargas-nova-funcionalidade-no-v2c-cloud/\n\n#v2c #carregamentoempresarial #mobilidadeeletrica #businesspanel #gestaodefrota",
         "facebook": "Carregas o carro em casa e a tua empresa reembolsa a eletricidade? Agora podes descarregar no V2C Cloud um certificado com datas, horários e kWh de cada carregamento, pronto a apresentar no escritório. Basta filtrar pelo período que precisas. Todos os passos no blog: https://v2charge.com/pt-pt/certificado-de-consumo-de-recargas-nova-funcionalidade-no-v2c-cloud/\n\n#v2c #carroeletrico #v2ccloud"
-      }
-    },
-    {
-      "id": "blog-121552",
-      "titolo": "Excedente fotovoltaico: carregar com o inversor SolaX",
-      "testo": "Se a tua instalação solar tem um inversor SolaX, o Trydan consegue carregar o carro só com a energia que sobra, sem mais nenhum esforço da tua parte. O carregador consulta os dados do inversor **a cada 12 segundos** e sobe ou desce a corrente de carga conforme o que o sol está a produzir.\n\nA ligação passa pelo **Pocket WiFi V2**, o dispositivo que a SolaX instala no inversor e que partilha os dados na rede de casa. O Trydan não lê o estado da bateria, por isso, se tiveres acumulador, ele enche-se primeiro e só depois sobe a carga do carro. Instalar o carregador exige sempre um instalador autorizado. No blog encontras todos os requisitos e o passo a passo para configurar a partir da app.",
-      "immagine": "https://v2charge.com/wp-content/uploads/2026/12/solax-wallbox-garage-trydan-pv-768x448.jpg",
-      "link": "https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/",
-      "testo_link": "Ler",
-      "categoria": "Energia",
-      "pubblico": [
-        "utente",
-        "installatore"
-      ],
-      "paesi": [],
-      "marche": [],
-      "dal": "2026-12-08",
-      "al": "2026-12-29",
-      "fissata": false,
-      "social": {
-        "instagram": "O teu carregador verifica o sol a cada 12 segundos. ☀️\nCom um inversor SolaX, o Trydan carrega o teu carro só com o excedente solar, sem mais esforço nenhum.\nTens acumulador? Ele enche-se primeiro, só depois sobe a carga do carro.\nA instalação é sempre feita por um instalador autorizado.\nLink na bio 🔗\n\n#v2c #trydan #fotovoltaico #carroeletrico #cargasolar #autoconsumo #energiasolar",
-        "linkedin": "Se geres instalações fotovoltaicas com inversor SolaX, esta novidade interessa aos teus clientes. O Trydan da V2C consegue carregar o carro elétrico só com o excedente solar: o carregador consulta os dados do inversor a cada 12 segundos e ajusta a corrente de carga conforme a produção.\n\nA ligação passa pelo Pocket WiFi V2 da SolaX, na rede de casa. Se a instalação tiver acumulador, ele enche-se primeiro e só depois sobe a carga do carro, porque o Trydan não lê o estado de carga da bateria.\n\nA instalação é sempre feita por um instalador autorizado. Todos os requisitos e a configuração passo a passo estão no blog da V2C.\n\nhttps://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/\n\n#v2c #fotovoltaico #cargasolar #instaladores",
-        "facebook": "Tens uma instalação solar com inversor SolaX? O Trydan da V2C consegue carregar o teu carro elétrico só com o excedente, verificando a produção a cada 12 segundos. Se também tiveres acumulador, ele enche-se primeiro. A instalação é sempre feita por um instalador autorizado. Todos os detalhes aqui: https://v2charge.com/pt-pt/como-carregar-carro-eletrico-com-inversor-solax/\n\n#v2c #fotovoltaico #cargasolar"
       }
     }
   ]

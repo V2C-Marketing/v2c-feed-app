@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Del mundo V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-18T15:08:04Z",
+  "aggiornato": "2026-12-18T15:23:00Z",
   "notizie": [
     {
       "id": "wp-es-425304",
@@ -53,6 +53,49 @@
         "linkedin": "La nueva versión de V2C Payments añade tarifas por grupos de usuarios: gratis para empleados, una tarifa para visitantes, otra para familiares, todo en el mismo cargador.\n\nEl nuevo asistente de tarifas permite precios distintos por franjas horarias y por días de la semana. Las ubicaciones aplican el impuesto correcto en cada factura, según la dirección del cargador.\n\nEl 95% de cada recarga sigue siendo para quien gestiona el cargador, con un panel de ingresos y facturas mensuales en PDF. También decides si cada cargador es público o privado.\n\nPara comunidades con un único contador llega la recarga colectiva, con tarifa por kWh y copropietarios que gestionan su carga desde la app.\n\nGuía completa, paso a paso: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #v2cpayments #recargaelectrica #movilidadelectrica #comunidadesdevecinos",
         "facebook": "Con la nueva versión de V2C Payments decides quién paga qué en tu cargador: gratis para la familia, una tarifa para las visitas. Eliges franjas horarias, días y tipo de tarifa en pocos pasos, y el 95% de cada recarga sigue siendo para ti.\nGuía completa en el blog: https://v2charge.com/es/nueva-version-v2c-payments/\n\n#v2c #recargaelectrica #movilidadelectrica"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "Nuevo Denka: el cargador rápido ahora un 26% más compacto",
+      "testo": "El nuevo **Denka** ocupa un 26% menos y cabe donde antes no entraba: aparcamientos subterráneos, plazas estrechas o fachadas con poco sitio. Mantiene la misma potencia, 20 o 40 kW, con conector CCS Combo.\n\nV2C lo presentó en **MATELEC 2026**, en IFEMA Madrid, y conserva todo lo que ya tenía: lector RFID para varios usuarios, iluminación que muestra el estado de la carga, refrigeración interna y un diseño en blanco que pasa desapercibido. Se instala en pared o sobre pedestal, dentro o fuera, y reparte la energía entre varios cargadores para no sobrecargar la instalación del edificio. En el blog tienes toda la ficha técnica y dónde instalarlo según tu negocio.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/es/nuevo-denka-matelec-2026/",
+      "testo_link": "Descubre",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Garaje subterráneo, plaza estrecha, fachada sin sitio.\nAhora el cargador rápido cabe igual.\nEl nuevo Denka ocupa un 26% menos, misma potencia: 20 o 40 kW con conector CCS Combo.\nLo presentamos en MATELEC 2026, en Madrid.\nEnlace en la bio ⚡\n\n#v2c #denka #cargadorrapido #matelec2026 #ccscombo #movilidadelectrica #cocheelectrico",
+        "linkedin": "El nuevo Denka es ahora un 26% más compacto que la versión anterior: el cargador rápido en corriente continua de V2C mantiene las mismas potencias de 20 o 40 kW con conector CCS Combo.\n\nUna reducción de tamaño que abre nuevas posibilidades de instalación: aparcamientos subterráneos, plazas estrechas o fachadas con poco margen, donde antes encontrar sitio para un cargador rápido no era sencillo.\n\nSe mantienen las funciones que lo hacen adecuado para hoteles, restaurantes, supermercados y flotas de empresa: lector RFID para varios usuarios, iluminación que muestra el estado de la carga y un sistema de control que reparte la potencia entre varios cargadores sin sobrecargar la instalación eléctrica del edificio.\n\nLo presentamos en MATELEC 2026, en IFEMA Madrid.\n\nToda la información aquí: https://v2charge.com/es/nuevo-denka-matelec-2026/\n\n#v2c #denka #cargadorrapido #matelec2026 #movilidadelectrica",
+        "facebook": "El nuevo Denka es ahora un 26% más compacto: el cargador rápido de V2C cabe donde antes no había sitio, aparcamientos subterráneos, plazas estrechas, fachadas con poco margen. Misma potencia de siempre, 20 o 40 kW. Toda la información aquí: https://v2charge.com/es/nuevo-denka-matelec-2026/\n\n#v2c #denka #cargadorrapido #movilidadelectrica"
+      }
+    },
+    {
+      "id": "wp-es-376419",
+      "titolo": "Tu móvil ya bloquea y desbloquea tu e-Charger",
+      "testo": "Ya puedes bloquear y desbloquear tu cargador simplemente acercando el móvil, sin abrir la app ni pulsar ningún botón. Hasta ahora esta detección por proximidad solo funcionaba con llaveros, relojes, tarjetas RFID/BLE o vehículos compatibles, porque los smartphones cambian su dirección Bluetooth por privacidad. Con el nuevo firmware, eso deja de ser un problema.\n\nEl cargador se desbloquea al detectar tu móvil cerca y se bloquea solo en cuanto te alejas, sin que tengas que acordarte. Necesitas el firmware **2.5.0** o posterior y la app V2C Cloud en versión **3.2.1** o superior. En el blog te explicamos paso a paso cómo vincular tu smartphone, y también llaveros, relojes o tarjetas RFID/BLE.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-smartlock-smartphones-768x448.jpg",
+      "link": "https://v2charge.com/es/smartphone-v2c-smartlock/",
+      "testo_link": "Leer",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

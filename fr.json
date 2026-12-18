@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Du monde V2C",
   "max_notizie": 3,
-  "aggiornato": "2026-12-18T15:08:04Z",
+  "aggiornato": "2026-12-18T15:23:00Z",
   "notizie": [
     {
       "id": "wp-es-425304",
@@ -53,6 +53,49 @@
         "linkedin": "La nouvelle version de V2C Payments ajoute des tarifs par groupes d'utilisateurs : gratuit pour les employés, un tarif pour les visiteurs, un autre pour la famille, le tout sur la même borne.\n\nLe nouvel assistant de tarifs permet des prix différents par créneaux horaires et par jours de la semaine. Les emplacements appliquent la bonne taxe sur chaque facture, selon l'adresse de la borne.\n\n95 % de chaque recharge reviennent toujours à qui gère la borne, avec un tableau de bord des revenus et des factures mensuelles en PDF. Tu choisis aussi si chaque borne est publique ou privée.\n\nPour les copropriétés avec un seul compteur, la recharge collective arrive, avec un tarif au kWh et des copropriétaires qui gèrent leur recharge depuis l'application.\n\nGuide complet, étape par étape : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #v2cpayments #rechargeelectrique #mobiliteelectrique #copropriete",
         "facebook": "Avec la nouvelle version de V2C Payments, tu décides qui paie quoi sur ta borne : gratuit pour la famille, un tarif pour les invités. Choisis les créneaux horaires, les jours et le type de tarif en quelques étapes, et 95 % de chaque recharge te reviennent toujours.\nGuide complet sur le blog : https://v2charge.com/fr/nouvelle-version-v2c-payments/\n\n#v2c #rechargeelectrique #mobiliteelectrique"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "Nouveau Denka : le chargeur rapide 26 % plus compact",
+      "testo": "Le nouveau **Denka** est 26 % plus compact et se loge là où il n'y avait pas de place avant : parkings souterrains, places étroites ou façades avec peu de recul. La puissance reste la même, 20 ou 40 kW, avec connecteur CCS Combo.\n\nV2C l'a présenté au **MATELEC 2026**, à IFEMA Madrid, en conservant tout ce qu'il avait déjà : lecteur RFID pour plusieurs utilisateurs, éclairage indiquant l'état de la recharge, refroidissement interne et un design blanc qui se fait discret. Il s'installe au mur ou sur pied, en intérieur ou extérieur, et répartit l'énergie entre plusieurs bornes pour ne pas surcharger l'installation du bâtiment. Sur le blog, tu trouveras la fiche technique complète et où l'installer selon ton activité.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/fr/nouveau-denka-matelec-2026/",
+      "testo_link": "Découvrir",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Parking souterrain, place étroite, façade sans recul.\nLa borne de recharge rapide s'installe quand même.\nLa nouvelle Denka est 26 % plus compacte, même puissance : 20 ou 40 kW avec connecteur CCS Combo.\nPrésentée au MATELEC 2026, à Madrid.\nLien en bio ⚡\n\n#v2c #denka #rechargerapide #matelec2026 #ccscombo #mobiliteelectrique #voitureelectrique",
+        "linkedin": "La nouvelle Denka est désormais 26 % plus compacte que la version précédente : la borne de recharge rapide en courant continu de V2C conserve les mêmes puissances de 20 ou 40 kW avec un connecteur CCS Combo.\n\nCette réduction de taille ouvre de nouvelles possibilités d'installation : parkings souterrains, places étroites ou façades avec peu de recul, là où trouver de la place pour une borne rapide n'était pas toujours simple.\n\nLes fonctions qui la rendent adaptée aux hôtels, restaurants, supermarchés et flottes d'entreprise restent les mêmes : lecteur RFID pour plusieurs utilisateurs, éclairage indiquant l'état de la recharge et un système de contrôle qui répartit la puissance entre plusieurs bornes sans surcharger l'installation électrique du bâtiment.\n\nPrésentée au MATELEC 2026, à IFEMA Madrid.\n\nTous les détails ici : https://v2charge.com/fr/nouveau-denka-matelec-2026/\n\n#v2c #denka #rechargerapide #matelec2026 #mobiliteelectrique",
+        "facebook": "La nouvelle Denka est maintenant 26 % plus compacte : la borne de recharge rapide de V2C se loge là où il n'y avait pas de place avant, parkings souterrains, places étroites, façades avec peu de recul. Même puissance qu'avant, 20 ou 40 kW. Tous les détails ici : https://v2charge.com/fr/nouveau-denka-matelec-2026/\n\n#v2c #denka #mobiliteelectrique #rechargerapide"
+      }
+    },
+    {
+      "id": "wp-es-376419",
+      "titolo": "Votre mobile verrouille votre e-Charger",
+      "testo": "Tu peux désormais verrouiller et déverrouiller ta borne de recharge simplement en approchant ton smartphone, sans ouvrir l'application ni appuyer sur un bouton. Jusqu'à présent, cette détection de proximité ne fonctionnait qu'avec des porte-clés, montres, cartes RFID/BLE ou véhicules compatibles, car les smartphones changent leur adresse Bluetooth pour des raisons de confidentialité. Avec le nouveau firmware, ce n'est plus un problème.\n\nLa borne se déverrouille dès qu'elle détecte ton smartphone à proximité, et se verrouille toute seule dès que tu t'éloignes, sans que tu aies à y penser. Il faut le firmware **2.5.0** ou une version plus récente, et l'application V2C Cloud en version **3.2.1** ou supérieure. Sur le blog, tu trouveras le pas à pas pour associer ton smartphone, ainsi que les porte-clés, montres ou cartes RFID/BLE.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-smartlock-smartphones-768x448.jpg",
+      "link": "https://v2charge.com/fr/smartphone-v2c-smartlock/",
+      "testo_link": "Lire",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

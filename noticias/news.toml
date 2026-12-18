@@ -1,6 +1,91 @@
 # Noticias de la App V2C. Generado por genera.py desde la redacción: no editar a mano.
 
 [[news]]
+id = "blog-458483"
+image = "blog-458483.webp"
+link = "https://v2charge.com/new-denka-matelec-2026/"
+priority = 50
+starts_at = "2026-12-07T08:00:03Z"
+platforms = ["android", "ios"]
+audiences = ["business", "installer"]
+
+[news.text.en]
+title = "New Denka: the fast charger is now 26% more compact"
+body = "26% smaller, same 20 or 40 kW and CCS Combo connector. It now fits underground car parks, tight spaces and narrow facades."
+image_alt = "White Denka charger on a grey wall, with a blue light strip, the V2C logo and a cable going down."
+
+[news.text.es]
+title = "Nuevo Denka: el cargador rápido ahora un 26% más compacto"
+body = "Un 26% más pequeño con la misma potencia, 20 o 40 kW y conector CCS Combo. Cabe en aparcamientos subterráneos y plazas estrechas."
+image_alt = "Cargador Denka blanco en una pared gris, con una franja de luz azul, el logo de V2C y un cable hacia abajo."
+link = "https://v2charge.com/es/nuevo-denka-matelec-2026/"
+
+[news.text.it]
+title = "Nuovo Denka: il caricatore rapido ora più compatto del 26%"
+body = "Il 26% più compatto con la stessa potenza, 20 o 40 kW e connettore CCS Combo. Entra in garage interrati e posti auto stretti."
+image_alt = "Caricatore Denka bianco su una parete grigia, con una striscia di luce blu, il logo V2C e un cavo verso il basso."
+link = "https://v2charge.com/it/nuovo-denka-matelec-2026/"
+
+[news.text.de]
+title = "Neuer Denka: Schnelllader jetzt 26 % kompakter"
+body = "26 % kompakter bei gleicher Leistung, 20 oder 40 kW und CCS-Combo-Stecker. Passt jetzt in Tiefgaragen und enge Stellplätze."
+image_alt = "Weiße Denka-Wallbox an einer grauen Wand, mit blauem Leuchtstreifen, dem V2C-Logo und einem Kabel nach unten."
+link = "https://v2charge.com/de/neuer-denka-matelec-2026/"
+
+[news.text.fr]
+title = "Nouveau Denka : la borne rapide 26 % plus compacte"
+body = "26 % plus compacte à puissance égale, 20 ou 40 kW et connecteur CCS Combo. Elle entre dans les parkings souterrains étroits."
+image_alt = "Borne Denka blanche sur un mur gris, avec un bandeau lumineux bleu, le logo V2C et un câble vers le bas."
+link = "https://v2charge.com/fr/nouveau-denka-matelec-2026/"
+
+[news.text.pt]
+title = "Novo Denka: o carregador rápido agora 26% mais compacto"
+body = "26% mais compacto com a mesma potência, 20 ou 40 kW e conector CCS Combo. Cabe em estacionamentos subterrâneos estreitos."
+image_alt = "Carregador Denka branco numa parede cinzenta, com uma faixa de luz azul, o logótipo V2C e um cabo para baixo."
+link = "https://v2charge.com/pt-pt/novo-denka-matelec-2026/"
+
+[news.text.ca]
+title = "Nou Denka: el carregador ràpid ara un 26% més compacte"
+body = "Un 26% més compacte amb la mateixa potència, 20 o 40 kW i connector CCS Combo. Cap en aparcaments subterranis estrets."
+image_alt = "Carregador Denka blanc en una paret grisa, amb una franja de llum blava, el logotip V2C i un cable cap avall."
+link = "https://v2charge.com/ca/nou-denka-matelec-2026/"
+
+[news.text.eu]
+title = "Denka berria: kargagailu azkarra orain % 26 trinkoagoa"
+body = "% 26 trinkoagoa, potentzia bera: 20 edo 40 kW eta CCS Combo konektorea. Lurpeko aparkaleku estuetan sartzen da orain."
+image_alt = "Denka kargagailu zuria horma gris batean, argi urdineko marra batekin, V2C logoa eta behera doan kable bat."
+link = "https://v2charge.com/eu/denka-berria-matelec-2026/"
+
+[news.text.nl]
+title = "Nieuwe Denka: snelle laadpaal nu 26% compacter"
+body = "26% compacter met hetzelfde vermogen, 20 of 40 kW en CCS Combo-connector. Past nu in krappe ondergrondse parkeergarages."
+image_alt = "Witte Denka-laadpaal aan een grijze muur, met een blauwe lichtstrip, het V2C-logo en een kabel naar beneden."
+link = "https://v2charge.com/nl/nieuwe-denka-matelec-2026/"
+
+[news.text.pl]
+title = "Nowy Denka: szybka ładowarka teraz o 26% mniejsza"
+body = "O 26% mniejsza przy tej samej mocy, 20 lub 40 kW i złącze CCS Combo. Zmieści się w ciasnych garażach podziemnych."
+image_alt = "Biała ładowarka Denka na szarej ścianie, z niebieskim paskiem światła, logo V2C i kablem schodzącym w dół."
+link = "https://v2charge.com/pl/nowa-denka-matelec-2026/"
+
+[news.text.lt]
+title = "Naujas Denka: greitasis įkroviklis 26 % kompaktiškesnis"
+body = "26 % kompaktiškesnis, ta pati galia: 20 arba 40 kW ir CCS Combo jungtis. Telpa ankštuose požeminiuose garažuose."
+image_alt = "Baltas Denka įkroviklis ant pilkos sienos, su mėlyna šviesos juosta, V2C logotipu ir žemyn einančiu laidu."
+link = "https://v2charge.com/lt/naujoji-denka-matelec-2026/"
+
+[news.text.cs]
+title = "Nová Denka: rychlá nabíječka teď o 26 % menší"
+body = "O 26 % menší při stejném výkonu, 20 nebo 40 kW a konektor CCS Combo. Vejde se i do těsných podzemních garáží."
+image_alt = "Bílá nabíječka Denka na šedé stěně, s modrým světelným pruhem, logem V2C a kabelem směřujícím dolů."
+link = "https://v2charge.com/cs/nova-denka-matelec-2026/"
+
+[news.text.zh]
+title = "全新Denka快速充电桩体积缩小26%"
+body = "体积缩小26%，功率不变，20或40 kW，CCS Combo接口。现在也能装进狭窄的地下停车场。"
+image_alt = "灰色墙面上的白色Denka充电桩，带蓝色灯带、V2C标志和一根向下延伸的线缆。"
+
+[[news]]
 id = "wp-es-444848"
 image = "wp-es-444848.webp"
 link = "https://v2charge.com/nexo-payment-terminal-installation/"
@@ -585,6 +670,90 @@ summary = """如果家中有储能电池，你可以决定 Trydan 是否用它�
 有光伏余电时，你还可以选择先充汽车还是先充电池，剩余的电再给另一方。
 
 你需要 Trydan 或 Trydan Pro，在动态功率控制中启用光伏，并使用 3.2.3 或更高版本的应用。优先级功能从固件 2.5.1 起适用于任何逆变器。使用家用电池则需要固件 2.5.0，以及 Huawei、Solis、Deye、Sungrow、EMMA 或 Sigenergy 逆变器。"""
+
+[[news]]
+id = "wp-es-376419"
+image = "wp-es-376419.webp"
+link = "https://v2charge.com/smartphone-v2c-smartlock/"
+priority = 50
+starts_at = "2026-07-15T18:15:11Z"
+platforms = ["android", "ios"]
+
+[news.text.en]
+title = "Your phone now locks your e-Charger"
+body = "Bring your phone close and the charger unlocks, then locks again when you walk away. Needs firmware 2.5.0 and V2C Cloud 3.2.1."
+image_alt = "Black background with the words SMARTLOCK and SMARTPHONES in large letters, a NEW tag and the V2C logo"
+
+[news.text.es]
+title = "Tu móvil ya bloquea tu e-Charger"
+body = "Acerca el móvil y el cargador se desbloquea, y se bloquea solo cuando te alejas. Necesitas firmware 2.5.0 y V2C Cloud 3.2.1."
+image_alt = "Fondo negro con las palabras SMARTLOCK y SMARTPHONES en letras grandes, una etiqueta NEW y el logo de V2C"
+link = "https://v2charge.com/es/smartphone-v2c-smartlock/"
+
+[news.text.it]
+title = "Il telefono blocca il tuo e-Charger"
+body = "Avvicina lo smartphone e il caricatore si sblocca, poi si blocca da solo quando ti allontani. Serve firmware 2.5.0 e V2C Cloud 3.2.1."
+image_alt = "Sfondo nero con le scritte SMARTLOCK e SMARTPHONES a caratteri grandi, un'etichetta NEW e il logo V2C"
+link = "https://v2charge.com/it/smartphone-v2c-smartlock/"
+
+[news.text.de]
+title = "Dein Handy sperrt den e-Charger"
+body = "Komm mit dem Smartphone näher und die Ladestation entsperrt sich, beim Weggehen sperrt sie wieder. Firmware 2.5.0 und V2C Cloud 3.2.1."
+image_alt = "Schwarzer Hintergrund mit den Wörtern SMARTLOCK und SMARTPHONES in großen Buchstaben, ein NEW-Label und das V2C-Logo"
+link = "https://v2charge.com/de/smartphone-v2c-smartlock/"
+
+[news.text.fr]
+title = "Ton mobile verrouille ton e-Charger"
+body = "Approche ton smartphone et la borne se déverrouille, puis se verrouille quand tu t'éloignes. Firmware 2.5.0 et V2C Cloud 3.2.1."
+image_alt = "Fond noir avec les mots SMARTLOCK et SMARTPHONES en grandes lettres, une étiquette NEW et le logo V2C"
+link = "https://v2charge.com/fr/smartphone-v2c-smartlock/"
+
+[news.text.pt]
+title = "O telemóvel bloqueia o teu e-Charger"
+body = "Aproxima o telemóvel e o carregador desbloqueia-se, e bloqueia-se sozinho quando te afastas. Firmware 2.5.0 e V2C Cloud 3.2.1."
+image_alt = "Fundo preto com as palavras SMARTLOCK e SMARTPHONES em letras grandes, uma etiqueta NEW e o logótipo V2C"
+link = "https://v2charge.com/pt-pt/smartphone-v2c-smartlock/"
+
+[news.text.ca]
+title = "El mòbil bloqueja el teu e-Charger"
+body = "Acosta el mòbil i el carregador es desbloqueja, i es bloqueja sol quan t'allunyes. Necessites firmware 2.5.0 i V2C Cloud 3.2.1."
+image_alt = "Fons negre amb les paraules SMARTLOCK i SMARTPHONES en lletres grans, una etiqueta NEW i el logotip V2C"
+link = "https://v2charge.com/ca/smartphone-v2c-smartlock/"
+
+[news.text.eu]
+title = "Mugikorrak zure e-Charger blokeatzen du"
+body = "Hurbildu mugikorra eta kargagailua desblokeatu egingo da, eta urruntzean berez blokeatuko da. Firmware 2.5.0 eta V2C Cloud 3.2.1."
+image_alt = "Hondo beltza SMARTLOCK eta SMARTPHONES hitz handiekin, NEW etiketa bat eta V2C logotipoa"
+link = "https://v2charge.com/eu/smartphone-v2c-smartlock/"
+
+[news.text.nl]
+title = "Je telefoon vergrendelt je e-Charger"
+body = "Houd je telefoon dichtbij en de laadpaal ontgrendelt, en vergrendelt weer zodra je weggaat. Firmware 2.5.0 en V2C Cloud 3.2.1."
+image_alt = "Zwarte achtergrond met de woorden SMARTLOCK en SMARTPHONES in grote letters, een NEW-label en het V2C-logo"
+link = "https://v2charge.com/nl/smartphone-v2c-smartlock/"
+
+[news.text.pl]
+title = "Telefon blokuje twój e-Charger"
+body = "Zbliż telefon, a ładowarka się odblokuje i zablokuje sama, gdy się oddalisz. Potrzebujesz firmware 2.5.0 i V2C Cloud 3.2.1."
+image_alt = "Czarne tło z napisami SMARTLOCK i SMARTPHONES dużymi literami, etykieta NEW i logo V2C"
+link = "https://v2charge.com/pl/smartfon-v2c-smartlock/"
+
+[news.text.lt]
+title = "Telefonas užrakina tavo e-Charger"
+body = "Priartink telefoną ir įkroviklis atsirakins, o tau nutolus vėl užsirakins. Reikia firmware 2.5.0 ir V2C Cloud 3.2.1."
+image_alt = "Juodas fonas su užrašais SMARTLOCK ir SMARTPHONES didelėmis raidėmis, žymė NEW ir V2C logotipas"
+link = "https://v2charge.com/lt/ismanusis-telefonas-v2c-smartlock/"
+
+[news.text.cs]
+title = "Telefon zamyká tvůj e-Charger"
+body = "Přibliž telefon a nabíječka se odemkne, a jakmile odejdeš, sama se zamkne. Potřebuješ firmware 2.5.0 a V2C Cloud 3.2.1."
+image_alt = "Černé pozadí s nápisy SMARTLOCK a SMARTPHONES velkými písmeny, štítek NEW a logo V2C"
+link = "https://v2charge.com/cs/smartphone-v2c-smartlock/"
+
+[news.text.zh]
+title = "手机即可锁定和解锁e-Charger"
+body = "手机靠近时充电桩会自动解锁，走开后会自动重新上锁。需要固件2.5.0或更高版本，以及V2C Cloud 3.2.1或更高版本。"
+image_alt = "黑色背景上写着SMARTLOCK和SMARTPHONES大字，还有一个NEW标签和V2C标志"
 
 [[news]]
 id = "wp-es-370958"

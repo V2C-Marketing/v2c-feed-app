@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "From the V2C world",
   "max_notizie": 3,
-  "aggiornato": "2026-12-18T15:08:04Z",
+  "aggiornato": "2026-12-18T15:23:00Z",
   "notizie": [
     {
       "id": "wp-es-425304",
@@ -53,6 +53,49 @@
         "linkedin": "The new version of V2C Payments adds tariffs by user group: free for employees, one rate for visitors, another for family, all on the same charger.\n\nThe new tariff wizard lets you set different prices by time slot and by day of the week. Locations apply the correct tax on every invoice, based on the charger's address.\n\nYou still keep 95% of every charge, with a revenue dashboard and monthly PDF invoices. You also decide whether each charger is public or private.\n\nBuildings with a single shared meter now get collective charging, with a per-kWh rate and co-owners who manage their own charging from the app.\n\nFull step-by-step guide: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #v2cpayments #evcharging #emobility #propertymanagement",
         "facebook": "With the new version of V2C Payments, you decide who pays what on your charger: free for family, one rate for guests. Pick time slots, days and tariff type in a few steps, and you still keep 95% of every charge.\nFull guide on the blog: https://v2charge.com/new-version-v2c-payments/\n\n#v2c #evcharging #emobility"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "New Denka: the fast charger is now 26% more compact",
+      "testo": "The new **Denka** is 26% more compact and now fits where there wasn't room before: underground car parks, tight spaces or facades with little clearance. Power stays the same, 20 or 40 kW, with a CCS Combo connector.\n\nV2C unveiled it at **MATELEC 2026** in IFEMA Madrid, keeping everything it already offered: an RFID reader for multiple users, lighting that shows charging status, built-in cooling and a white design that stays out of the way. It mounts on a wall or pedestal, indoors or out, and splits power across several chargers so the building's wiring isn't overloaded. On the blog you'll find the full spec sheet and where it fits best for your business.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/new-denka-matelec-2026/",
+      "testo_link": "Discover",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Underground car park, tight space, facade with no room.\nThe fast charger fits there now.\nThe new Denka is 26% more compact, same power: 20 or 40 kW with CCS Combo connector.\nUnveiled at MATELEC 2026 in Madrid.\nLink in bio ⚡\n\n#v2c #denka #fastcharging #matelec2026 #ccscombo #evcharging #electricvehicles",
+        "linkedin": "The new Denka is now 26% more compact than the previous version: V2C's DC fast charger keeps the same power ratings of 20 or 40 kW with a CCS Combo connector.\n\nThe smaller footprint opens up new installation options: underground car parks, tight parking spaces or facades with little clearance, where fitting a fast charger used to be difficult.\n\nThe features that make it suitable for hotels, restaurants, supermarkets and company fleets remain unchanged: an RFID reader for multiple users, lighting that shows charging status, and a control system that splits power across several chargers without overloading the building's electrical installation.\n\nUnveiled at MATELEC 2026, IFEMA Madrid.\n\nFull details here: https://v2charge.com/new-denka-matelec-2026/\n\n#v2c #denka #fastcharging #matelec2026 #evcharging",
+        "facebook": "The new Denka is now 26% more compact: V2C's fast charger fits where there wasn't room before, underground car parks, tight spaces, facades with little clearance. Same power as always, 20 or 40 kW. Full details here: https://v2charge.com/new-denka-matelec-2026/\n\n#v2c #denka #fastcharging #evcharging"
+      }
+    },
+    {
+      "id": "wp-es-376419",
+      "titolo": "Your phone now locks and unlocks your e-Charger",
+      "testo": "You can now lock and unlock your charger just by bringing your phone close, without opening the app or pressing any button. Until now, this proximity detection only worked with keyfobs, watches, RFID/BLE cards or compatible vehicles, because phones change their Bluetooth address for privacy. With the new firmware, that's no longer an issue.\n\nThe charger unlocks when it detects your phone nearby, and locks itself again as soon as you walk away, no need to remember. You need firmware **2.5.0** or later and the V2C Cloud app on version **3.2.1** or higher. The blog walks you through linking your phone, as well as keyfobs, watches or RFID/BLE cards.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-smartlock-smartphones-768x448.jpg",
+      "link": "https://v2charge.com/smartphone-v2c-smartlock/",
+      "testo_link": "Read",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",

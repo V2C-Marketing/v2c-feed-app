@@ -2,7 +2,7 @@
   "attivo": true,
   "etichetta": "Aus der V2C-Welt",
   "max_notizie": 3,
-  "aggiornato": "2026-12-18T15:08:04Z",
+  "aggiornato": "2026-12-18T15:23:00Z",
   "notizie": [
     {
       "id": "wp-es-425304",
@@ -53,6 +53,49 @@
         "linkedin": "Die neue Version von V2C Payments bringt Tarife nach Nutzergruppen: kostenlos für Mitarbeiter, ein Tarif für Besucher, ein anderer für die Familie – alles an derselben Ladestation.\n\nDer neue Tarif-Assistent ermöglicht unterschiedliche Preise nach Uhrzeit und Wochentag. Jeder Standort wendet auf jeder Rechnung die passende Steuer an, je nach Adresse der Ladestation.\n\n95 % jeder Ladung bleiben weiterhin bei dir, mit einer Umsatzübersicht und monatlichen PDF-Rechnungen. Du entscheidest außerdem, ob jede Ladestation öffentlich oder privat ist.\n\nFür Wohnanlagen mit einem einzigen Zähler gibt es jetzt die Gemeinschaftsladung, mit einem Tarif pro kWh und Miteigentümern, die ihre Ladung über die App verwalten.\n\nVollständige Anleitung, Schritt für Schritt: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #v2cpayments #elektromobilität #ladestation #wohnanlagen",
         "facebook": "Mit der neuen Version von V2C Payments entscheidest du, wer an deiner Ladestation was zahlt: kostenlos für die Familie, ein Tarif für Besuch. Wähle Uhrzeiten, Wochentage und Tarifart in wenigen Schritten – 95 % jeder Ladung bleiben weiterhin bei dir.\nAnleitung im Blog: https://v2charge.com/de/neue-version-v2c-payments/\n\n#v2c #elektromobilität #ladestation"
       }
+    },
+    {
+      "id": "blog-458483",
+      "titolo": "Neuer Denka: Schnellladegerät jetzt 26 % kompakter",
+      "testo": "Der neue **Denka** ist 26 % kompakter und passt jetzt dorthin, wo vorher kein Platz war: Tiefgaragen, enge Stellplätze oder Fassaden mit wenig Spielraum. Die Leistung bleibt gleich, 20 oder 40 kW, mit CCS-Combo-Stecker.\n\nV2C stellte ihn auf der **MATELEC 2026** in IFEMA Madrid vor und hat alles beibehalten, was er schon hatte: RFID-Leser für mehrere Nutzer, Beleuchtung, die den Ladestatus anzeigt, interne Kühlung und ein weißes Design, das kaum auffällt. Montiert wird er an der Wand oder auf einem Sockel, drinnen oder draußen, und die Leistung verteilt sich auf mehrere Ladestationen, um die Gebäudeinstallation nicht zu überlasten. Im Blog findest du das technische Datenblatt und wo sich der Einbau für dein Unternehmen lohnt.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/11/denka-more-compact-768x448.jpg",
+      "link": "https://v2charge.com/de/neuer-denka-matelec-2026/",
+      "testo_link": "Entdecken",
+      "categoria": "Novità V2C",
+      "pubblico": [
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "2027-02-02",
+      "fissata": false,
+      "social": {
+        "instagram": "Tiefgarage, enger Stellplatz, Fassade ohne Platz.\nJetzt passt die Ladestation trotzdem.\nDie neue Denka ist 26 % kompakter, gleiche Leistung: 20 oder 40 kW mit CCS-Combo-Stecker.\nVorgestellt auf der MATELEC 2026 in Madrid.\nLink in der Bio ⚡\n\n#v2c #denka #schnellladen #matelec2026 #ccscombo #elektromobilitaet #ladestation",
+        "linkedin": "Die neue Denka ist jetzt 26 % kompakter als die Vorgängerversion: die Gleichstrom-Schnellladestation von V2C bietet weiterhin die gleiche Leistung von 20 oder 40 kW mit CCS-Combo-Stecker.\n\nDie kleineren Abmessungen eröffnen neue Einbaumöglichkeiten: Tiefgaragen, enge Stellplätze oder Fassaden mit wenig Platz, wo eine Schnellladestation bisher schwer unterzubringen war.\n\nUnverändert bleiben die Funktionen, die sie für Hotels, Restaurants, Supermärkte und Firmenflotten geeignet machen: RFID-Leser für mehrere Nutzer, Beleuchtung, die den Ladestatus anzeigt, sowie ein Steuerungssystem, das die Leistung auf mehrere Ladestationen verteilt, ohne die Gebäudeinstallation zu überlasten.\n\nVorgestellt auf der MATELEC 2026, IFEMA Madrid.\n\nAlle Details hier: https://v2charge.com/de/neuer-denka-matelec-2026/\n\n#v2c #denka #schnellladen #matelec2026 #elektromobilitaet",
+        "facebook": "Die neue Denka ist jetzt 26 % kompakter: die Schnellladestation von V2C passt jetzt dort hin, wo vorher kein Platz war – Tiefgaragen, enge Stellplätze, Fassaden mit wenig Spielraum. Gleiche Leistung wie immer, 20 oder 40 kW. Alle Details hier: https://v2charge.com/de/neuer-denka-matelec-2026/\n\n#v2c #denka #elektromobilitaet #ladestation"
+      }
+    },
+    {
+      "id": "wp-es-376419",
+      "titolo": "Dein Handy sperrt und entsperrt den e-Charger",
+      "testo": "Du kannst deine Ladestation jetzt entsperren und sperren, indem du einfach mit dem Smartphone näherkommst, ohne die App zu öffnen oder einen Knopf zu drücken. Bisher funktionierte diese Näherungserkennung nur mit Schlüsselanhängern, Uhren, RFID/BLE-Karten oder kompatiblen Fahrzeugen, weil Smartphones ihre Bluetooth-Adresse aus Datenschutzgründen ändern. Mit der neuen Firmware ist das kein Problem mehr.\n\nDie Ladestation entsperrt sich, sobald sie dein Smartphone in der Nähe erkennt, und sperrt sich von selbst, sobald du dich entfernst, ganz ohne dass du daran denken musst. Du brauchst die Firmware **2.5.0** oder neuer und die App V2C Cloud ab Version **3.2.1**. Im Blog zeigen wir dir Schritt für Schritt, wie du dein Smartphone verbindest, und auch Schlüsselanhänger, Uhren oder RFID/BLE-Karten.",
+      "immagine": "https://v2charge.com/wp-content/uploads/2026/07/v2c-smartlock-smartphones-768x448.jpg",
+      "link": "https://v2charge.com/de/smartphone-v2c-smartlock/",
+      "testo_link": "Lesen",
+      "categoria": "Novedad V2C",
+      "pubblico": [
+        "utente",
+        "installatore",
+        "azienda"
+      ],
+      "paesi": [],
+      "marche": [],
+      "dal": "2026-12-18",
+      "al": "",
+      "fissata": false,
+      "social": null
     },
     {
       "id": "wp-es-321167",
